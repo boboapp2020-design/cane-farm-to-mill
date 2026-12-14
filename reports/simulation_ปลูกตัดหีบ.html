@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>จำลองอ้อย: ปลูก ตัด เข้าหีบ</title>
+<meta name="claude:search" content="แบบจำลองโต้ตอบภาษาไทย ให้ลองปรับการปลูกอ้อย การดูแล การตัด และเวลารอเข้าหีบ แล้วดูผลต่อตันอ้อยต่อไร่ ค่า CCS ตัน CCS ต่อไร่ และรายได้ต่อไร่ ค่าสัมประสิทธิ์อิงงานวิจัยอ้อยทั่วโลกและข้อมูลโรงงาน มีสถานการณ์ตัวอย่าง การเทียบ A กับ B และแผนภาพการไหลของ CCS จากแปลงถึงโรงงาน คล้ายเครื่องคิดเลขหรือ simulator ด้านเกษตร">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f8f3,#0f1a12);--card:light-dark(#ffffff,#16241a);--ink:light-dark(#17231a,#e8efe6);--mute:light-dark(#5b6b5e,#9fb3a3);
+--g:light-dark(#1f6b35,#5cc27a);--g2:light-dark(#0f3d1f,#0b2a15);--line:light-dark(#dde4d8,#2a3d2f);--acc:#e8a317;--red:light-dark(#c0392b,#ff7a6b);--blue:light-dark(#1f5f9e,#7db7ef)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Sarabun,'Noto Sans Thai','Leelawadee UI',Tahoma,sans-serif;overflow-x:clip}
+a{color:var(--g)}
+header{background:var(--g2);color:#eaf5ec;padding:28px 16px 22px}
+header .in,main{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0 0 8px;font-weight:800}
+header p{margin:0;max-width:70ch;color:#bfd8c4}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:20px}
+.st{background:rgba(255,255,255,.07);border-radius:12px;padding:10px 10px 12px;position:relative}
+.st b{display:block;font-size:13px;color:#9fd3ad;font-weight:600}
+.st .v{font-size:clamp(20px,2.6vw,30px);font-weight:800;color:#fff;line-height:1.1}
+.st .s{font-size:13px;color:#bfd8c4}
+.st.hot .v{color:var(--acc)}
+main{padding:20px 16px 40px;display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:20px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.panel h2{font-size:20px;margin:0 0 10px}
+fieldset{border:0;border-top:1px solid var(--line);margin:12px 0 0;padding:12px 0 0}
+legend{font-weight:700;color:var(--g);padding:0;font-size:15px}
+label{display:block;font-size:15px;margin:10px 0 4px}
+label span.o{float:right;font-weight:700;color:var(--ink)}
+input[type=range]{width:100%;height:32px;accent-color:var(--g)}
+select{width:100%;font:inherit;font-size:16px;padding:9px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.ck{display:flex;gap:10px;align-items:center;min-height:44px;margin:4px 0}
+.ck input{width:22px;height:22px;accent-color:var(--g)}
+.hint{font-size:13px;color:var(--mute);margin:2px 0 0}
+button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.p{background:var(--g);color:#fff;border-color:var(--g)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.k .l{font-size:14px;color:var(--mute)}
+.k .n{font-size:clamp(26px,3.2vw,40px);font-weight:800;line-height:1.1}
+.k .d{font-size:13px;color:var(--mute)}
+.k.main{background:var(--g);border-color:var(--g);color:#fff}.k.main .l,.k.main .d{color:#dff0e3}
+.rows{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 64px;gap:6px 10px;align-items:center;font-size:15px}
+.bar{height:22px;background:var(--line);border-radius:6px;position:relative;overflow:hidden}
+.bar i{position:absolute;top:0;bottom:0;border-radius:6px}
+.pos{background:var(--g)}.neg{background:var(--red)}
+.num{text-align:end;font-weight:700;font-variant-numeric:tabular-nums}
+h3{font-size:19px;margin:22px 0 8px}
+.tag{font-size:12px;font-weight:600;padding:1px 7px;border-radius:999px;white-space:nowrap}
+.r{background:light-dark(#e3f1e6,#1d3a25);color:var(--g)}.a{background:light-dark(#fdf0d2,#3d3116);color:light-dark(#8a5a00,#f3c76a)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:start;vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.n{text-align:end;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.note{background:light-dark(#fdf6e3,#2a2414);border-left:4px solid var(--acc);padding:10px 14px;border-radius:0 10px 10px 0;font-size:15px}
+.cmp{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600;min-height:32px}
+footer{max-width:1240px;margin:0 auto;padding:0 16px 40px;color:var(--mute);font-size:14px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}.rows{grid-template-columns:minmax(0,1fr) 70px;}.rows .bar{display:none}}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .25s,left .25s}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>อ้อยหนึ่งไร่ จากแปลงถึงลูกหีบ</h1>
+<p>ลองปรับวิธีปลูก ดูแล ตัด และเวลารอหีบ แล้วดูว่า CCS และรายได้ต่อไร่เปลี่ยนไปเท่าไร ทุกค่าสัมประสิทธิ์อิงงานวิจัยที่ค้นมา ค่าที่เป็นการประมาณติดป้าย <span class="tag a">สมมุติ</span></p>
+<div class="flow" id="flow"></div>
+</div></header>
+
+<main>
+<section class="panel" aria-label="ปรับค่า">
+<h2>ปรับสถานการณ์</h2>
+<div class="presets" id="presets"></div>
+<div id="ctl"></div>
+</section>
+
+<section>
+<div class="kpi" id="kpi"></div>
+
+<h3>CCS หายหรือเพิ่มเพราะอะไร (เทียบกับค่าตั้งต้นของเดือนที่ตัด)</h3>
+<div class="panel"><div class="rows" id="wf"></div>
+<p class="hint">แถบเขียว = เพิ่ม CCS · แถบแดง = ลด CCS · แถบยาวเต็มช่อง = 2 หน่วย CCS</p></div>
+
+<h3>ตันอ้อยหายเพราะอะไร</h3>
+<div class="panel"><div class="rows" id="yf"></div>
+<p class="hint">แถบยาวเต็มช่อง = 30% ของตันอ้อย</p></div>
+
+<h3>เทียบสองสถานการณ์</h3>
+<div class="panel">
+<div class="cmp"><button class="p" id="saveA">เก็บเป็น A</button><button id="saveB">เก็บเป็น B</button><button id="clr">ล้าง</button></div>
+<div class="scroll"><table id="cmpT"><thead><tr><th>ตัวชี้วัด</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody></tbody></table></div>
+<p class="hint">ตั้งค่าแล้วกด “เก็บเป็น A” ปรับใหม่แล้วกด “เก็บเป็น B”</p>
+</div>
+
+<h3>ผลต่อโรงงาน</h3>
+<div class="panel" id="mill"></div>
+
+<h3>ที่มาของค่าสัมประสิทธิ์</h3>
+<div class="panel scroll"><table class="stack"><thead><tr><th>ปัจจัย</th><th>ค่าที่ใช้</th><th>ที่มา</th><th>สถานะ</th></tr></thead><tbody id="src"></tbody></table></div>
+<p class="note">นี่คือแบบจำลองเพื่อเรียนรู้ทิศทางและขนาดของผล ไม่ใช่การพยากรณ์ของแปลงจริง ค่าแต่ละปัจจัยมาจากงานวิจัยคนละประเทศและคนละสภาพ แล้วนำมาคูณต่อกันแบบง่าย ผลจริงขึ้นกับพันธุ์ ดิน และอากาศของแต่ละแปลง ควรปรับค่าด้วยข้อมูลโรงงานเองเมื่อมีข้อมูลรายเขต</p>
+</section>
+</main>
+<footer>ราคาอ้อยใช้ราคาขั้นสุดท้ายฤดู 2567/68: 1,152.62 บาท/ตัน ที่ 10 CCS ± 69.16 บาท ต่อ 1 หน่วย CCS · CCS ตามเดือนอิงรูปร่างจากข้อมูล CCS รายรอบของโรงงาน ฤดู 2567/68–2568/69 · ดูรายงานฉบับเต็ม “งานวิจัยอ้อยเพื่อโรงงานน้ำตาลทั่วโลก” และ “ปริมาณน้ำฝนกับคุณภาพอ้อย”</footer>
+
+<script>
+{
+const C=[
+ {g:'1. ปลูก'},
+ {id:'plant',t:'s',l:'ช่วงปลูก',o:[['early','ต้นฝน (เม.ย.–พ.ค.)'],['late','ปลายฝน (ต.ค.–พ.ย.)'],['dry','หน้าแล้ง มีน้ำให้']],v:'late'},
+ {id:'cls',t:'s',l:'ชนิดอ้อย',o:[['p','อ้อยปลูก'],['r1','อ้อยตอ 1'],['r2','อ้อยตอ 2 ขึ้นไป']],v:'p'},
+ {id:'var',t:'s',l:'พันธุ์ตามช่วงสุกแก่',o:[['e','พันธุ์สุกเร็ว (ตัดต้นฤดู)'],['m','พันธุ์สุกกลาง'],['l','พันธุ์สุกช้า (ตัดปลายฤดู)']],v:'m'},
+ {id:'wl',t:'r',l:'โรคใบขาว (% กอเป็นโรค)',min:0,max:30,st:1,v:3,u:'%',h:'ใช้ท่อนพันธุ์สะอาดจากระบบเพาะเลี้ยงเนื้อเยื่อ ลดได้มาก'},
+ {g:'2. ดูแล'},
+ {id:'n',t:'s',l:'การใส่ไนโตรเจน',o:[['ok','ตามค่าวิเคราะห์ดิน'],['over','ใส่เกินคำแนะนำ'],['lateN','ใส่ช้า หลังอ้อย 8 เดือน']],v:'ok'},
+ {id:'bore',t:'r',l:'หนอนกออ้อย (% ปล้องถูกเจาะ)',min:0,max:20,st:1,v:3,u:'%'},
+ {id:'rip',t:'r',l:'ฝน 3 เดือนก่อนตัด (มม.)',min:0,max:500,st:10,v:150,u:' มม.',h:'งานไทยพบ CCS ลดในทุกพันธุ์เมื่อฝนช่วงนี้มาก'},
+ {id:'temp',t:'s',l:'อากาศช่วงสุกแก่',o:[['cold','หนาวดี กลางคืนเย็น'],['norm','ปกติ'],['warm','อุ่นผิดปกติ']],v:'norm'},
+ {id:'dry',t:'c',l:'งดน้ำก่อนตัด 3–5 สัปดาห์ (แปลงมีน้ำ)',v:false},
+ {id:'ripe',t:'c',l:'ใช้สารเร่งสุก (พันธุ์ตอบสนอง)',v:false},
+ {id:'lodge',t:'r',l:'อ้อยล้ม (% พื้นที่)',min:0,max:50,st:5,v:0,u:'%'},
+ {g:'3. ตัด'},
+ {id:'mon',t:'s',l:'เดือนที่ตัด',o:[['11','พฤศจิกายน'],['12','ธันวาคม'],['1','มกราคม'],['2','กุมภาพันธ์'],['3','มีนาคม'],['4','เมษายน']],v:'1'},
+ {id:'age',t:'r',l:'อายุอ้อยตอนตัด (เดือน)',min:9,max:16,st:1,v:12,u:' เดือน'},
+ {id:'how',t:'s',l:'วิธีตัด',o:[['gm','ตัดสดด้วยแรงงานคน'],['gh','ตัดสดด้วยรถตัด'],['bm','เผาแล้วตัดด้วยคน'],['bh','เผาแล้วตัดด้วยรถตัด']],v:'gh'},
+ {id:'fan',t:'r',l:'รอบพัดลมรถตัด (rpm)',min:650,max:1100,st:50,v:850,u:' rpm',h:'ใช้เมื่อตัดด้วยรถตัด · ปรับความเร็วรถแทนการเร่งพัดลม'},
+ {id:'wet',t:'c',l:'ฝนตกช่วงตัด แปลงเปียก',v:false},
+ {g:'4. ส่งเข้าหีบ'},
+ {id:'hrs',t:'r',l:'เวลาตั้งแต่ตัดจนเข้าหีบ (ชั่วโมง)',min:4,max:96,st:2,v:16,u:' ชม.'}
+];
+const P={
+ 'ดีที่สุด':{plant:'late',cls:'p',var:'m',wl:0,n:'ok',bore:1,rip:80,temp:'cold',dry:true,ripe:false,lodge:0,mon:'2',age:12,how:'gh',fan:800,wet:false,hrs:8},
+ 'ทั่วไป':{},
+ 'เผา ค้างคิว ปลายฤดู':{how:'bh',mon:'3',hrs:72,var:'m',lodge:10},
+ 'ฝนชุกช่วงสุกแก่':{rip:350,temp:'warm',lodge:20,wet:true,mon:'12'},
+ 'ตัดเร็วเกิน อ้อยอ่อน':{mon:'11',age:10,var:'l'}
+};
+const S={};C.forEach(c=>{if(c.id)S[c.id]=c.v});const D={...S};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const f1=x=>x.toLocaleString('th-TH',{minimumFractionDigits:1,maximumFractionDigits:1});
+const f2=x=>x.toLocaleString('th-TH',{minimumFractionDigits:2,maximumFractionDigits:2});
+const f0=x=>Math.round(x).toLocaleString('th-TH');
+const sg=(x,f=f2)=>(x>0?'+':x<0?'−':'')+f(Math.abs(x));
+
+$('ctl').innerHTML=C.map(c=>{
+ if(c.g) return `</fieldset><fieldset><legend>${c.g}</legend>`;
+ if(c.t==='s') return `<label for="${c.id}">${c.l}</label><select id="${c.id}">${c.o.map(([v,t])=>`<option value="${v}">${t}</option>`).join('')}</select>`;
+ if(c.t==='r') return `<label for="${c.id}">${c.l}<span class="o" id="${c.id}_o"></span></label><input type="range" id="${c.id}" min="${c.min}" max="${c.max}" step="${c.st}">${c.h?`<p class="hint">${c.h}</p>`:''}`;
+ return `<div class="ck"><input type="checkbox" id="${c.id}"><label for="${c.id}" style="margin:0">${c.l}</label></div>`;
+}).join('').replace(/^<\/fieldset>/,'')+'</fieldset>';
+$('presets').innerHTML=Object.keys(P).map(k=>`<button data-p="${k}">${k}</button>`).join('');
+
+function sync(){C.forEach(c=>{if(!c.id)return;const e=$(c.id);if(c.t==='c')e.checked=S[c.id];else e.value=S[c.id];if(c.t==='r')$(c.id+'_o').textContent=S[c.id]+c.u;});}
+
+// ---- model ----
+const BASE={11:11.7,12:12.4,1:13.5,2:14.4,3:14.4,4:13.6}; // รูปร่างจากข้อมูลโรงงาน
+const VAR={e:{11:.8,12:.5,1:.2,2:0,3:-.3,4:-.5},m:{11:0,12:0,1:0,2:0,3:0,4:0},l:{11:-.8,12:-.5,1:-.2,2:0,3:.3,4:.4}};
+const DET={11:.35,12:.35,1:1.0,2:1.0,3:1.32,4:1.32}; // Rein: CCS/วัน ต้น กลาง ปลายฤดู
+function run(s){
+ const m=+s.mon,burnt=s.how[0]==='b',mech=s.how[1]==='h';
+ // yield t/rai
+ const y=[];let Y=10;
+ const pf={early:1,late:1.10,dry:1.05}[s.plant];y.push(['ช่วงปลูก',pf-1]);
+ const cf={p:1,r1:.9,r2:.8}[s.cls];y.push(['อ้อยตอ',cf-1]);
+ y.push(['โรคใบขาว',-s.wl/100]);
+ y.push(['หนอนกอ',-.029*s.bore]);
+ y.push(['ไนโตรเจน',s.n==='over'?.03:0]);
+ y.push(['ฝนน้อยมากช่วงสุกแก่',s.rip<40?-.05:0]);
+ y.push(['สารเร่งสุก',s.ripe?-.05:0]);
+ y.push(['อายุอ้อย',s.age<12?-.06*(12-s.age):0]);
+ y.push(['พัดลมรถตัดแรงเกิน',mech&&s.fan>800?-.02*(s.fan-800)/100:0]);
+ y.forEach(([,v])=>Y*=1+v);
+ // CCS
+ const w=[];const base=BASE[m]+1.3;
+ w.push(['พันธุ์กับเดือนที่ตัด',VAR[s.var][m]]);
+ w.push(['อายุอ้อย',s.age<11?-.6*(11-s.age):s.age>14?-.2*(s.age-14):0]);
+ w.push(['ไนโตรเจน',{ok:0,over:-.3,lateN:-.6}[s.n]]);
+ const r=s.rip;w.push(['ฝน 3 เดือนก่อนตัด',r>120?-.008*(r-120):Math.min(.5,.004*(120-r))]);
+ w.push(['อากาศช่วงสุกแก่',{cold:.4,norm:0,warm:-.5}[s.temp]]);
+ w.push(['งดน้ำก่อนตัด',s.dry?.8*Math.max(0,Math.min(1,1-(r-120)/200)):0]);
+ w.push(['สารเร่งสุก',s.ripe?1.0:0]);
+ const bf=1-.033*s.bore,yb=1-.029*s.bore;
+ let cIn=base+w.reduce((a,[,v])=>a+v,0);
+ const borerD=cIn*(bf/yb-1);w.push(['หนอนกอ (น้ำตาลหายมากกว่าตัน)',borerD]);cIn+=borerD;
+ const lodgeD=-cIn*.25*s.lodge/100;w.push(['อ้อยล้ม',lodgeD]);cIn+=lodgeD;
+ const field=Math.min(16,cIn);
+ // harvest & delivery
+ let trash=mech?Math.max(2,6+.85*(950-s.fan)/100):3; if(burnt)trash=Math.max(1.5,trash-2.5); if(s.wet)trash+=3;
+ const trashD=-.175*Math.max(0,trash-2);w.push(['ใบ ยอด ดิน ติดมา ('+f1(trash)+'%)',trashD]);
+ const hrs=s.hrs+(s.wet?12:0);
+ const mult=(burnt?.8:.5)*(mech?1.25:1);
+ const detD=-DET[m]*mult*hrs/24;w.push(['รอเข้าหีบ '+hrs+' ชม.'+(burnt?' (อ้อยเผา)':''),detD]);
+ const del=Math.max(6,field+trashD+detD);
+ const price=1152.62+69.16*(del-10)-(burnt?30:0);
+ return {Y,y,w,base,field,del,trash,hrs,burnt,price,tccs:Y*del/100,inc:Y*price};
+}
+
+function draw(){
+ const R=run(S);
+ const st=[['ปลูก','—',{early:'ต้นฝน',late:'ปลายฝน',dry:'หน้าแล้ง'}[S.plant]],['โต',f1(R.Y)+' ต./ไร่','ตันอ้อยที่ได้'],['สุกแก่',f2(R.base),'CCS ตั้งต้นของเดือน'],['ในแปลง',f2(R.field),'CCS ก่อนตัด'],['ตัดและรอ',R.hrs+' ชม.','ใบ/ดิน '+f1(R.trash)+'%'],['หน้าลูกหีบ',f2(R.del),'CCS ที่โรงงานวัด']];
+ $('flow').innerHTML=st.map((x,i)=>`<div class="st${i===5?' hot':''}"><b>${x[0]}</b><div class="v">${x[1]}</div><div class="s">${x[2]}</div></div>`).join('');
+ const base=run({...D,mon:S.mon});
+ $('kpi').innerHTML=[
+  ['main','CCS หน้าโรงงาน',f2(R.del),sg(R.del-R.field)+' จากในแปลง'],
+  ['','ตันอ้อย/ไร่',f1(R.Y),sg(R.Y-base.Y,f1)+' เทียบแบบทั่วไป'],
+  ['','ตัน CCS/ไร่',f2(R.tccs),sg(R.tccs-base.tccs)+' เทียบแบบทั่วไป'],
+  ['','รายได้/ไร่ (บาท)',f0(R.inc),f0(R.price)+' บาท/ตัน'+(R.burnt?' (หักอ้อยเผา 30)':'')]
+ ].map(([c,l,n,d])=>`<div class="k ${c}"><div class="l">${l}</div><div class="n">${n}</div><div class="d">${esc(d)}</div></div>`).join('');
+ const rows=(arr,sc,fmt)=>arr.filter(([,v])=>Math.abs(v)>.0005).map(([l,v])=>{const w=Math.min(50,Math.abs(v)/sc*50);return `<div>${esc(l)}</div><div class="bar"><i class="${v>0?'pos':'neg'}" style="left:${v>0?50:50-w}%;width:${w}%"></i></div><div class="num">${fmt(v)}</div>`}).join('')||'<div>ไม่มีผลเพิ่มหรือลด</div><div></div><div></div>';
+ $('wf').innerHTML=rows(R.w,2,v=>sg(v));
+ $('yf').innerHTML=rows(R.y,.3,v=>sg(v*100,f1)+'%');
+ const lost=R.field-R.del;
+ $('mill').innerHTML=`<p>อ้อยไร่นี้เสีย CCS ระหว่างตัดถึงเข้าหีบ <b>${f2(lost)}</b> หน่วย คิดเป็นเงิน <b>${f0(lost*69.16*R.Y)}</b> บาท/ไร่ ที่ราคา 69.16 บาท ต่อ CCS ต่อตัน</p>
+ <ul><li>ใบ ยอด และดินที่ติดมา ${f1(R.trash)}% เพิ่มเส้นใยและเถ้า ทำให้สกัดน้ำตาลได้น้อยลงและสีน้ำตาลเข้มขึ้น ทุก 1% ที่เพิ่มขึ้นลด CCS ราว 0.15–0.20 หน่วย (Rein 2007)</li>
+ <li>อ้อยที่รอนาน${R.burnt?' และอ้อยเผา':''} เกิดเด็กซ์แทรนและน้ำตาลรีดิวซ์ ค่า purity ของน้ำอ้อยลด ทำให้ BHR และ recovery ลดตาม SASRI รายงาน purity ลดราว 1.25% ต่อวัน</li>
+ ${R.hrs>16?'<li class="neg-t"><b>เกินเป้า:</b> ควรให้ตัดถึงหีบไม่เกิน 12–16 ชม. (อ้อยท่อนจากรถตัดไม่เกินราว 12 ชม.)</li>':''}</ul>`;
+ window._R=R;
+}
+const SRC=[
+ ['CCS ตามเดือนที่ตัด','ค่าโรงงาน พ.ย. 11.7 · ธ.ค. 12.4 · ม.ค. 13.5 · ก.พ. 14.4 · มี.ค. 14.4 · เม.ย. 13.6','ข้อมูล CCS รายรอบของโรงงาน ฤดู 2567/68–2568/69 (พ.ย. ประมาณจากต้นฤดู 2569/70)','r'],['CCS อ้อยสะอาดในแปลง','ค่าโรงงาน +1.3 และไม่เกิน 16','ชดเชยการสูญเสียตอนตัดและรอหีบที่ปนอยู่ในค่าโรงงานแล้ว เพื่อไม่ให้หักซ้ำ','a'],
+ ['พันธุ์สุกเร็ว/ช้า','±0.2–0.8 CCS ตามเดือน','ความรู้ภาคสนาม (Cane Brain)','a'],
+ ['อายุอ้อย','<11 เดือน −0.6 CCS/เดือน · >14 เดือน −0.2/เดือน','Hongthong 2017: อายุและชั้นอ้อยอธิบาย CCS รายวัน 68% (ขนาดผลเป็นค่าประมาณ)','a'],
+ ['ไนโตรเจนเกิน','ตันอ้อย +3% · CCS −0.3','การทดลอง SIX EASY STEPS / Project Catalyst ออสเตรเลีย (ทิศทาง)','a'],
+ ['ใส่ N ช้า','CCS −0.6','ความรู้ภาคสนาม (Cane Brain)','a'],
+ ['ฝน 3 เดือนก่อนตัด','−0.8 CCS ต่อฝน 100 มม. ที่เกิน 120 มม.','Karapakdee 2015 (ทิศทาง ทุกพันธุ์ลด) · Somjinda 2013 (ช่วงความต่าง) ไม่มีงานใดให้ค่าต่อ มม. ตรง ๆ','a'],
+ ['อากาศเย็น','+0.4 / −0.5 CCS','Cardozo & Sentelhas 2013: อากาศเย็นลดเอนไซม์ invertase','a'],
+ ['งดน้ำก่อนตัด','สูงสุด +0.8 CCS (ลดลงถ้าฝนมาก)','Robertson & Donaldson 1998: ซูโครสเฉลี่ย +8% จาก 37 การทดลอง','r'],
+ ['สารเร่งสุก','CCS +1.0 · ตันอ้อย −5%','ช่วง +0.5–2.0 CCS; น้ำตาลต่อไร่มักเท่าเดิม (Louisiana 2019, งานไทย ethephon)','r'],
+ ['โรคใบขาว','ตันอ้อยลดเท่า % กอเป็นโรค','ความเสียหายสูงสุด ~50% (JIRCAS/KKU/สอน.)','a'],
+ ['หนอนกอ','ทุก 1% ปล้องถูกเจาะ: ตัน −2.9% น้ำตาล −3.3%','งานบราซิล','r'],
+ ['อ้อยล้ม','ส่วนที่ล้ม CCS −25%','รายงาน SRDC (snippet)','a'],
+ ['ช่วงปลูก / อ้อยตอ','ปลายฝน +10% · หน้าแล้ง +5% · ตอ 1 −10% · ตอ 2+ −20%','ประมาณจากความรู้ภาคสนาม ตอไทยลดผลผลิตเป็นปัญหาหลักในอีสาน','a'],
+ ['ใบ ยอด ดิน','CCS −0.175 ต่อ 1% ที่เกิน 2%','Rein 2007: −0.15 ถึง −0.20 CCS ต่อ 1%','r'],
+ ['รอบพัดลม','ใบ/ดิน −0.85% ต่อ +100 rpm · ตันหาย 2% ต่อ 100 rpm เหนือ 800','ทิศทางจาก Louisiana (ลดครึ่งให้ใกล้สภาพไทย) และ SRA (หายสูงสุด AUD 1,500/ha)','a'],
+ ['เวลารอเข้าหีบ','0.35 / 1.0 / 1.32 CCS ต่อวัน (ต้น/กลาง/ปลายฤดู) × อ้อยสด 0.5 อ้อยเผา 0.8 รถตัด ×1.25','อัตราจาก Rein 2007; ตัวคูณตามชนิดอ้อยเป็นค่าประมาณ (SASRI: อ้อยท่อนเสื่อมเร็วสุด)','a'],
+ ['ราคาอ้อย','1,152.62 บาท ที่ 10 CCS ± 69.16 บาท/CCS · อ้อยเผาหัก 30 บาท/ตัน','ราคาขั้นสุดท้าย 2567/68; อัตราหักอ้อยเผาใช้ขั้นต่ำ','r']
+];
+$('src').innerHTML=SRC.map(([a,b,c,t])=>`<tr><td>${a}</td><td>${b}</td><td>${c}</td><td><span class="tag ${t}">${t==='r'?'จากงานวิจัย':'สมมุติ'}</span></td></tr>`).join('');
+
+let A=null,B=null;
+function cmp(){
+ const M=[['CCS หน้าโรงงาน',r=>r.del,f2],['CCS ในแปลง',r=>r.field,f2],['ตันอ้อย/ไร่',r=>r.Y,f1],['ตัน CCS/ไร่',r=>r.tccs,f2],['ราคา บาท/ตัน',r=>r.price,f0],['รายได้ บาท/ไร่',r=>r.inc,f0]];
+ $('cmpT').tBodies[0].innerHTML=M.map(([l,g,f])=>`<tr><td>${l}</td><td class="n">${A?f(g(A)):'–'}</td><td class="n">${B?f(g(B)):'–'}</td><td class="n">${A&&B?sg(g(B)-g(A),f):'–'}</td></tr>`).join('');
+}
+$('saveA').onclick=()=>{A=run(S);cmp()};$('saveB').onclick=()=>{B=run(S);cmp()};$('clr').onclick=()=>{A=B=null;cmp()};
+document.addEventListener('input',e=>{const c=C.find(c=>c.id===e.target.id);if(!c)return;S[c.id]=c.t==='c'?e.target.checked:c.t==='r'?+e.target.value:e.target.value;sync();draw();});
+$('presets').addEventListener('click',e=>{const k=e.target.dataset.p;if(!k)return;Object.assign(S,D,P[k]);sync();draw();});
+sync();draw();cmp();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>สรุปความรู้: งานวิจัยอ้อยโลกเพื่อโรงงานน้ำตาล (ธ.ค. 2569)</title>
+<meta name="claude:search" content="หน้าสรุปความรู้ภาษาไทยจากงานวิจัยอ้อยทั่วโลกสำหรับอุตสาหกรรมน้ำตาล ครอบคลุมพันธุ์ การจัดการแปลง โรคและแมลง การเก็บเกี่ยว ผลของคุณภาพอ้อยต่อโรงงาน และเทคโนโลยีดิจิทัล มีหัวข้อทดสอบสมมุติฐานว่าปริมาณน้ำฝนมีผลต่อคุณภาพอ้อย พบว่าฝนช่วงอ้อยโตเพิ่มตันอ้อย ส่วนฝนช่วงสุกแก่ก่อนตัดทำให้ CCS ลด พร้อมแผนวิเคราะห์ข้อมูลโรงงาน มีการ์ดตัวเลขหลัก กราฟ ตารางข้อเสนอ และเอกสารอ้างอิง อ่านแบบรายงานสรุปงานวิจัยหรือ literature review. มีผลทดสอบเบื้องต้นกับข้อมูล CCS และน้ำฝนของโรงงาน">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g9:#173d24; --g8:#1f5130; --g7:#2c6b3c; --g5:#4f8f45; --g3:#9cc472; --g1:#e9f2df;
+  --earth:#7a4f27; --earth1:#f3e9da; --cream:#fbf8f0; --amber:#b9821d; --amber1:#fbf0d6;
+  --red:#a8402a; --red1:#f8e2dc; --blue:#2d5d86; --blue1:#e1ecf5;
+  --ink:#1e2a22; --muted:#5b665e; --line:#d9ddd2; --card:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:'Sarabun','Noto Sans Thai','Leelawadee UI',Tahoma,sans-serif;font-size:17px;line-height:1.75;color:var(--ink);background:var(--cream)}
+a{color:var(--g7);text-decoration:underline;text-decoration-color:rgba(44,107,60,.35);text-underline-offset:2px}
+a:hover{color:var(--earth)}
+h1,h2,h3,h4{line-height:1.35;color:var(--g9);margin:0 0 .5em}
+h2{font-size:1.55rem;padding-bottom:.35em;border-bottom:3px solid var(--g3);margin-top:0}
+h3{font-size:1.18rem;margin-top:1.4em;color:var(--g8)}
+h4{font-size:1.02rem;margin-top:1.1em;color:var(--earth)}
+p{margin:.5em 0 .8em}
+ul,ol{padding-left:1.3em;margin:.4em 0 .9em}
+li{margin:.25em 0}
+small,.small{font-size:.86rem;color:var(--muted)}
+
+/* header */
+header.hero{background:linear-gradient(135deg,var(--g9) 0%,var(--g7) 60%,#5b8d3a 100%);color:#fff;padding:42px 20px 36px}
+.hero-in{max-width:1180px;margin:0 auto}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:2px 12px;border-radius:99px;font-size:.85rem;letter-spacing:.02em}
+.hero h1{color:#fff;font-size:2.05rem;margin:.45em 0 .2em}
+.hero .sub{color:#dfeccf;font-size:1.05rem;margin:0 0 1em}
+.hero .exec{background:rgba(255,255,255,.1);border-left:4px solid var(--g3);padding:14px 18px;border-radius:8px;color:#f4f8ee;max-width:980px}
+.hero .meta{margin-top:14px;font-size:.88rem;color:#cfe0bf}
+
+/* layout */
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.layout{display:block}
+nav.toc{position:sticky;top:0;z-index:50;background:rgba(251,248,240,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+nav.toc ul{list-style:none;margin:0;padding:8px 12px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+nav.toc a{display:block;padding:5px 11px;border-radius:99px;text-decoration:none;color:var(--g8);font-size:.9rem;background:var(--g1)}
+nav.toc a:hover{background:var(--g3);color:var(--g9)}
+nav.toc .ttl{display:none}
+main{min-width:0}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px;margin:22px 0;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+@media (min-width:1100px){
+  .layout{display:grid;grid-template-columns:230px 1fr;gap:26px;align-items:start}
+  nav.toc{top:16px;margin-top:22px;border:1px solid var(--line);border-radius:14px;background:#fff;max-height:calc(100vh - 32px);overflow:auto}
+  nav.toc ul{flex-direction:column;white-space:normal;padding:6px 10px 12px;gap:2px}
+  nav.toc a{background:none;border-radius:8px;padding:5px 10px;font-size:.92rem}
+  nav.toc a:hover{background:var(--g1)}
+  nav.toc .ttl{display:block;font-weight:700;color:var(--g9);padding:12px 18px 2px;font-size:.95rem}
+  html{scroll-padding-top:16px}
+}
+
+/* badges */
+.bd{display:inline-block;font-size:.72rem;line-height:1.5;font-weight:600;padding:0 7px;border-radius:5px;vertical-align:1px;margin:0 2px;white-space:nowrap;border:1px solid}
+.bd.sn{background:var(--amber1);color:#7a5207;border-color:#e5c77d}
+.bd.it{background:var(--blue1);color:var(--blue);border-color:#a9c4dc}
+.bd.cb{background:var(--g1);color:var(--g8);border-color:var(--g3)}
+.bd.rn{background:var(--earth1);color:var(--earth);border-color:#d8bf9c}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;background:#fff;border:1px dashed var(--line);border-radius:10px;padding:12px 16px;font-size:.9rem;margin-top:16px}
+.legend div{flex:1 1 240px}
+
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:22px 0 0}
+.kpi{background:#fff;border:1px solid var(--line);border-top:5px solid var(--g5);border-radius:12px;padding:14px 16px}
+.kpi.red{border-top-color:var(--red)} .kpi.amber{border-top-color:var(--amber)} .kpi.earth{border-top-color:var(--earth)} .kpi.blue{border-top-color:var(--blue)}
+.kpi .lab{font-size:.86rem;color:var(--muted);line-height:1.45}
+.kpi .val{font-size:1.75rem;font-weight:700;color:var(--g9);line-height:1.2;margin:4px 0}
+.kpi .val small{font-size:.9rem;font-weight:500;color:var(--muted)}
+.kpi .note{font-size:.8rem;color:var(--muted);line-height:1.45}
+
+/* callouts */
+.callout{border-left:5px solid var(--g5);background:var(--g1);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0}
+.callout.th{border-left-color:var(--earth);background:var(--earth1)}
+.callout.warn{border-left-color:var(--red);background:var(--red1)}
+.callout.int{border-left-color:var(--blue);background:var(--blue1)}
+.callout b.h{display:block;color:var(--g9);margin-bottom:2px}
+.callout.th b.h{color:var(--earth)}
+.callout.warn b.h{color:var(--red)}
+.callout.int b.h{color:var(--blue)}
+.keys{list-style:none;padding:0}
+.keys li{position:relative;padding-left:1.4em;margin:.45em 0}
+.keys li::before{content:"";position:absolute;left:.25em;top:.72em;width:.5em;height:.5em;border-radius:2px;background:var(--g5)}
+
+/* tables */
+.tw{overflow-x:auto;margin:12px 0 6px;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.93rem;background:#fff}
+th,td{padding:8px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--g8);color:#fff;font-weight:600;position:sticky;top:0}
+tbody tr:nth-child(even){background:#f7f9f3}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.hl td{background:#fff6dc!important;font-weight:600}
+.caption{font-size:.83rem;color:var(--muted);margin:4px 2px 14px}
+td.bad{background:#f8e2dc} td.fair{background:#fbf0d6} td.good{background:#e6f0da} td.exc{background:#cfe5b9}
+
+/* formulas */
+pre.f{background:#16301f;color:#e8f3dc;border-radius:10px;padding:14px 18px;overflow-x:auto;font-family:Consolas,'Courier New',monospace;font-size:.95rem;line-height:1.6;margin:10px 0}
+pre.f .c{color:#9cc472}
+pre.f .r{color:#ffd27a;font-weight:bold}
+.ex{background:#fffdf6;border:1px solid #eadfc6;border-radius:10px;padding:12px 16px;margin:10px 0}
+.ex .t{font-weight:700;color:var(--earth)}
+
+/* charts */
+figure.chart{margin:16px 0;background:#fcfdf9;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+figure.chart figcaption{font-size:.82rem;color:var(--muted);margin-top:8px;line-height:1.5}
+.ctitle{font-weight:700;color:var(--g9);margin-bottom:8px;font-size:1rem}
+svg{max-width:100%;height:auto;display:block}
+svg text{font-family:'Sarabun','Noto Sans Thai','Leelawadee UI',Tahoma,sans-serif}
+.hbar{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:6px 10px;align-items:center;font-size:.9rem}
+.hbar .lb{color:var(--ink);line-height:1.3}
+.hbar .tr{background:#eef1ea;border-radius:6px;height:26px;position:relative}
+.hbar .br{height:100%;border-radius:6px;background:var(--g5);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font-weight:700;font-size:.85rem;min-width:44px}
+.hbar .br.th{background:var(--earth)} .hbar .br.am{background:var(--amber)} .hbar .br.rd{background:var(--red)} .hbar .br.bl{background:var(--blue)}
+.axis{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:10px;font-size:.75rem;color:var(--muted);margin-top:4px}
+.axis .sc{display:flex;justify-content:space-between}
+.cols{display:flex;align-items:flex-end;gap:12px;height:220px;padding:0 6px;border-bottom:2px solid #8a948c;border-left:2px solid #8a948c}
+.cols .c{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.cols .c .bar{width:70%;max-width:70px;background:var(--g5);border-radius:6px 6px 0 0}
+.cols .c .bar.th{background:var(--earth)}
+.cols .c .v{font-size:.82rem;font-weight:700;color:var(--g9);margin-bottom:3px}
+.colx{display:flex;gap:12px;padding:4px 6px 0 8px}
+.colx div{flex:1;text-align:center;font-size:.8rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:12px 0}
+.flow .st{flex:1 1 130px;background:var(--g1);border:1px solid var(--g3);border-radius:10px;padding:8px 10px;font-size:.88rem;text-align:center}
+.flow .st b{display:block;color:var(--g9);font-size:1rem}
+.flow .ar{align-self:center;color:var(--g5);font-weight:700;font-size:1.2rem}
+.flow.bad .st{background:var(--red1);border-color:#e3b0a3}
+.flow.bad .st b{color:var(--red)}
+
+/* reco */
+.rk{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--g8);color:#fff;font-weight:700}
+tr.top .rk{background:var(--amber)}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px 20px 40px}
+.refs h3{margin-top:1.1em}
+.refs ul{font-size:.92rem}
+.refs li{word-break:break-word}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:18px 16px;border-radius:10px}
+  .hero h1{font-size:1.55rem}
+  .kpi .val{font-size:1.45rem}
+  .hbar,.axis{grid-template-columns:110px 1fr}
+}
+@media print{
+  nav.toc{display:none!important}
+  .layout{display:block}
+  body{background:#fff;font-size:12pt}
+  header.hero{background:#fff!important;color:#000;padding:10px 0;border-bottom:3px solid #1f5130}
+  .hero h1,.hero .sub,.hero .meta{color:#000}
+  .hero .exec{background:#f3f3f3;color:#000}
+  .hero .kicker{color:#000;border-color:#999}
+  section{box-shadow:none;border:1px solid #bbb;page-break-inside:auto;break-inside:auto}
+  figure.chart,.callout,.kpi,tr{break-inside:avoid}
+  a{color:#000;text-decoration:none}
+  .refs a::after{content:" (" attr(href) ")";font-size:9pt;color:#444;word-break:break-all}
+  thead th{position:static}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="hero-in">
+    <span class="kicker">สรุปความรู้จากรายงานวิจัย · ต้นน้ำ (แปลง) ถึงหน้าโรงงาน</span>
+    <h1>งานวิจัยอ้อยโลกชี้: คุณภาพอ้อยหน้าโรงงานสำคัญกว่าตันต่อไร่</h1>
+    <p class="sub">สรุปงานวิจัยอ้อยเพื่ออุตสาหกรรมน้ำตาลทั่วโลก ปี 2010–2026 พร้อมบทเรียนสำหรับไทย · ฉบับ ธันวาคม 2569 (Dec 2026)</p>
+    <div class="exec">
+      <b>บทสรุปผู้บริหาร</b> — งานวิจัยทั่วโลกตรงกันว่าน้ำตาลต่อไร่เพิ่มได้เร็วที่สุดจาก <b>พันธุ์สุกแก่เร็ว-ความหวานสูง</b>, <b>การจัดการเก็บเกี่ยว</b> (ตัดสด ส่งหีบเร็ว สิ่งปนเปื้อนน้อย) และ <b>ท่อนพันธุ์ปลอดโรค</b> มากกว่าการเพิ่มปัจจัยการผลิตในแปลง เช่น พันธุ์ Co 0238 ยก recovery โรงงานอินเดียจาก 9.21% เป็น 10.70% ใน 5 ปี แต่เมื่อครองพื้นที่เกิน 80% ก็ถูกเหี่ยวเน่าแดงสายพันธุ์ใหม่ CF13 หักล้าง ส่วนการใส่ N เกินคำแนะนำในออสเตรเลียได้ตันเพิ่มแต่ CCS ลดจนไม่คุ้ม สำหรับไทย การเปลี่ยนแปลงใหญ่สุดในรอบสิบปีอยู่ที่ปลายน้ำ: อ้อยสดขึ้นจากเฉลี่ย 10 ปี 63% เป็น 85% (2567/68) และ 97% (2568/69) โดยการบังคับใช้เพดานอ้อยไฟไหม้รายโรงงานได้ผลกว่าเงินอุดหนุนอย่างเดียว แต่ผลผลิตไทยยังราว 9.2–10.4 ตัน/ไร่ ต่ำกว่าบราซิล (12.4) และอินเดีย (13.3) ราว 15–25% พึ่ง KK3 ที่อ่อนแอต่อใบขาวถึง 85–90% และอาจเสียผลผลิต 24–33% จากโลกร้อน ข้อเสนอที่คุ้มที่สุด: จับคู่วันตัดกับความสุกแก่และคิวหีบ → ตัดถึงหีบ &lt;16 ชม. → ลดความเร็วเดินหน้ารถตัดแทนเร่งพัดลม → ท่อนพันธุ์สะอาด + ตรวจ LAMP → กระจายพันธุ์
+    </div>
+    <div class="meta">ที่มา: รายงาน “งานวิจัยอ้อยเพื่อโรงงานน้ำตาลทั่วโลก” (บันทึกค้นคว้า 5 ชุด รวบรวม ธ.ค. 2569) · หน้านี้สรุปจากรายงานเท่านั้น ตัวเลขทุกตัวมาจากรายงานพร้อมลิงก์แหล่งเดิม · <b>อัปเดต: เพิ่มหัวข้อน้ำฝน</b> (หัวข้อ 8 จากรายงาน “ปริมาณน้ำฝนกับคุณภาพอ้อย” 14 ธ.ค. 2569)</div>
+  </div>
+</header>
+
+<div class="wrap layout">
+<nav class="toc" aria-label="สารบัญ">
+  <div class="ttl">สารบัญ</div>
+  <ul>
+    <li><a href="#kpi">ตัวเลขสำคัญ</a></li>
+    <li><a href="#bg">ที่มา &amp; วิธีอ่าน</a></li>
+    <li><a href="#world">1. การผลิตโลก</a></li>
+    <li><a href="#variety">2. พันธุ์ &amp; จีโนม</a></li>
+    <li><a href="#field">3. การจัดการแปลง</a></li>
+    <li><a href="#pest">4. โรคและแมลง</a></li>
+    <li><a href="#harvest">5. เก็บเกี่ยว &amp; คุณภาพ</a></li>
+    <li><a href="#mill">6. ผลต่อโรงงาน</a></li>
+    <li><a href="#digital">7. ดิจิทัล</a></li>
+    <li><a href="#rain">8. น้ำฝน &amp; คุณภาพอ้อย</a></li>
+    <li><a href="#reco">ข้อเสนอ (เรียงความคุ้มค่า)</a></li>
+    <li><a href="#avoid">สิ่งที่ไม่คุ้มทำ</a></li>
+    <li><a href="#gaps">ช่องว่างความรู้</a></li>
+    <li><a href="#refs">เอกสารอ้างอิง</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<!-- KPI -->
+<section id="kpi">
+  <h2>ตัวเลขสำคัญ (Headline numbers)</h2>
+  <div class="kpis">
+    <div class="kpi earth">
+      <div class="lab">ผลผลิตอ้อยไทย (ตัน/ไร่)</div>
+      <div class="val">9.2–10.4</div>
+      <div class="note">vs บราซิล 12.4 · อินเดีย 13.3 (2023) — ต่ำกว่าราว 15–25%<br>USDA GAIN / AtlasBig <span class="bd sn">snippet</span></div>
+    </div>
+    <div class="kpi">
+      <div class="lab">สัดส่วนอ้อยสดไทย</div>
+      <div class="val">63% → 85% → 97%</div>
+      <div class="note">เฉลี่ย 10 ปี → 2567/68 → 2568/69 (สูงสุดเป็นประวัติการณ์) · USDA GAIN</div>
+    </div>
+    <div class="kpi red">
+      <div class="lab">โรคใบขาว (SCWL)</div>
+      <div class="val">ลดผลผลิตได้ถึง 50%</div>
+      <div class="note">ความเสียหายประเมินราว 1,000 ล้านบาท · ANRES 2025; Sci. Rep. 2021</div>
+    </div>
+    <div class="kpi amber">
+      <div class="lab">อ้อยเสื่อมระหว่างรอหีบ</div>
+      <div class="val">0.35–1.32 <small>CCS/วัน</small></div>
+      <div class="note">ต้น→ปลายฤดู (Rein 2007) · SASRI: purity −1.25%/วัน · แนะนำหีบภายใน 16 ชม.</div>
+    </div>
+    <div class="kpi blue">
+      <div class="lab">ผลผลิตน้ำตาลโลก (ล้านตัน raw value)</div>
+      <div class="val">187.1 → 178.1</div>
+      <div class="note">2025/26 → 2026/27 คาด (−5%) · ไทย 11.5 → 9.5 (−18%) · USDA FAS พ.ย. 2026</div>
+    </div>
+    <div class="kpi earth">
+      <div class="lab">ราคาอ้อยขั้นสุดท้าย 2567/68</div>
+      <div class="val">1,152.62 <small>บาท/ตัน</small></div>
+      <div class="note">ที่ 10 CCS ±69.16 บาท/CCS (1 CCS ≈ 6% ของราคา) · ขั้นต้น 2568/69 เหลือ 890 บาท/ตัน</div>
+    </div>
+    <div class="kpi red">
+      <div class="lab">พึ่งพันธุ์ขอนแก่น 3 (KK3)</div>
+      <div class="val">85–90%</div>
+      <div class="note">ตัวเลขต่างกันตามแหล่ง (FAO AGRIS / SABRAO / ALIC) — KK3 อ่อนแอต่อใบขาว</div>
+    </div>
+    <div class="kpi amber">
+      <div class="lab">โลกร้อน: ผลผลิตต่อพื้นที่ไทย</div>
+      <div class="val">−23.95 ถึง −33.26%</div>
+      <div class="note">แบบจำลองเศรษฐมิติระดับจังหวัด · Pipitpukdee et al. 2020</div>
+    </div>
+    <div class="kpi blue">
+      <div class="lab">ฝน 3 เดือนก่อนตัด → CCS</div>
+      <div class="val">ลดทุกพันธุ์ <small>(20/20)</small></div>
+      <div class="note">ผลลบอย่างมีนัยสำคัญ อ้อยตอ 18 แปลงทั่วไทย · Karapakdee et al. 2015 · ส่วนฝนช่วงอ้อยโตเพิ่มตัน · <a href="#rain">หัวข้อ 8</a></div>
+    </div>
+  </div>
+  <div class="legend" aria-label="คำอธิบายสัญลักษณ์">
+    <div><span class="bd sn">snippet</span> ตัวเลขจากบทคัดย่อ/ผลการค้นหา ผู้ค้นคว้ายังไม่ได้ตรวจกับฉบับเต็ม — ตรวจต้นฉบับก่อนอ้างต่อ</div>
+    <div><span class="bd it">ตีความ</span> การวิเคราะห์ของผู้เขียนรายงาน ไม่ใช่ข้อมูลจากแหล่ง</div>
+    <div><span class="bd cb">Cane Brain</span> ความรู้ภาคสนามไทย (คู่มือ Cane Brain) — ไม่ใช่การอ้างอิงงานวิจัย</div>
+    <div><span class="bd rn">Rein 2007</span> ฐานความรู้วิศวกรรมโรงงานจาก Rein, <i>Cane Sugar Engineering</i> (2007)</div>
+  </div>
+</section>
+
+<!-- background -->
+<section id="bg">
+  <h2>ที่มา วัตถุประสงค์ และวิธีอ่าน</h2>
+  <div class="grid2">
+    <div>
+      <h4>ทำไมความหวานสำคัญ</h4>
+      <ul class="keys">
+        <li>ราคาอ้อยไทยจ่ายตาม <b>น้ำหนัก × ความหวาน</b>: ขั้นสุดท้าย 2567/68 (ครม. อนุมัติ 27 ม.ค. 2569) = <b>1,152.62 บาท/ตัน ที่ 10 CCS ±69.16 บาท/CCS</b> (<a target="_blank" rel="noopener" href="https://www.thaipbs.or.th/news/content/501549">Thai PBS</a>) → 1 CCS ≈ 6% ของราคา</li>
+        <li>ราคาขั้นต้น 2568/69 = <b>890 บาท/ตัน</b> ต่ำกว่าฤดูก่อน 23% ต่ำสุดนับจาก 2563/64 ชาวไร่บางส่วนย้ายไปปลูกมันสำปะหลัง (<a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">USDA FAS GAIN 2026</a>)</li>
+        <li>งานวิจัยกระจายหลายสถาบัน (SRA, SASRI, CTC/EMBRAPA/UNESP, ICAR-SBI, GXAAS, USDA-ARS) ใช้ดัชนีต่างกัน (CCS, ATR/TRS, RV, recovery) และงานเกษตรกับงานวิศวกรรมโรงงานแทบไม่อ้างถึงกัน</li>
+      </ul>
+    </div>
+    <div>
+      <h4>วิธีการและข้อจำกัด</h4>
+      <ul class="keys">
+        <li>บันทึกค้นคว้า 5 ชุด (ธ.ค. 2569): พันธุ์/จีโนม (~15 ครั้ง) · การจัดการแปลง (16) · โรคและแมลง (17) · เก็บเกี่ยว/คุณภาพ (~20) · ดิจิทัล/ภาพรวมโลก (18)</li>
+        <li>หัวข้อผลต่อโรงงานใช้ Rein (2007) และตารางเกณฑ์มาตรฐาน; บริบทไทยเทียบกับ Cane Brain</li>
+        <li><b>แปลงหน่วย: ตัน/ไร่ = ตัน/เฮกตาร์ ÷ 6.25</b> (เช่น 77.7 ÷ 6.25 = 12.4)</li>
+        <li>เข้าถึงฉบับเต็มบางแหล่งไม่ได้ (PMC, Qld DPI ERA, Springer บางส่วน) ตัวเลขหลายค่ามาจากการทดลองเดี่ยว ไม่ใช่ meta-analysis และแทบไม่มีการทดลองในไทยที่วัด CCS โดยตรง</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4.1 world -->
+<section id="world">
+  <h2>1. ภาพรวมการผลิตโลก</h2>
+  <p><b>ไทยส่งออกเป็นอันดับสองของโลก แต่ผลผลิตต่อไร่ต่ำกว่าคู่แข่งหลักราวหนึ่งในสี่</b></p>
+  <ul class="keys">
+    <li>ผลผลิตน้ำตาลโลกสูงสุด <b>187.1 ล้านตัน (2025/26)</b> USDA คาด 2026/27 ลด 5% เหลือ <b>178.1 ล้านตัน</b> จากเอลนีโญ (อินเดีย ไทย) และฝนชุกบราซิลตอนกลางใต้ (TRS ลด) · สต็อกปลายปี <b>39.8 ล้านตัน</b> ต่ำสุดนับจาก 2011/12 · ราคา ICE No.11 สูงขึ้นกว่า 20% (<a target="_blank" rel="noopener" href="https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf">USDA FAS, Nov 2026</a>)</li>
+    <li>ส่งออก 2025/26: ไทย <b>6.2 ล้านตัน</b> (อันดับ 2) รองบราซิล 34.05 ล้านตัน · คาดไทย 2026/27 ฟื้นเป็น 7.0 ล้านตัน</li>
+    <li>โลกปลูกอ้อยราว 26 ล้านเฮกตาร์ ได้อ้อยราว 2,000 ล้านตัน บราซิลราว 39% (<a target="_blank" rel="noopener" href="https://openknowledge.fao.org/server/api/core/bitstreams/df90e6cf-4178-4361-97d4-5154a9213877/content">FAOSTAT Brief 96</a>)</li>
+    <li>OECD-FAO คาดปี 2034 วัตถุดิบน้ำตาลราว <b>24% ของโลก</b> ไปผลิตเอทานอล อินเดีย 22% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://www.oecd.org/en/publications/2025/07/oecd-fao-agricultural-outlook-2025-2034_3eb15914/full-report/sugar_a824c3c3.html">OECD-FAO</a>; <a target="_blank" rel="noopener" href="https://www.chinimandi.com/indias-ethanol-drive-expected-to-use-22-of-sugar-output-by-2034-oecd-fao-report/">ChiniMandi</a>) — ไทยยังนำอ้อย 97% ไปทำน้ำตาล มีโรงงานเอทานอลจากน้ำอ้อย 2 แห่ง (~2.8 ล้านตันอ้อย) หนึ่งแห่งผลิตเพื่อพลาสติกชีวภาพ (<a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">USDA GAIN</a>)</li>
+  </ul>
+
+  <div class="tw"><table>
+    <thead><tr><th>ประเทศ (พันตัน raw value)</th><th class="n">2022/23</th><th class="n">2023/24</th><th class="n">2024/25</th><th class="n">2025/26</th><th class="n">2026/27 (คาด พ.ย. 69)</th></tr></thead>
+    <tbody>
+      <tr><td>บราซิล</td><td class="n">38,050</td><td class="n">45,544</td><td class="n">43,700</td><td class="n">43,295</td><td class="n">40,500</td></tr>
+      <tr><td>อินเดีย</td><td class="n">37,000</td><td class="n">29,500</td><td class="n">28,000</td><td class="n">30,000</td><td class="n">29,500</td></tr>
+      <tr><td>จีน</td><td class="n">8,960</td><td class="n">9,960</td><td class="n">11,160</td><td class="n">12,950</td><td class="n">13,370</td></tr>
+      <tr class="hl"><td>ไทย</td><td class="n">11,059</td><td class="n">8,808</td><td class="n">10,240</td><td class="n">11,528</td><td class="n">9,500 (−18%)</td></tr>
+      <tr><td>ออสเตรเลีย</td><td class="n">4,300</td><td class="n">4,035</td><td class="n">3,810</td><td class="n">3,830</td><td class="n">4,000</td></tr>
+      <tr><td><b>โลก</b></td><td class="n">178,757</td><td class="n">179,599</td><td class="n">181,183</td><td class="n">187,118</td><td class="n">178,083</td></tr>
+    </tbody>
+  </table></div>
+  <div class="caption">ที่มา: <a target="_blank" rel="noopener" href="https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf">USDA FAS Sugar: World Markets and Trade, Nov 2026</a> (ผู้ค้นคว้าสร้างตารางใหม่จาก PDF และตรวจกับเนื้อความแล้ว)</div>
+
+  <div class="grid2">
+    <figure class="chart">
+      <div class="ctitle">ผลผลิตอ้อยต่อไร่: ไทย vs บราซิล vs อินเดีย (ตัน/ไร่)</div>
+      <div class="hbar">
+        <div class="lb">ไทย 2023 <span class="bd sn">snippet</span></div><div class="tr"><div class="br th" style="width:65.7%">9.2</div></div>
+        <div class="lb">ไทย 2567/68</div><div class="tr"><div class="br th" style="width:70%">9.8</div></div>
+        <div class="lb">ไทย 2568/69</div><div class="tr"><div class="br th" style="width:74.3%">10.4</div></div>
+        <div class="lb">ไทย 2569/70 (คาด)</div><div class="tr"><div class="br th" style="width:70%">9.8</div></div>
+        <div class="lb">บราซิล 2023 <span class="bd sn">snippet</span></div><div class="tr"><div class="br" style="width:88.6%">12.4</div></div>
+        <div class="lb">บราซิล 2024/25 (CONAB)</div><div class="tr"><div class="br" style="width:87.9%">~12.3</div></div>
+        <div class="lb">อินเดีย 2023 <span class="bd sn">snippet</span></div><div class="tr"><div class="br bl" style="width:95%">13.3</div></div>
+      </div>
+      <div class="axis"><div></div><div class="sc"><span>0</span><span>3.5</span><span>7</span><span>10.5</span><span>14 ตัน/ไร่</span></div></div>
+      <figcaption>ตัน/เฮกตาร์ → ตัน/ไร่ (÷6.25): ไทย 57.4 · 61.3 · 65.2 · 61.1; บราซิล 77.7 · ~77; อินเดีย 83.3 · ที่มา: <a target="_blank" rel="noopener" href="https://ie.atlasbig.com/agriculture/countries-by-sugarcane-production">AtlasBig (FAOSTAT)</a>, <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">USDA GAIN TH2026-0011</a> (คำนวณจากอ้อย 95.9 · 103.0 · 95.0 ล้านตัน / พื้นที่ 1.565 · 1.579 · 1.556 ล้านเฮกตาร์), <a target="_blank" rel="noopener" href="https://www.dol.gov/sites/dolgov/files/ILAB/Brazil%20Sugarcane%20Report_508.pdf">US DOL ILAB</a></figcaption>
+    </figure>
+    <figure class="chart">
+      <div class="ctitle">ผลผลิตน้ำตาลไทย (พันตัน raw value)</div>
+      <div class="cols">
+        <div class="c"><div class="v">11,059</div><div class="bar th" style="height:80%"></div></div>
+        <div class="c"><div class="v">8,808</div><div class="bar th" style="height:63.7%"></div></div>
+        <div class="c"><div class="v">10,240</div><div class="bar th" style="height:74.1%"></div></div>
+        <div class="c"><div class="v">11,528</div><div class="bar th" style="height:83.4%"></div></div>
+        <div class="c"><div class="v">9,500</div><div class="bar" style="height:68.7%;background:repeating-linear-gradient(45deg,#7a4f27,#7a4f27 6px,#a87d52 6px,#a87d52 12px)"></div></div>
+      </div>
+      <div class="colx"><div>2022/23</div><div>2023/24</div><div>2024/25</div><div>2025/26</div><div>2026/27<br>(คาด)</div></div>
+      <figcaption>แกนตั้งเริ่มที่ 0 (สเกลสูงสุด ~13,800) · แท่งลาย = ค่าคาดการณ์ พ.ย. 2569 · ที่มา: <a target="_blank" rel="noopener" href="https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf">USDA FAS, Nov 2026</a></figcaption>
+    </figure>
+  </div>
+
+  <div class="callout warn"><b class="h">ตัวเลขที่ขัดกัน: น้ำตาลต่อตันอ้อย</b>
+  เนื้อความ USDA GAIN ระบุ สอน. ผลิตได้ “ราว 110 กก./ตันอ้อย” เมื่ออ้อยสด 97% แต่ตารางที่ 3 ในรายงานเดียวกันให้ 100.51 / 103.84 / 103.00 กก./ตัน (ผู้ค้นคว้าอนุมานว่าตรงกับ 2567/68–2569/70) <span class="bd it">ตีความ</span> 110 กก./ตันอาจเป็นค่าช่วงต้นฤดูหรือเป้าหมาย ควรยืนยันกับรายงานปิดหีบของ สอน.</div>
+
+  <div class="callout th"><b class="h">ข้อคิดสำหรับไทย <span class="bd it">ตีความ</span></b>
+  ผลผลิตต่อไร่ที่ต่ำกว่า 15–25% อธิบายได้ส่วนใหญ่ด้วยการปลูกอาศัยน้ำฝน ส่วนน้ำตาลต่อตันอ้อยที่ดีขึ้นตั้งแต่ 2564 มาจากนโยบายอ้อยสด ไทยได้ประโยชน์ส่วนที่ทำง่ายจากปลายน้ำไปเกือบหมดแล้ว — การเพิ่มน้ำตาลต่อไร่ต่อจากนี้ต้องมาจาก <b>ต้นน้ำ: พันธุ์ น้ำ ตอ และโรค</b></div>
+</section>
+
+<!-- 4.2 variety -->
+<section id="variety">
+  <h2>2. พันธุ์ การปรับปรุงพันธุ์ จีโนม และ GM</h2>
+  <p><b>พันธุ์เดียวช่วยยก recovery ได้เร็ว แต่ก็เพิ่มความเสี่ยงให้ทั้งพื้นที่</b></p>
+
+  <h3>ปรากฏการณ์พันธุ์เดียวครองพื้นที่</h3>
+  <div class="tw"><table>
+    <thead><tr><th>กรณี</th><th>ผลดี</th><th>ราคาที่ต้องจ่าย / ข้อควรระวัง</th></tr></thead>
+    <tbody>
+      <tr><td><b>Co 0238</b> อินเดีย (ICAR-SBI Karnal ปล่อยปี 2009 สุกแก่เร็ว)</td>
+        <td>สัดส่วนในรัฐกึ่งร้อน 10% (2014-15) → 66% (2018-19) <span class="bd sn">snippet</span>; recovery โรงงาน 5 รัฐ <b>+1.49 หน่วย (9.21% → 10.70%)</b> 2013-14 ถึง 2017-18 <span class="bd sn">snippet</span>; หรยาณา recovery +1.5–2% ผลผลิต +10–12 ตัน/เฮกตาร์ (<b>1.6–1.9 ตัน/ไร่</b>) (<a target="_blank" rel="noopener" href="https://icar.org.in/node/4869">ICAR</a>; <a target="_blank" rel="noopener" href="https://sugarcane.icar.gov.in/wp-content/uploads/2023/06/pp_03.pdf">ICAR/SBI</a>; <a target="_blank" rel="noopener" href="https://epubs.icar.org.in/index.php/JSR/article/view/101983">J. Sugarcane Res.</a>)</td>
+        <td>อุตตรประเทศครอง <b>~87%</b> (2020-21) → เกิดเหี่ยวเน่าแดงสายพันธุ์ใหม่ <b>CF13</b>; พ.ย. 2024 รัฐประกาศเป็นพันธุ์อ่อนแอ ขอให้เลิกปลูก คาดใช้ 3–5 ปีเปลี่ยนพันธุ์ (<a target="_blank" rel="noopener" href="https://www.downtoearth.org.in/amp/story/agriculture/stem-the-rot">Down To Earth</a>; <a target="_blank" rel="noopener" href="https://iisr.icar.gov.in/iisr/aicrp/download/PIReport-PP-2020-21.pdf">AICRP</a>; <a target="_blank" rel="noopener" href="https://theprint.in/ground-reports/red-rot-is-ravaging-ups-sugarcane-belt-farmers-pinning-hopes-on-scientists-for-a-way-out/3056566/">ThePrint</a>) — ฐานพันธุกรรม Co แคบ ใช้ <i>S. spontaneum</i> เพียง 2 ตัวอย่าง (<a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8502939">Mahadevaiah 2021</a>)</td></tr>
+      <tr><td><b>GT42</b> จีน (ROC22 × Guitang 92-66 รับรอง 2013)</td>
+        <td>สุกแก่เร็ว ไว้ตอดี เป็นพันธุ์อันดับ 1 ของจีนปี 2023; GT42 และ LC05-136 ครองพื้นที่พันธุ์ละกว่า 30% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://aminer.org/pub/6790fc10ae8580e7ff25697a/sugarcane-varieties-gt-and-gt-not-a-flash-in-the-pan-but">Sugar Tech 2025</a>; <a target="_blank" rel="noopener" href="https://castjournals.cast.org.cn/joweb/rdzwxb/EN/PDF/10.3969/j.issn.1000-2561.2025.10.008">Chinese J. Trop. Crops</a>)</td>
+        <td>—</td></tr>
+      <tr class="hl"><td><b>KK3</b> ไทย</td>
+        <td>ทนแล้ง ปลูกในดินอุดมสมบูรณ์ต่ำได้ ผลผลิตสูงและคงที่ในอ้อยปลูกภายใต้แล้ง</td>
+        <td>สัดส่วน ~85% ของผลผลิต (<a target="_blank" rel="noopener" href="https://agris.fao.org/search/fr/records/65df41b40f3e94b9e5d6a2a2">FAO AGRIS</a>) · ~90% ของพื้นที่ (<a target="_blank" rel="noopener" href="https://sabraojournal.org/wp-content/uploads/2025/04/SABRAO-J-Breed-Genet-57-2-504-515-MS24-210.pdf">SABRAO 2025</a>) · 90% เฉพาะพื้นที่กลุ่มมิตรผล (<a target="_blank" rel="noopener" href="https://www.alic.go.jp/content/001176880.pdf">ALIC</a>); <b>อ่อนแอต่อใบขาว</b>; เสียศักยภาพในอ้อยตอเมื่อแล้ง</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="keys">
+    <li>การทดลองปลูกเชื้อใบขาว: พันธุ์ MPT แสดงอาการ 10–15% ช่วงแตกกอ vs KK3 25% และ <b>MPT12-618</b> ให้ผลผลิตอายุ 12 เดือนสูงกว่าอย่างมีนัยสำคัญ (<a target="_blank" rel="noopener" href="https://li01.tci-thaijo.org/index.php/anres/article/view/267444">ANRES 2025</a>) · มิตรผลกำลังพัฒนาพันธุ์มาแทน KK3 เพราะความเสี่ยงพันธุ์เดียว (<a target="_blank" rel="noopener" href="https://alic.go.jp/joho-s/joho07_002189.html">ALIC</a>)</li>
+    <li>KK4 เส้นใยสูง ไว้ตอดีกว่า KK3 แต่น้ำตาลต่ำกว่า <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://www.affrc.maff.go.jp/docs/press/attach/pdf/251001-12.pdf">MAFF/AFFRC</a>) · LK92-11 เป็น “หนึ่งในพันธุ์ที่นิยมมากที่สุด” <span class="bd cb">Cane Brain</span></li>
+    <li>บันทึก FAO ระบุ KK3 “ปล่อยปี 1938” ซึ่งน่าจะผิด (KK3 เป็นพันธุ์ใหม่ของกรมวิชาการเกษตร) <span class="bd it">ตีความ</span> สัดส่วน 85–90% น่าจะหมายถึงบางกลุ่ม/บางภาค แต่การพึ่งพันธุ์เดียวก็ยังสูงมาก</li>
+  </ul>
+
+  <h3>ความก้าวหน้าทางพันธุกรรม: ช้าและเริ่มทรงตัว</h3>
+  <ul class="keys">
+    <li>บราซิล: น้ำตาลเพิ่มเฉลี่ย ~155.7 กก./เฮกตาร์/ปี (<b>~24.9 กก./ไร่/ปี</b>) ตลอด 40 ปี ราวครึ่งหนึ่งจากการปรับปรุงพันธุ์ <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://link.springer.com/10.1007/s12355-021-01012-3">Sugar Tech</a>) · เรอูนียง: ดัชนีเศรษฐกิจ +0.53–1.81%/ปี <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://hal.inrae.fr/hal-02620589/document">HAL-INRAE</a>)</li>
+    <li>ใช้เวลา <b>12–14 ปีต่อพันธุ์</b> ประเมินต้นกล้า 30,000–50,000 ต้น/รอบ; ผลผลิตอ้อยมีความแปรปรวนแบบไม่บวกสะสมสูง และผลผลิตอ้อยกับซูโครสมีสหสัมพันธ์ทางพันธุกรรมต่ำ (<a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8502939">Mahadevaiah 2021</a>; <a target="_blank" rel="noopener" href="https://res.mdpi.com/d_attachment/agronomy/agronomy-10-00585/article_deploy/agronomy-10-00585.pdf">Yadav 2020</a>)</li>
+    <li><span class="bd it">ตีความ</span> โรงงานที่ต้องการน้ำตาลต่อตันเพิ่ม ควรคาดหวังผลจากการปรับปรุงพันธุ์ด้าน <b>ความหวาน (CCS)</b> มากกว่าตันต่อไร่</li>
+  </ul>
+
+  <h3>จีโนม และ Genomic Selection</h3>
+  <ul class="keys">
+    <li>ปี 2024 ประกอบจีโนม <b>R570</b> ครบ 8.7 Gb แยกโครโมโซมได้ ~12 ชุด ระบุยีนต้านทานราสนิม Bru1 (<a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41586-024-07231-4">Healey et al. 2024, Nature</a>) · ก่อนหน้า: SP80-3280 (<a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6884061">GigaScience 2019</a>), CC 01-1940 โคลอมเบีย (<a target="_blank" rel="noopener" href="https://www.frontiersin.org/articles/10.3389/fpls.2021.694859/full">Front. Plant Sci. 2021</a>)</li>
+    <li>GS ออสเตรเลีย: 3,984 สายพันธุ์ × SNP 26K ความแม่นยำ 0.30–0.44 เพิ่มความแม่นการทำนาย CCS และเส้นใย ~5% <b>แต่ไม่ช่วยผลผลิตอ้อย</b>; ผลจำลองชี้อาจเร่งความก้าวหน้าเกือบ 2 เท่า; SNP array ~95 USD/ตัวอย่าง</li>
+  </ul>
+
+  <h3>อ้อย GM / แก้ไขยีน และอ้อยพลังงาน</h3>
+  <ul class="keys">
+    <li><b>CTC 20 Bt</b> (Cry1Ab ต้าน <i>Diatraea</i>) CTNBio อนุมัติ 8 มิ.ย. 2017 เป็นอ้อย GM เชิงพาณิชย์ตัวแรกของโลก: 400 เฮกตาร์ (2018) → ~37,000 (2021/22) คาด 70,000 (2022/23) (<a target="_blank" rel="noopener" href="https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=16248">ISAAA</a>; <a target="_blank" rel="noopener" href="https://www.riotimesonline.com/brazil-planting-of-transgenic-sugarcane-almost-doubles-in-the-new-crop/">Rio Times</a>) <span class="bd it">ตีความ</span> ยังไม่ถึง 1% ของพื้นที่บราซิล · น้ำตาลไม่มีโปรตีน Bt เหลือ US FDA ตรวจทานเสร็จ 2018 (<a target="_blank" rel="noopener" href="https://geneticliteracyproject.org/2018/08/08/fda-approves-sugar-made-from-brazils-first-bt-sugarcane-variety/">GLP</a>)</li>
+    <li>Cana Flex I/II ของ EMBRAPA (CRISPR; II ซูโครสสูงขึ้น) บราซิลจัดว่า <b>ไม่เป็น GM</b> ปลายปี 2021 (<a target="_blank" rel="noopener" href="https://revistapesquisa.fapesp.br/en/sugarcane-editing/">Pesquisa FAPESP</a>) · อินโดนีเซียอนุมัติ NXI-4T ทนแล้ง (ยีน betA) ตั้งแต่ 2013 แต่ตัวเลข +10–30% น้ำตาลยังไม่มีผู้อื่นยืนยัน (<a target="_blank" rel="noopener" href="https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=10989">ISAAA</a>)</li>
+    <li>ไทยยังไม่มีอ้อย GM ที่อนุมัติ (ไม่ได้ตรวจสถานะกฎหมายพืชแก้ไขยีนของไทย)</li>
+    <li>อ้อยพลังงาน (ผสม <i>S. spontaneum</i>): ชีวมวล +~138% เส้นใย +~235% <span class="bd sn">snippet</span> แต่ซูโครสต่ำกว่า (<a target="_blank" rel="noopener" href="https://www.nature.com/articles/s41598-020-78329-8">Sci. Rep. 2020</a>) <span class="bd it">ตีความ</span> เส้นใยสูงเพิ่มภาระลูกหีบและน้ำตาลสูญไปกับชาน → เหมาะเฉพาะโรงงานที่มีรายได้ไฟฟ้าสูง</li>
+  </ul>
+  <div class="callout th"><b class="h">บทเรียนสำหรับไทย</b>
+  เรื่องราวของ Co 0238 (CF13) และ Q124 (ราสนิมส้ม ออสเตรเลีย) ชี้ว่าพันธุ์เดียวที่ครองพื้นที่ให้ผลเร็วแต่ล่มได้ทั้งเขต — สถานการณ์ KK3 85–90% ที่อ่อนแอต่อใบขาวจึงเป็นความเสี่ยงระดับโรงงาน ควรเร่งทดสอบพันธุ์ทนใบขาว (เช่น MPT12-618) และกระจายพันธุ์</div>
+</section>
+
+<!-- 4.3 field -->
+<section id="field">
+  <h2>3. การจัดการแปลง: ปุ๋ย น้ำ ดิน สารเร่งสุก โลกร้อน</h2>
+  <p><b>ใส่ปุ๋ยตามคำแนะนำ งดน้ำก่อนตัดให้ถูกจังหวะ และพักดินด้วยพืชตระกูลถั่ว คุ้มกว่าการเพิ่มปัจจัยการผลิต</b></p>
+
+  <h3>ปุ๋ย: N เกินได้ตันแต่ CCS ลด · K ช่วยตันมากกว่าความหวาน</h3>
+  <ul class="keys">
+    <li>Project Catalyst Mackay 2020 (กรอบ SIX EASY STEPS): N เกินคำแนะนำได้ตันเพิ่มแต่ <b>CCS ที่ลดหักล้างหมด ไม่มีผลได้ทางเศรษฐกิจ</b> (<a target="_blank" rel="noopener" href="https://www.publications.qld.gov.au/dataset/05fe1bbd-1933-4205-851b-a469f915327e/resource/1c9bc0b0-02c6-4929-86ed-ffc6b393624f/download/variable-n-rate-project-catalyst-case-study-mackay-2020.pdf">2020</a>; ยืนยันใน <a target="_blank" rel="noopener" href="https://www.publications.qld.gov.au/dataset/05fe1bbd-1933-4205-851b-a469f915327e/resource/c8152471-ee77-4e3b-aff9-40326bf73d47/download/project-catalyst-2021-economics-summary-report.pdf">2021</a>)</li>
+    <li>SRA RP20: N สูงขึ้น → CCS ตอ 1 และตอ 2 ลดลง (<a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2024/12/RP20-Trial-Results-Site-6.pdf">Site 6</a>) · Aloomba: ยูเรียต่ำกว่าคำแนะนำ 33% ให้รายได้สุทธิสูงกว่าอย่างมีนัยสำคัญ (<a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2024/12/RP20-Case-Studies_Trial-Results_site-19.pdf">Site 19</a>)</li>
+    <li>หลังพักดินด้วยปอเทือง N ต่ำสุด 28 กก.N/เฮกตาร์ (<b>4.5 กก.N/ไร่</b>) ให้กำไรสูงสุด (<a target="_blank" rel="noopener" href="https://publications.qld.gov.au/dataset/05fe1bbd-1933-4205-851b-a469f915327e/resource/30e90962-65cf-4df3-bf0e-e723d8ebc4f1/download/implications-sugarcane-nutrient-management-green-manure-crop-sunn-hemp.pdf">Qld Gov</a>)</li>
+    <li>อ้อยใช้ N จากปุ๋ยได้เพียง <b>20–40%</b> สูญหายได้ถึง 65% (<a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5591824/">Thorburn 2017</a>) · อินเดีย+จีนผลิตอ้อย ~31% ของโลก แต่ใช้ N ~50% ของที่ใช้กับอ้อยทั้งหมด (<a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3084252">PMC3084252</a>)</li>
+    <li>“ห้ามใส่ N หลังอายุ 7–8 เดือน” เพราะอ้อยจะแตกใบใหม่แทนสะสมน้ำตาล <span class="bd cb">Cane Brain</span></li>
+    <li>K ฟลอริดา (14 ฤดู): เพิ่มผลผลิตผ่านตันอ้อย ไม่ใช่ความเข้มข้นซูโครส และซูโครสลดเมื่อใส่เกิน (<a target="_blank" rel="noopener" href="https://edis.ifas.ufl.edu/publication/AG428/pdf">UF/IFAS AG428</a>) · บราซิล K 0–195 กก. K₂O/เฮกตาร์ (0–31 กก./ไร่) ในตอตัดสด: จำนวนลำเพิ่ม pol/purity ไม่เปลี่ยน (<a target="_blank" rel="noopener" href="https://repositorio.unesp.br/server/api/core/bitstreams/28238f10-c770-4092-a59d-ddf14a078e55/content">UNESP</a>)</li>
+    <li><b>งานไทย 2025</b> (ตอ 1 KK3): พ่น KNO₃ หรือ K₂SiO₃ ทางใบแทนการใส่ทางดินได้ผลเทียบเท่า แต่พ่นเสริมบนการใส่ทางดิน <b>ไม่ได้ผลเพิ่ม</b> (<a target="_blank" rel="noopener" href="https://www.frontiersin.org/articles/10.3389/fsoil.2025.1502972/full">Frontiers Soil Sci. 2025</a>)</li>
+    <li>หัวเชื้อตรึง N 5 สายพันธุ์ EMBRAPA: ผลผลิตลำ +22.3 ตัน/เฮกตาร์ (<b>3.6 ตัน/ไร่</b>) แต่วัดการตรึง N ในแปลงไม่ได้ ผลขึ้นกับดินและพันธุ์ (<a target="_blank" rel="noopener" href="https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1077519/1/Yieldofsugarcane.pdf">EMBRAPA</a>)</li>
+  </ul>
+  <div class="callout int"><b class="h">ข้อคิด <span class="bd it">ตีความ</span></b>ไทยยังไม่มีการทดลองอัตรา N ต่อ CCS โดยตรง แต่ความเสี่ยงที่ชาวไร่ใส่ N เกินจนเสีย CCS มีอยู่จริง ส่วน K ควรมองเป็นปัจจัยสำหรับตันอ้อยและอายุตอ ไม่ใช่ปัจจัยเพิ่มความหวาน</div>
+
+  <h3>น้ำ: ความหวานขึ้นกับการงดน้ำก่อนตัด มากกว่าปริมาณน้ำระหว่างฤดู</h3>
+  <ul class="keys">
+    <li>น้ำหยดบราซิล: งดน้ำ <b>~30 วันก่อนตัด</b> ให้น้ำตาลดีที่สุด และซูโครสตอบสนองต่ออากาศเย็นมากกว่าผลผลิตอ้อย (<a target="_blank" rel="noopener" href="https://scielo.br/j/brag/a/XBvSX7BgtCDX6Y7Y9nMGpDs/?lang=en">Bragantia</a>) · แอฟริกาใต้: ให้น้ำขาดระหว่างฤดูไม่กระทบซูโครส ซูโครสขึ้นกับระยะงดน้ำ (<a target="_blank" rel="noopener" href="https://repository.up.ac.za/handle/2263/40346">Univ. Pretoria</a>) · ระยะงดน้ำที่เหมาะแปรตามดินและวันตัด (<a target="_blank" rel="noopener" href="https://publish.csiro.au/AR/A98051">CSIRO</a>)</li>
+    <li>น้ำหยดใต้ดินแบบขาดน้ำบางส่วน ≈ ให้น้ำเต็ม: IAC91-1099 ได้ 157 ตันลำ/เฮกตาร์ (<b>25.1 ตัน/ไร่</b>) น้ำตาล 26.0 ตัน/เฮกตาร์ (<b>4.16 ตัน/ไร่</b>) TRS 165.6 กก./ตัน (<a target="_blank" rel="noopener" href="https://ejfa.me/index.php/journal/article/download/2975/1661">EJFA 2022</a>) · น้ำหยดประหยัดน้ำ 23–31% vs ร่อง (<a target="_blank" rel="noopener" href="https://mdpi.com/2073-4441/10/3/314">MDPI Water 2018</a>) · “น้ำหยดเพิ่มซูโครส 2%” เป็นข้อมูลผู้ขาย ไม่มีงานวิจัยรองรับ (<a target="_blank" rel="noopener" href="https://www.netafim.com/crop/sugarcane/best-practice">Netafim</a>)</li>
+    <li>ไทย/อาเซียน: อ้อย ~<b>80% ปลูกปลายฝนอาศัยน้ำฝน</b> เจอแล้ง 4–6 เดือน (พ.ย.–เม.ย.); รายงานว่าแล้งลดผลผลิตได้ 60–80% (ยังไม่ตรวจกับต้นฉบับ) (<a target="_blank" rel="noopener" href="https://www.mdpi.com/2223-7747/14/5/796">MDPI Plants 14(5):796</a>)</li>
+    <li>ระยะวิกฤตสุดคือย่างปล้อง (3.5–8 เดือน) — น้ำจำกัดให้ช่วงนี้ก่อน และลดน้ำช่วงสุกแก่ (8–12 เดือน) <span class="bd cb">Cane Brain</span></li>
+  </ul>
+
+  <h3>ดินและอ้อยตอ</h3>
+  <ul class="keys">
+    <li>Sugar Yield Decline JV (ออสเตรเลีย 10 ปี): ผลผลิตลดเพราะปลูกซ้ำ รถหนักทับทั้งแปลง ไถพรวนมาก อินทรียวัตถุลด (<a target="_blank" rel="noopener" href="https://era.dpi.qld.gov.au/id/eprint/11006/1/Managing%20yield%20decline%20in%20sugarcane%20cropping%20systems.pdf">Qld DPI</a>) · พักดินด้วยถั่ว/ข้าวโพด 6–12 เดือน <b>อ้อยปลูก +20–30% เฉลี่ย ~+20% ตลอดรอบปลูก+ตอ 3 ปี</b> และลด N รอบถัดไป (<a target="_blank" rel="noopener" href="https://era.dpi.qld.gov.au/id/eprint/11567/1/The%20value%20of%20legume%20breaks%20to%20the%20sugarcane%20cropping%20system%20-%20cumulative%20yields%20for%20the%20next%20cycle%2C%20potential%20cash%20returns%20from%20the%20legume%2C%20and%20duration%20of%20the%20break%20effect.pdf">Qld DPI</a>)</li>
+    <li>กากตะกอนหม้อกรอง/น้ำกากส่า ปรับปรุงดินได้ แต่หลายการทดลองบราซิล <b>ผลผลิตไม่ต่างจากแปลงควบคุม</b> (<a target="_blank" rel="noopener" href="https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1168791/1/6271.pdf">EMBRAPA</a>); น้ำกากส่าเฉพาะจุดทำดินผิวเค็ม (<a target="_blank" rel="noopener" href="https://revistas.fca.unesp.br/index.php/irriga/article/view/4753/3765">Irriga 2023</a>); แบ่งใส่หลายครั้ง TRS ไม่เปลี่ยน ไม่คุ้ม (<a target="_blank" rel="noopener" href="https://scielo.br/j/rcaat/a/BSDLWLDgSqTvHXg9tqxntZw/?lang=en">Rev. Caatinga</a>); อัตรากากตะกอนที่แนะนำ: หว่าน 80–100 ตัน/เฮกตาร์ (12.8–16 ตัน/ไร่) หรือในร่อง 15–30 ตัน/เฮกตาร์ (2.4–4.8 ตัน/ไร่) (<a target="_blank" rel="noopener" href="https://cientifica.dracena.unesp.br/index.php/cientifica/article/download/1057/637/7819">Unesp Científica</a>)</li>
+    <li>อีสาน: บ้านคำม่วง (ขอนแก่น) เผาแล้วสมดุล N ติดลบ P/K ติดลบทุกระบบ (<a target="_blank" rel="noopener" href="https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/9fffa324-c581-447e-ae47-e8eb39513420/content">Kyoto Univ.</a>) · คลุม/กลบใบให้ผลผลิตอ้อยและน้ำตาลสูงกว่าเผา (<a target="_blank" rel="noopener" href="https://agris.fao.org/search/en/records/65dfec0e63b8185d9caffd47">FAO AGRIS</a>) · บ้านไผ่: เผาแตกหน่อเร็วสุด แต่คลุมใบ+พด.1 ได้ลำต่อกอมากกว่าและตอดีกว่า (<a target="_blank" rel="noopener" href="https://li01.tci-thaijo.org/index.php/agkasetkaj/article/download/254766/175753/952253">วารสารเกษตรศาสตร์</a>) · ผลผลิตตออีสานยังต่ำกว่าศักยภาพพันธุ์มาก (<a target="_blank" rel="noopener" href="https://li01.tci-thaijo.org/index.php/agritechjournal/article/view/162531">Thai Agritech</a>)</li>
+    <li>สาเหตุตอทรุด: RSD และใบขาวสะสม (ถูกมองข้ามที่สุด) → รถเหยียบกอ → ดินอัดแน่น → ใส่ปุ๋ยตอช้า; ใส่ปุ๋ยตอภายใน 2–4 สัปดาห์หลังตัด และรื้อแปลงทันทีเมื่อโรคระบบเกินเกณฑ์ <span class="bd cb">Cane Brain</span></li>
+    <li>กล้าชำข้อ (MPB) / ท่อนตาเดียวใช้ท่อนพันธุ์น้อยกว่า ขยายเร็วกว่า (<a target="_blank" rel="noopener" href="https://doaj.org/article/cc0b457a32e1470e82366cc46e47f265">DOAJ 2018</a>; <a target="_blank" rel="noopener" href="https://www.nature.com/articles/s41598-022-27323-3">Otto 2022</a>) แต่ไม่พบตัวเลขผลผลิตเปรียบเทียบ <span class="bd it">ตีความ</span> ประโยชน์ทางอ้อม: กระจายพันธุ์ใหม่และท่อนพันธุ์สะอาดได้เร็วขึ้น ไม่เพิ่ม CCS โดยตรง</li>
+  </ul>
+
+  <h3>สารเร่งสุก: CCS +0.5–2.5 หน่วย แต่น้ำตาลต่อไร่ไม่แน่นอน</h3>
+  <ul class="keys">
+    <li>งานทบทวน: ซูโครส +0.5–2.0 หน่วย ขึ้นกับพันธุ์ อากาศ ชนิดสาร (<a target="_blank" rel="noopener" href="https://agris.fao.org/search/en/records/65df02200f3e94b9e5d405b2">FAO AGRIS</a>)</li>
+    <li>ลุยเซียนา: ไกลโฟเสต 210 g ae/เฮกตาร์ (33.6 g/ไร่) และ trinexapac-ethyl เพิ่มซูโครสทางทฤษฎี 4–12% ใน 7/9 พันธุ์ <b>แต่ซูโครสต่อพื้นที่ไม่เพิ่ม เพราะลำเบาลง</b>; ตัด 49 วันหลังพ่นได้มากกว่า 28 วัน 17% (<a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6586340/">PMC6586340</a>) · ไกลโฟเสตลดผลผลิตอ้อยเฉลี่ย 9% (<a target="_blank" rel="noopener" href="https://repository.lsu.edu/gradschool_dissertations/1362">LSU</a>)</li>
+    <li><b>ไทย:</b> เอทีฟอนกับอ้อยปลูกอายุ 5 เดือน สูงสุด <b>+2.5 CCS ใน K84-69</b> (400 ppm) และ 100 mg/L เหมาะกับอ้อยตอ (<a target="_blank" rel="noopener" href="https://agris.fao.org/search/es/records/65dea1e163b8185d9ca8db1a">FAO AGRIS</a>) · เอธิโอเปีย: สารผสม +1.34–1.42 ตันซูโครส/เฮกตาร์ (0.21–0.23 ตัน/ไร่) (<a target="_blank" rel="noopener" href="https://core.ac.uk/download/528269225.pdf">CORE</a>)</li>
+  </ul>
+  <div class="callout int"><b class="h">ข้อคิด <span class="bd it">ตีความ</span></b>สารเร่งสุกเป็น <b>เครื่องมือจัดคิวตัด</b> มากกว่าเครื่องมือเพิ่มผลผลิต — คุ้มกับอ้อยหีบต้นฤดู พันธุ์ที่ตอบสนอง และพ่นล่วงหน้า 4–7 สัปดาห์; ไม่ควรพ่นเหมา และไกลโฟเสตเสี่ยงต่อตอ งานไทยยังเป็นงานเก่า ไม่มีการทดลองหลายพันธุ์ปี 2015–2026 ที่คิดเป็นน้ำตาลต่อไร่</div>
+
+  <h3>โลกร้อน: ผลประเมินของไทยแย่ที่สุด</h3>
+  <div class="tw"><table>
+    <thead><tr><th>พื้นที่</th><th>ผลคาดการณ์</th><th>แหล่ง</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td>ไทย (เศรษฐมิติรายจังหวัด ข้อมูล 1989–2016)</td><td>ผลผลิตต่อพื้นที่ −23.95 ถึง −33.26% · ผลผลิตรวม −24.9 ถึง −34.9% (ตะวันออกและกลางตอนล่างหนักสุด) → 10 ตัน/ไร่ เหลือ 6.7–7.6 ตัน/ไร่</td><td><a target="_blank" rel="noopener" href="https://mdpi.com/2073-4433/11/4/408">Pipitpukdee 2020</a></td></tr>
+      <tr><td>ไทย</td><td>ความชื้นสัมพัทธ์ อุณหภูมิสูงสุด และ ENSO มีผลอย่างมีนัยสำคัญ</td><td><a target="_blank" rel="noopener" href="https://cuir.car.chula.ac.th/dspace/handle/123456789/82928">CUIR</a></td></tr>
+      <tr><td>บราซิล (แบบจำลองกระบวนการ SSP3-7.0)</td><td>เพิ่มได้ถึง +10% จากผลของ CO₂</td><td><a target="_blank" rel="noopener" href="https://ccarbon.usp.br/?p=3146">USP CCARBON</a></td></tr>
+      <tr><td>กวางสี จีน</td><td>ได้รับผลกระทบน้อย</td><td><a target="_blank" rel="noopener" href="https://doaj.org/article/4482a1ec2ae1407781e4138f550a0ac8">GCB Bioenergy</a></td></tr>
+      <tr><td>เม็กซิโก</td><td>+1–13%</td><td><a target="_blank" rel="noopener" href="https://www.ars.usda.gov/ARSUserFiles/30980500/Potential%20impact%20of%20future%20climate%20change%20on%20sugarcane%20under%20dryland%20conditions%20in%20Mexico.pdf">USDA-ARS</a></td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout th"><b class="h">ข้อคิดสำหรับไทย <span class="bd it">ตีความ</span></b>ผลไทยกับบราซิลเทียบตรง ๆ ไม่ได้ (เศรษฐมิติไม่รวมผล CO₂) และยังไม่มีงานใดคาดการณ์ CCS ภายใต้โลกร้อน — ฤดูหนาวที่อุ่นและสั้นลงน่าจะทำให้อ้อยสุกแก่ตามธรรมชาติน้อยลง พันธุ์สุกแก่เร็ว พันธุ์ทนแล้ง น้ำเสริม และสารเร่งสุกแบบเจาะจงจะมีค่ามากขึ้น</div>
+</section>
+
+<!-- 4.4 pest -->
+<section id="pest">
+  <h2>4. โรคและแมลง</h2>
+  <p><b>โรคใบขาวทำให้ไทยเสียหายราวพันล้านบาท และท่อนพันธุ์สะอาดคือวิธีควบคุมเดียวที่ได้ผล</b></p>
+
+  <h3>โรคใบขาว (SCWL, ไฟโตพลาสมา 16SrXI)</h3>
+  <ul class="keys">
+    <li>ลดผลผลิตได้ถึง <b>50%</b> (<a target="_blank" rel="noopener" href="https://li01.tci-thaijo.org/index.php/anres/article/view/267444">ANRES 2025</a>) · ความเสียหาย ~<b>1,000 ล้านบาท</b> · ฤดู 2554/55 ติดโรคกว่า 27,200 เฮกตาร์ (~170,000 ไร่) ส่วนใหญ่ในอีสานที่ปลูก KK3 (<a target="_blank" rel="noopener" href="https://www.nature.com/articles/s41598-021-94746-9.pdf">Sci. Rep. 2021</a>) · พบในทั้ง 3 ภาคที่ปลูกอ้อย (<a target="_blank" rel="noopener" href="https://link.springer.com/doi/10.1007/s13313-013-0238-7">Australas. Plant Pathol. 2013</a>)</li>
+    <li>ไม่มีสารรักษา แพร่ทางท่อนพันธุ์และเพลี้ยจักจั่น <i>Matsumuratettix hiroglyphicus</i>, <i>Yamatotettix flavovittatus</i></li>
+    <li><b>คู่มือขยายท่อนพันธุ์ปลอดโรคใบขาว</b> (JIRCAS + มข. + หน่วยงานไทย): เพาะเลี้ยงเนื้อเยื่อ → แปลงพันธุ์แยกพื้นที่ → ขยายเป็นลำดับ; การทดสอบพบติดโรคในแปลงรอบข้าง 0–20% (เฉลี่ย 5.8%) โรงงานและชาวไร่ยอมรับ (<a target="_blank" rel="noopener" href="https://www.jircas.go.jp/en/publication/research_results/2020_b10">JIRCAS 2020</a>; <a target="_blank" rel="noopener" href="https://www.jircas.go.jp/en/reports/2020/r20210329">2021</a>)</li>
+    <li>ตรวจ <b>LAMP แบบหลอดปิด: 30 นาทีที่ 63°C</b> (<a target="_blank" rel="noopener" href="https://www.apsnet.org/meetings/annual/meetingarchives/Pages/2018Abstracts.aspx?LID=469">APS 2018</a>) แต่ไพรเมอร์ secA ตรวจไม่พบเชื้อ — การเลือกไพรเมอร์สำคัญ (<a target="_blank" rel="noopener" href="https://elibrary.tsri.or.th/fullP/RDG5850014/RDG5850014_abstract.pdf">TSRI RDG5850014</a>)</li>
+    <li>แช่น้ำร้อน 50°C 2 ชม. “ไม่การันตี 100%” ใช้เป็นมาตรการเสริมเท่านั้น; กอเป็นโรคเกิน ~10–20% ของแปลงควรรื้อทั้งแปลง <span class="bd cb">Cane Brain</span></li>
+  </ul>
+
+  <h3>โรคระบบอื่น — มักไม่แสดงอาการ แต่เสียผลผลิต 10–40%+</h3>
+  <div class="tw"><table>
+    <thead><tr><th>โรค</th><th>ความเสียหายที่รายงาน</th><th>หมายเหตุ / แหล่ง</th></tr></thead>
+    <tbody>
+      <tr><td>ตอแคระแกร็น (RSD)</td><td>เฉลี่ย −37% (ฟิจิ); บราซิล 12–37% ปกติ, ถึง 60% เมื่อขาดน้ำ</td><td>แช่น้ำร้อน 52°C 30 นาทีกำจัดไม่หมด; ฟลอริดา/ลุยเซียนาใช้แปลงพันธุ์เพาะเลี้ยงเนื้อเยื่อ; แช่น้ำร้อนไม่ครบทำ RSD แพร่ในแปลงพันธุ์ (<a target="_blank" rel="noopener" href="https://publish.csiro.au/SP/SP10008">CSIRO</a>; <a target="_blank" rel="noopener" href="https://repositorio.usp.br/bitstreams/07983c13-59d4-46ab-a15b-7757c14720fc">USP</a>; <a target="_blank" rel="noopener" href="https://edis.ifas.ufl.edu/publication/SC002/pdf">UF/IFAS</a>; <a target="_blank" rel="noopener" href="https://publish.csiro.au/CP/fulltext/CP24053">CP24053</a>)</td></tr>
+      <tr><td>แส้ดำ</td><td>&gt;60% ในพันธุ์อ่อนแอ; อุบัติการณ์ +1% → ผลผลิต −~0.6%</td><td>ลดซูโครสและ purity (<a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8703903/">J. Fungi 2021</a>)</td></tr>
+      <tr><td>ใบด่าง</td><td>10–50%</td><td>ลดอัตราการตกผลึก (<a target="_blank" rel="noopener" href="https://mdpi.com/2076-2607/9/9/1984">Microorganisms 2021</a>)</td></tr>
+      <tr><td>ใบเหลือง (ฟลอริดา)</td><td>11–27% แม้ไม่แสดงอาการ</td><td>ผลต่อซูโครสยังขัดกัน (<a target="_blank" rel="noopener" href="https://hal.inrae.fr/hal-02864999/document">HAL INRAE</a>; <a target="_blank" rel="noopener" href="https://www.ars.usda.gov/research/publications/publication/?seqNo115=110740">USDA-ARS</a>)</td></tr>
+      <tr><td>พกกะบุง (จีน)</td><td>เฉลี่ย 38.4%</td><td>(<a target="_blank" rel="noopener" href="https://link.springer.com/10.1007/s10658-022-02566-y">Eur. J. Plant Pathol. 2022</a>)</td></tr>
+      <tr><td>ราสนิมส้ม (ออสเตรเลีย ปี 2000)</td><td>150–210 ล้าน AUD</td><td>ทำลายพันธุ์ Q124 — อีกกรณีพันธุ์เดียวครองแล้วล่ม (<a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2024/12/Do-you-know-your-rusts_2022_D.02.pdf">SRA</a>)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>แมลง: หนอนกอเป็นศัตรูหลัก</h3>
+  <ul class="keys">
+    <li>บราซิลปล่อยแตนเบียน <i>Cotesia flavipes</i> ปีละ <b>กว่า 3 ล้านเฮกตาร์</b> (<a target="_blank" rel="noopener" href="https://repositorio.usp.br/bitstreams/21990e6d-95bd-449c-b58a-bf9028baa413">USP</a>) และใช้ <i>Metarhizium</i> กับ spittlebug (<i>Mahanarva fimbriolata</i> เสียหายได้ถึง 40%) ~2 ล้านเฮกตาร์/ปี มีโรงผลิตชีวภัณฑ์ในฟาร์มกว่า 50 แห่ง (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/brag/a/vT4SDCRJwSfxjjnvM6RgW7M/">Bragantia</a>)</li>
+    <li><b>ปล้องถูกเจาะ +1% → น้ำหนักลำ −2.9% และน้ำตาล −3.3%</b> (เฉลี่ย 16 พันธุ์) และความเสียหายยังเพิ่มแม้ปล่อยแตนเบียนหลายสิบปี (<a target="_blank" rel="noopener" href="https://dx.doi.org/10.1590/1678-992x-2021-0274">Sci. Agric. 2021</a>)</li>
+    <li>เพลี้ยอ้อยขนขาว ยูนนาน: ผลผลิต −35.9% (46.2 ตัน/เฮกตาร์ หรือ <b>7.4 ตัน/ไร่</b>) ซูโครส −6.38% (<a target="_blank" rel="noopener" href="https://www.cambridge.org/core/product/341D44E40FEAC001F67036AA1E8FDE89">Bull. Entomol. Res.</a>) · <i>Eldana</i> แอฟริกาใต้ &gt;60 ล้าน USD/ปี push-pull ช่วยลด (<a target="_blank" rel="noopener" href="https://www.scielo.org.za/j/ae/a/tnqjrzzhGbHBmysBcqwhgFL/?lang=en">African Entomology</a>) · ด้วงหนวดยาว (canegrub) ออสเตรเลียยังพึ่ง imidacloprid ที่พบในน้ำไหลลงแนวปะการัง SRA แนะนำใช้เฉพาะเมื่อสำรวจแล้วจำเป็น (<a target="_blank" rel="noopener" href="https://sugarresearch.com.au/pests/canegrubs/">SRA</a>)</li>
+    <li>หนอนกอเป็นศัตรูอันดับหนึ่งของอ้อยไทย ใช้แตนเบียนไข่ <i>Trichogramma</i> ช่วงอายุ 1–4 เดือน <span class="bd cb">Cane Brain</span> — แต่ไม่พบข้อมูลประสิทธิผลที่ตีพิมพ์ในอ้อยเอเชีย</li>
+    <li>หนอนกอ เพลี้ย แส้ดำ ใบด่าง ลด pol/purity เพิ่มเส้นใยและสี (<a target="_blank" rel="noopener" href="https://repositorio.unesp.br/handle/11449/75300">UNESP</a>; <a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s12355-023-01311-x">Sugar Tech 2023</a>) และอ้อยที่เสียหายเสื่อมเร็วกว่าระหว่างรอหีบ (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/rbent/a/pKfKnG7ywtnTRQ3DGF6v6tS/">Rev. Bras. Entomol.</a>)</li>
+  </ul>
+  <div class="callout th"><b class="h">บทเรียนสำหรับไทย <span class="bd it">ตีความ</span></b>น้ำตาลที่เสีย (3.3%) มากกว่าน้ำหนักที่เสีย (2.9%) แปลว่าหนอนกอทำให้ CCS ลดด้วย ชาวไร่ที่ขายตาม CCS เสียสองทาง และ <b>อ้อยที่ถูกเจาะควรได้คิวหีบเร็ว</b> (ยังไม่มีงานวัดเด็กซ์แทรนจากแผลหนอนเจาะโดยตรง) · ใบขาว: ท่อนพันธุ์สะอาด + LAMP คือแกนหลัก น้ำร้อนเป็นเพียงมาตรการเสริม</div>
+</section>
+
+<!-- 4.5 harvest -->
+<section id="harvest">
+  <h2>5. การเก็บเกี่ยวและคุณภาพอ้อย</h2>
+  <p><b>ไทยลดอ้อยไฟไหม้จาก 61% เหลือราว 3% ในหกฤดู</b> — ตัวเลขที่ดูขัดกันส่วนใหญ่ต่างเพราะวัดคนละช่วงเวลา</p>
+
+  <figure class="chart">
+    <div class="ctitle">สัดส่วนอ้อยไฟไหม้ของไทย (% ทั้งฤดู) 2561/62–2568/69</div>
+    <svg viewBox="0 0 640 330" role="img" aria-label="กราฟแท่งสัดส่วนอ้อยไฟไหม้ไทยรายฤดู">
+      <g stroke="#d9ddd2" stroke-width="1">
+        <line x1="50" y1="250" x2="625" y2="250"/><line x1="50" y1="187.1" x2="625" y2="187.1"/><line x1="50" y1="124.3" x2="625" y2="124.3"/><line x1="50" y1="61.4" x2="625" y2="61.4"/>
+      </g>
+      <g font-size="12" fill="#5b665e" text-anchor="end">
+        <text x="44" y="254">0</text><text x="44" y="191">20</text><text x="44" y="128">40</text><text x="44" y="65">60</text>
+      </g>
+      <text x="14" y="150" font-size="12" fill="#5b665e" transform="rotate(-90 14 150)" text-anchor="middle">% อ้อยไฟไหม้</text>
+      <line x1="50" y1="133.7" x2="625" y2="133.7" stroke="#2d5d86" stroke-width="1.5" stroke-dasharray="6 4"/>
+      <text x="622" y="128" font-size="11.5" fill="#2d5d86" text-anchor="end">ค่าเฉลี่ย 10 ปี ~37%</text>
+      <g>
+        <rect x="62" y="58" width="46" height="192" fill="#a8402a" rx="3"/>
+        <rect x="133" y="94" width="46" height="156" fill="#a8402a" rx="3"/>
+        <rect x="204" y="167" width="46" height="83" fill="#b9821d" rx="3"/>
+        <rect x="275" y="164.3" width="46" height="85.7" fill="#b9821d" rx="3"/>
+        <rect x="346" y="147" width="46" height="103" fill="#b9821d" rx="3"/>
+        <rect x="417" y="155.7" width="46" height="94.3" fill="#b9821d" rx="3" opacity=".75"/>
+        <rect x="488" y="202.9" width="46" height="47.1" fill="#4f8f45" rx="3"/>
+        <rect x="559" y="240.6" width="46" height="9.4" fill="#2c6b3c" rx="3"/>
+      </g>
+      <g font-size="12.5" font-weight="700" fill="#1e2a22" text-anchor="middle">
+        <text x="85" y="52">61.11</text><text x="156" y="88">49.65</text><text x="227" y="161">26.42</text><text x="298" y="158">27.27</text><text x="369" y="141">32.78</text><text x="440" y="150">~30</text><text x="511" y="197">~15</text><text x="582" y="234">~3</text>
+      </g>
+      <g font-size="12" fill="#1e2a22" text-anchor="middle">
+        <text x="85" y="268">2561/62</text><text x="156" y="268">2562/63</text><text x="227" y="268">2563/64</text><text x="298" y="268">2564/65</text><text x="369" y="268">2565/66</text><text x="440" y="268">2566/67</text><text x="511" y="268">2567/68</text><text x="582" y="268">2568/69</text>
+      </g>
+      <g font-size="10.5" fill="#7a4f27" text-anchor="middle">
+        <text x="227" y="288">↑ เงินอ้อยสด 120 บ./ตัน</text><text x="227" y="301">หักไฟไหม้ 30 บ./ตัน</text>
+        <text x="540" y="288">↑ เพดานรายโรงงาน + หักขั้นบันได</text><text x="540" y="301">+ คำสั่งห้ามรับซื้อ</text>
+      </g>
+      <text x="335" y="324" font-size="11" fill="#5b665e" text-anchor="middle">ฤดูการผลิต (พ.ศ.) · แท่งจาง 2566/67 = ค่าเฉลี่ยจากข่าว</text>
+    </svg>
+    <figcaption>ที่มา: 2561/62–2565/66 <a target="_blank" rel="noopener" href="https://ap.fftc.org.tw/node/3596">FFTC-AP</a> · 2566/67 <a target="_blank" rel="noopener" href="https://www.nationthailand.com/blogs/sustainability/40045324">Nation Thailand</a> (~30, ข่าว) · 2567/68 และ 2568/69 ทั้งฤดู + ค่าเฉลี่ย 10 ปี <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">USDA GAIN</a> (รายงานลงวันที่ 20 เม.ย. 69). ค่าระหว่างฤดู: 2567/68 = 19.57 → 18.72% ณ 11 → 16 ม.ค. 68 (<a target="_blank" rel="noopener" href="https://www.bangkokpost.com/business/general/2948207/big-sugar-harvest-faces-burning-checks">Bangkok Post</a>); 2568/69 = 2.37% ช่วง 1 ธ.ค. 68–~27 ม.ค. 69 อ้อย 40.06 ล้านตัน (<a target="_blank" rel="noopener" href="https://www.thaipbs.or.th/news/content/501549">Thai PBS</a>). ตัวเลข 3.8% ของกลุ่มชาวไร่ (<a target="_blank" rel="noopener" href="https://www.chinimandi.com/?p=211340">ChiniMandi</a>) ยังไม่ยืนยัน</figcaption>
+  </figure>
+
+  <ul class="keys">
+    <li>อัตราหักอ้อยไฟไหม้ขั้นบันได 2567/68: แหล่งหนึ่ง 30–100 บาท/ตัน อีกแหล่ง 30–130 บาท/ตัน — ควรตรวจกับประกาศ สอน. (<a target="_blank" rel="noopener" href="https://www.bangkokpost.com/business/general/2948207/big-sugar-harvest-faces-burning-checks">Bangkok Post</a>)</li>
+    <li><span class="bd it">ตีความ</span> ช่วงเงินจูงใจอัตราเดียว (2564/65–2565/66) อ้อยไฟไหม้ยัง 27–33% แม้ใช้งบ ~14,400 ล้านบาท ภายใน ก.ย. 2565 (<a target="_blank" rel="noopener" href="https://www.bangkokpost.com/thailand/general/2642219/government-mulls-ways-to-stop-field-burning">Bangkok Post</a>) ลดลงชัดเมื่อใช้เพดานรายโรงงาน (สอน. ขอให้ต่ำกว่า 10% เตือนโรงงานที่เกิน 25%) + หักขั้นบันได + ห้ามรับซื้อ (<a target="_blank" rel="noopener" href="https://nationthailand.com/news/general/40044838">Nation Thailand</a>) → <b>การบังคับใช้ได้ผลกว่าแรงจูงใจด้านราคาอย่างเดียว</b></li>
+    <li>ผลข้างเคียง: เพดานรายวันทำให้เกิดคิวรถ เพิ่มเวลาตัดถึงหีบ (<a target="_blank" rel="noopener" href="https://czapp.com/?p=48929">CZApp</a>) · บราซิล: กฎหมายเซาเปาโล 2002 + ข้อตกลง UNICA 2007 เลื่อนเส้นตายพื้นที่ใช้เครื่องจักรเป็น 2014 (<a target="_blank" rel="noopener" href="https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1035566/1/2015AA023.pdf">Embrapa</a>) หลังเลิกเผาผลผลิตทรงตัวและแปรปรวนขึ้นจากดินอัดแน่น <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://static.even3.com/anais/1494910.pdf">Even3</a>)</li>
+  </ul>
+
+  <h3>การปรับรถตัด: ลดความเร็วเดินหน้า ไม่ใช่เร่งพัดลม</h3>
+  <div class="grid2">
+    <div>
+      <ul class="keys">
+        <li>SRA: รอบพัดลมแยกใบมีผลต่อการสูญเสียอ้อยมาก แต่ลดสิ่งปนเปื้อนได้น้อย — <b>เกิน ~800 rpm</b> (John Deere มาตรฐาน) อ้อยหลุดทิ้งเพิ่มเร็ว สูญเสียถึง <b>1,500 AUD/เฮกตาร์ (~240 AUD/ไร่)</b> (<a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2025/04/Harvesting_Best_Practice_Origins_IS14025.pdf">SRA IS14025</a>)</li>
+        <li>ลดความเร็วเดินหน้า → อ้อยเข้าเครื่องน้อยลง แยกใบสะอาดขึ้นที่รอบพัดลมต่ำ ลดอ้อยหลุด กอช้ำ ดินปน (<a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2017/02/Harvesting-Best-Practice-Manual-FINAL-LR.pdf">SRA HBP Manual</a>)</li>
+        <li>เร่งพัดลมเพื่อให้สะอาด: น้ำตาลหลุดทิ้งเพิ่มเฉลี่ย 0.15 ตัน/เฮกตาร์ (<b>24 กก.น้ำตาล/ไร่</b>) สิ่งปนเปื้อนไม่ลดอย่างมีนัยสำคัญ (<a target="_blank" rel="noopener" href="https://era.dpi.qld.gov.au/id/eprint/7315/1/Economic%20evaluation%20of%20sugarcane%20harvesting%20best.pdf">Qld DPI</a>)</li>
+        <li>รถตัดมีใบปนมากกว่า ตัดมือมีดินปนมากกว่า (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/bMm7jRXJDqxnp3L465wL3CK/?lang=en">Scientia Agricola</a>)</li>
+      </ul>
+    </div>
+    <figure class="chart">
+      <div class="ctitle">ลุยเซียนา: รอบพัดลม vs สิ่งปนเปื้อน (%) <span class="bd sn">snippet</span></div>
+      <div class="hbar">
+        <div class="lb">1,050 rpm</div><div class="tr"><div class="br" style="width:48.4%">12.1%</div></div>
+        <div class="lb">850 rpm</div><div class="tr"><div class="br am" style="width:75.6%">18.9%</div></div>
+        <div class="lb">650 rpm</div><div class="tr"><div class="br rd" style="width:90.8%">22.7%</div></div>
+      </div>
+      <div class="axis"><div></div><div class="sc"><span>0</span><span>12.5</span><span>25%</span></div></div>
+      <figcaption>ทุกค่าคุณภาพที่โรงงานแย่ลงตามสิ่งปนเปื้อน: เส้นใย pol purity %extraction อัตราหีบ ปริมาณตะกอน · ที่มา: <a target="_blank" rel="noopener" href="https://agris.fao.org/search/en/providers/122535/records/65df7dc40f3e94b9e5d921ae">FAO AGRIS</a> — หมายเหตุ: ข้อมูลนี้ไม่ขัดกับข้อเสนอ “ไม่เร่งพัดลม” เพราะพัดลมแรงทำให้อ้อยหลุดทิ้งในแปลง (SRA, Qld DPI)</figcaption>
+    </figure>
+  </div>
+
+  <h3>เวลาตัดถึงหีบ (Harvest-to-crush delay)</h3>
+  <ul class="keys">
+    <li>SASRI: purity −<b>~1.25%/วัน</b> (≈ RV −~2% หรือซูโครส −~2.2%/วัน) เด็กซ์แทรนและโอลิโกแซ็กคาไรด์ทำให้โรงงานสูญเสียเพิ่มอีกอย่างน้อย 20% ภายใน 96 ชม.; เผาตอนเย็นเพิ่มเวลารอ 10–11 ชม. เผาครั้งละ 2 วันเพิ่มอีก 24 ชม.; <b>อ้อยท่อน (billet) เสื่อมเร็วกว่าอ้อยทั้งลำมาก</b> · ออสเตรเลียกำหนดไม่เกิน ~12 ชม. ก่อนหักเงิน (<a target="_blank" rel="noopener" href="https://sasri.org.za/wp-content/uploads/Information_Sheets/IS_15.3-Harvest-to-crush-delays.pdf">SASRI IS 15.3</a>)</li>
+    <li>คู่มือ SASRI อีกบท: ~0.75 หน่วย RV ต่อ 24 ชม. <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://sasri.org.za/download/159/4-cane-quality-management/29455/4-5-managing-deterioration-losses-in-cane-quality-between-harvesting-and-crushing.pdf">SASRI 4.5</a>)</li>
+    <li>งานอีสาน: แมนนิทอลและกรดแล็กติกบอกการลดลงของ purity ในอ้อยสดได้ดีกว่าเด็กซ์แทรน <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://www.scribd.com/document/602197218/IJPTI070103SUKYAI-261389">Sukyai et al.</a>) — มีประโยชน์ต่อการเลือกตัวชี้วัดของโรงงานที่รับอ้อยสด 97%</li>
+  </ul>
+
+  <h3>ระบบจ่ายเงินตามคุณภาพ</h3>
+  <div class="tw"><table>
+    <thead><tr><th>ประเทศ</th><th>ดัชนี / ระบบ</th><th>หมายเหตุ</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td>ไทย</td><td>CCS</td><td>ขั้นต้น 2567/68 = 1,160 บาท/ตันที่ 10 CCS อัตราปรับ 69.60 หรือ 66 บาท/CCS (แหล่งต่างกัน) (<a target="_blank" rel="noopener" href="https://www.thaipbs.or.th/news/content/346617">Thai PBS</a>; <a target="_blank" rel="noopener" href="https://www.thansettakij.com/business/trade-agriculture/616862">ฐานเศรษฐกิจ</a>) · ขั้นสุดท้าย 1,152.62 ±69.16 บาท/CCS</td></tr>
+      <tr><td>ออสเตรเลีย</td><td>CCS</td><td>NIR ออนไลน์กับน้ำอ้อยหีบแรกจ่ายเงินตั้งแต่ 1998 (<a target="_blank" rel="noopener" href="https://sasta.co.za/download/7/2000-2009/1621/2003_schaffler_on-line-analysis-of-quality-2.pdf">SASTA 2003</a>); NIR บนอ้อยฉีก SEP 0.46% สำหรับอ้อยสุทธิ (<a target="_blank" rel="noopener" href="https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_crossref_primary_10_1255_jnirs_884">JNIRS</a>)</td></tr>
+      <tr><td>บราซิล</td><td>ATR = 9.5263 × PC + 9.05 × ARC</td><td>(<a target="_blank" rel="noopener" href="https://edisciplinas.usp.br/pluginfile.php/3116035/mod_resource/content/1/Manual%20do%20Consecana.pdf">Manual CONSECANA</a>)</td></tr>
+      <tr><td>แอฟริกาใต้</td><td>RV</td><td>—</td></tr>
+      <tr><td>อินเดีย</td><td>FRP 340 รูปี/ควินทัลที่ recovery 10.25% (2024-25)</td><td>หลายรัฐจ่าย SAP ไม่ผูก recovery → แรงจูงใจด้านคุณภาพอ่อน (<a target="_blank" rel="noopener" href="https://www.narendramodi.in/cabinet-approves-frp-of-sugarcane-payable-by-sugar-factories-for-sugar-season-2024-25">PM India</a>; <a target="_blank" rel="noopener" href="https://www.niti.gov.in/sites/default/files/2021-08/10_Report_of_the_Task_Force_on_Sugarcan_%20and_Sugar_Industry_0.pdf">NITI Aayog</a>)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">ประเด็นสำคัญ: เกือบทุกระบบยังวัดสิ่งปนเปื้อนเป็นประจำไม่ได้ จึงไม่ได้นำไปคิดในราคาอ้อย (<a target="_blank" rel="noopener" href="https://repository.lsu.edu/chem_engineering_pubs/729">LSU</a>)</p>
+
+  <h3>ใบอ้อยสำหรับพลังงาน</h3>
+  <ul class="keys">
+    <li>ตัดสดทิ้งใบในแปลง ~10–20 ตันแห้ง/เฮกตาร์ (<b>1.6–3.2 ตัน/ไร่</b>) (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/FqKN5tGtcDb98TPgCV8VGVD/?lang=en">Scientia Agricola</a>) · อัดฟ่อนใบเพิ่มไฟฟ้าส่วนเกินได้ถึง 57% (<a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s12155-019-10014-9">BioEnergy Res. 2019</a>)</li>
+    <li>เก็บใบมากับอ้อย (integral harvest) → สิ่งปนเปื้อนเพิ่ม และสถานีทำความสะอาดแห้งทำน้ำตาลหายกับเศษลำ 1.1–4.9% (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/bMm7jRXJDqxnp3L465wL3CK/?lang=en">Scientia Agricola</a>) · ไทยมีกองทุนรับซื้อใบ/ยอดอ้อยเพื่อโรงไฟฟ้าแล้ว (<a target="_blank" rel="noopener" href="https://www.nationthailand.com/blogs/sustainability/40045324">Nation Thailand</a>)</li>
+  </ul>
+  <div class="callout th"><b class="h">บทเรียนสำหรับไทย</b>เลิกเผาสำเร็จแล้ว แต่ความเสี่ยงใหม่คือ <b>อ้อยท่อนจากรถตัดที่มีใบปนและรอหีบนาน</b> — คุมด้วยการลดความเร็วเดินหน้ารถตัด (ไม่เร่งพัดลมเกิน ~800 rpm) และวางคิวไม่ให้เพดานรายวันกลายเป็นคิวรอยาว</div>
+</section>
+
+<!-- 4.6 mill -->
+<section id="mill">
+  <h2>6. ผลของคุณภาพอ้อยต่อโรงงานน้ำตาล</h2>
+  <p><b>น้ำตาลที่เสียไปในแปลงทำให้เสียซ้ำอีกครั้งในโรงงาน</b> — อ้างอิงหลัก <span class="bd rn">Rein 2007</span></p>
+
+  <h3>สูตร CCS: การเสื่อมถูกลงโทษสองทาง</h3>
+<pre class="f"><span class="c"># สูตรอย่างง่าย (Rein, Cane Sugar Engineering 2007)</span>
+CCS    = (Pol − (Brix − Pol) × 0.4) × 0.74
+Purity = Pol ÷ Brix × 100</pre>
+  <div class="ex"><span class="t">ตัวอย่าง (ค่าสมมติ)</span>
+<pre class="f">อ้อยสด:      Pol 16.5, Brix 18.5
+             CCS = (16.5 − 2.0 × 0.4) × 0.74 = 15.7 × 0.74 = <span class="r">11.62</span>
+ทิ้งไว้นาน:   ซูโครส 0.5 หน่วยเปลี่ยนเป็นน้ำตาลรีดิวซ์ (ยังนับใน Brix)
+             Pol 16.0, Brix ~18.5
+             CCS = (16.0 − 2.5 × 0.4) × 0.74 = <span class="r">11.10</span>
+ผลต่าง:      −0.52 CCS ≈ 0.52 × 69.16 ≈ <span class="r">36 บาท/ตัน</span></pre>
+  <span class="bd it">ตีความ</span> pol ที่หายทุก 1 หน่วยทำให้ CCS ลด ~1.04 หน่วย (1.4 × 0.74) เพราะซูโครสหายหนึ่งส่วน และสารที่ไม่ใช่ซูโครสที่เพิ่มขึ้นถูกหักอีก 0.4 เท่า · สูตรที่ สอน. ใช้จริงอิง pol/brix น้ำอ้อยหีบแรกร่วมกับเส้นใย ควรตรวจสัมประสิทธิ์ปัจจุบันกับ สอน. ก่อนคำนวณจริง <span class="bd cb">Cane Brain</span>
+  </div>
+
+  <h3>อัตราการเสื่อมขึ้นกับช่วงฤดู</h3>
+  <div class="grid2">
+    <figure class="chart">
+      <div class="ctitle">CCS ที่ลดลงต่อวันระหว่างรอหีบ <span class="bd rn">Rein 2007</span></div>
+      <div class="hbar">
+        <div class="lb">ต้นฤดู<br><small>0.015/ชม.</small></div><div class="tr"><div class="br" style="width:26.5%">0.35</div></div>
+        <div class="lb">กลางฤดู<br><small>0.042/ชม.</small></div><div class="tr"><div class="br am" style="width:75.8%">1.0</div></div>
+        <div class="lb">ปลายฤดู<br><small>0.055/ชม.</small></div><div class="tr"><div class="br rd" style="width:100%">1.32</div></div>
+      </div>
+      <div class="axis"><div></div><div class="sc"><span>0</span><span>0.66</span><span>1.32 CCS/วัน</span></div></div>
+      <figcaption>ที่มา: Rein, Cane Sugar Engineering (2007) · สอดคล้องกับ SASRI (purity −~1.25%/วัน, <a target="_blank" rel="noopener" href="https://sasri.org.za/wp-content/uploads/Information_Sheets/IS_15.3-Harvest-to-crush-delays.pdf">IS 15.3</a>)</figcaption>
+    </figure>
+    <figure class="chart">
+      <div class="ctitle">มูลค่าที่เสียต่อวันที่รอหีบ (บาท/ตันอ้อย) <span class="bd it">ตีความ</span></div>
+      <div class="hbar">
+        <div class="lb">ต้นฤดู</div><div class="tr"><div class="br th" style="width:26.4%">~24</div></div>
+        <div class="lb">กลางฤดู</div><div class="tr"><div class="br th" style="width:75.8%">~69</div></div>
+        <div class="lb">ปลายฤดู</div><div class="tr"><div class="br rd" style="width:100%">~91</div></div>
+      </div>
+      <div class="axis"><div></div><div class="sc"><span>0</span><span>45</span><span>91 บาท/ตัน</span></div></div>
+      <figcaption>คำนวณที่ 69.16 บาท/CCS (ราคาขั้นสุดท้าย 2567/68) · แปลง 11 ตัน/ไร่ ช้า 1 วันปลายฤดู ≈ ~1,000 บาท/ไร่ — สูงกว่าค่าปรับอ้อยไฟไหม้เดิม (30 บาท/ตัน) หลายเท่า</figcaption>
+    </figure>
+  </div>
+  <ul class="keys">
+    <li>ใน 14 ชม. แรก การสูญเสีย 93% มาจากจุลินทรีย์ · <b>แนะนำหีบภายใน 16 ชม.</b> หลังตัด</li>
+    <li>อ้อยสด CCS สูงกว่าอ้อยไฟไหม้ 0.5–1.0 หน่วย · อ้อยไฟไหม้เสีย pol 0.3–0.5%/วัน และเริ่มเกิดเด็กซ์แทรนหลัง 24 ชม. <span class="bd rn">Rein 2007</span></li>
+  </ul>
+
+  <h3>เด็กซ์แทรน purity และ BHR</h3>
+  <ul class="keys">
+    <li>เด็กซ์แทรน <b>&gt;2,000 ppm = ระดับวิกฤต</b>: น้ำอ้อยหนืด ทำใสยาก อาจอุดตันถังตกผลึก</li>
+    <li>อ้อยค้าง &gt;24 ชม.: กรดแล็กติกสูง คุม pH ยาก purity ลด สีเข้ม yield ลด ~1%/วัน · น้ำอ้อย purity &lt;80% → น้ำตาลติดค้างในกากน้ำตาลมากขึ้น <span class="bd rn">Rein 2007</span></li>
+  </ul>
+<pre class="f"><span class="c"># Boiling House Recovery (Rein 2007)</span>
+BHR = (Pty_syrup − Pty_FM) ÷ ((100 − Pty_FM) × Pty_syrup) × 10,000</pre>
+  <div class="ex"><span class="t">ตัวอย่าง: purity น้ำเชื่อมลด 3 จุด (กากน้ำตาลสุดท้าย purity 35 คงที่)</span>
+<pre class="f">น้ำเชื่อม purity 86:  BHR = 51 ÷ (65 × 86) × 10,000 = <span class="r">91.2%</span>
+น้ำเชื่อม purity 83:  BHR = 48 ÷ (65 × 83) × 10,000 = <span class="r">89.0%</span>
+→ purity −3 จุด ⇒ BHR −~2.2 จุด  (อ้อยไฟไหม้ / อ้อยค้าง)</pre></div>
+
+  <h3>สิ่งปนเปื้อน (ใบ ยอด ดิน): กระทบทั้งการสกัดและกำลังหีบ</h3>
+  <ul class="keys">
+    <li><b>สิ่งปนเปื้อน +1% → CCS −0.15–0.20 หน่วย</b> · ยอด/ใบ +1% → กำลังหีบ −~3% · Brix ต่ำลงต้องระเหยน้ำมากขึ้น purity ต่ำ ตกผลึกช้า · ดิน/ทรายทำอุปกรณ์สึก ตะกอนมาก เสียน้ำตาลกับกากตะกอน <span class="bd rn">Rein 2007</span></li>
+    <li><span class="bd it">ตีความ</span> CCS −0.15–0.20 ต่อสิ่งปนเปื้อน 1% ≈ 10–14 บาท/ตัน ในระบบราคาไทย</li>
+    <li>เส้นใยจากใบ +0.1% → การกู้น้ำตาล −0.9% <span class="bd sn">snippet</span> (งานออสเตรเลียอ้างใน <a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/bMm7jRXJDqxnp3L465wL3CK/?lang=en">Scientia Agricola</a>) · เส้นใยสูงยังกดอัตราหีบ (<a target="_blank" rel="noopener" href="https://elibrary.sugarresearch.com.au/bitstream/handle/11079/15541/Chapter%2017%20Sugar%20Milling.pdf">SRA Sugar Milling ch.17</a>)</li>
+    <li>ไม่พบงานที่วัดผลสิ่งปนเปื้อนต่อสีน้ำตาลดิบ (ICUMSA) หรือเถ้าเป็นตัวเลข — พูดได้เพียงเชิงกลไก</li>
+  </ul>
+<pre class="f"><span class="c"># น้ำตาลสูญไปกับชานอ้อย (Rein 2007)</span>
+Loss in Bagasse = (Bag%Cane × Pol%Bag) ÷ Pol%Cane
+
+<span class="c"># ผลรวม</span>
+Overall Recovery = Extraction × BHR ÷ 100</pre>
+  <div class="ex"><span class="t">ตัวอย่างผลรวมต่อ Overall Recovery</span> <span class="bd it">ตีความ</span> <small>(ตัวอย่างสร้างขึ้นเพื่ออธิบายกลไก ไม่ใช่ข้อมูลโรงงานจริง)</small>
+    <div class="flow">
+      <div class="st">อ้อยคุณภาพดี<b>Extraction 96.5%</b></div><div class="ar">×</div>
+      <div class="st">BHR<b>91.2%</b></div><div class="ar">=</div>
+      <div class="st">Overall Recovery<b>88.0%</b></div>
+    </div>
+    <div class="flow bad">
+      <div class="st">สิ่งปนเปื้อนสูง + ค้างนาน<b>Extraction 95.5%</b></div><div class="ar">×</div>
+      <div class="st">BHR<b>89.0%</b></div><div class="ar">=</div>
+      <div class="st">Overall Recovery<b>85.0%</b></div>
+    </div>
+    recovery −3 จุด ⇒ น้ำตาลน้อยลง ~3.4% จากอ้อยปริมาณเท่าเดิม
+  </div>
+
+  <h3>เกณฑ์คุณภาพอ้อยหน้าโรงงาน</h3>
+  <div class="tw"><table>
+    <thead><tr><th>ตัวชี้วัด</th><th>แย่</th><th>พอใช้</th><th>ดี</th><th>ดีเยี่ยม</th></tr></thead>
+    <tbody>
+      <tr><td>Pol % อ้อย</td><td class="bad">&lt;10</td><td class="fair">10–12</td><td class="good">12–14</td><td class="exc">&gt;14</td></tr>
+      <tr><td>Purity %</td><td class="bad">&lt;80</td><td class="fair">80–85</td><td class="good">85–88</td><td class="exc">&gt;88</td></tr>
+      <tr><td>เส้นใย % อ้อย</td><td class="bad">&gt;16</td><td class="fair">14–16</td><td class="good">12–14</td><td class="exc">11–13</td></tr>
+      <tr><td>สิ่งปนเปื้อน %</td><td class="bad">&gt;7</td><td class="fair">5–7</td><td class="good">3–5</td><td class="exc">&lt;3</td></tr>
+      <tr><td>อ้อยไฟไหม้ %</td><td class="bad">&gt;50</td><td class="fair">20–50</td><td class="good">5–20</td><td class="exc">&lt;5</td></tr>
+      <tr><td>ชั่วโมงตัดถึงหีบ</td><td class="bad">&gt;48</td><td class="fair">24–48</td><td class="good">16–24</td><td class="exc">&lt;16</td></tr>
+    </tbody>
+  </table></div>
+  <div class="caption">ที่มา: ตารางเกณฑ์มาตรฐานอ้างอิง Rein (2007) และ Hugot · ค่าเฉลี่ยโรงงานไทย: extraction 95–97%, BHR 85–90%, overall recovery 82–87% — ต่ำกว่าระดับโลก (&gt;97%, &gt;91%, &gt;87.5%)</div>
+  <div class="callout th"><b class="h">ข้อคิดสำหรับโรงงานไทย <span class="bd it">ตีความ</span></b>อ้อยไฟไหม้ ~3% ทำให้ไทยอยู่ในเกณฑ์ “ดีเยี่ยม” แล้ว แต่ตัวชี้วัดที่ยังไม่มีใครวัดในไทยคือ <b>สิ่งปนเปื้อน %</b> และ <b>ชั่วโมงตัดถึงหีบ</b> — อ้อยสดจากรถตัดเป็นอ้อยท่อนที่เสื่อมเร็วและมีใบปนมาก ประโยชน์จากการเลิกเผาจะหายไปบางส่วนถ้าไม่คุมสองตัวนี้</div>
+</section>
+
+<!-- 4.7 digital -->
+<section id="digital">
+  <h2>7. เทคโนโลยีดิจิทัล</h2>
+  <p><b>ดาวเทียมทำนายตันต่อไร่ได้ดีแล้ว แต่ยังทำนาย CCS ได้ไม่แม่น</b></p>
+  <div class="tw"><table>
+    <thead><tr><th>งาน</th><th>วิธี</th><th class="n">R²</th><th>RMSE</th><th>หมายเหตุ</th></tr></thead>
+    <tbody>
+      <tr><td>ภาพรวมงานวิจัย</td><td>ดาวเทียม + ML (Random Forest ดีที่สุดบ่อยสุด)</td><td class="n">0.70–0.87</td><td>4–20 ตัน/เฮกตาร์ (0.7–3.3 ตัน/ไร่)</td><td>—</td></tr>
+      <tr class="hl"><td>ท่าคันโท กาฬสินธุ์ 2565</td><td>Sentinel-2 + Landsat 8/9 + RFR</td><td class="n">0.79</td><td>3.93 ตัน/เฮกตาร์ (0.63 ตัน/ไร่)</td><td>ภาพ พ.ย. สำคัญสุด; 2,364 แปลง เฉลี่ย 93.06 ตัน/เฮกตาร์ (14.9 ตัน/ไร่); สูงกว่าสถิติ สอน. 6.67% (เฉลี่ย 3.79 ตัน/เฮกตาร์ หรือ 0.61 ตัน/ไร่) (<a target="_blank" rel="noopener" href="https://doi.org/10.3390/land13091481">Som-ard 2024, Land</a>)</td></tr>
+      <tr><td>อุดรธานี</td><td>โดรน RGB + Sentinel-2</td><td class="n">0.84</td><td>6.88 ตัน/เฮกตาร์ (1.10 ตัน/ไร่)</td><td>อ้างผ่านงานอื่น ยังไม่ตรวจต้นฉบับ (<a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s11119-024-10124-1">Precision Agric. 2024</a>)</td></tr>
+      <tr><td>Bundaberg / Botucatu</td><td>—</td><td class="n">0.87 / 0.70</td><td>—</td><td>(<a target="_blank" rel="noopener" href="https://doi.org/10.3390/land13091481">Land 13:1481</a>)</td></tr>
+      <tr><td>ทำนาย CCS</td><td>โดรนหลายช่วงคลื่น ดัชนี red-edge</td><td class="n">0.68</td><td>—</td><td>ตัวอย่างเพียง 4 ลำ/พันธุ์ × 3 พันธุ์ (<a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s12355-020-00802-5">Chea 2020</a>)</td></tr>
+      <tr><td>ตรวจพื้นที่เผา 2562/63</td><td>ภาพ HLS + ANN</td><td class="n">—</td><td>—</td><td>ประเมิน 51.1% vs สอน. รายงาน 48.7% (<a target="_blank" rel="noopener" href="https://www.sciencedirect.com/science/article/am/pii/S2772375523001764">Smart Agric. Tech. 2023</a>)</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="keys">
+    <li>ภาคธุรกิจ: มิตรผลใช้ Cane MIS (สัญญาดิจิทัล, GPS นำทางรถปลูก/รถตัด, AI ทำนายผลผลิต) (<a target="_blank" rel="noopener" href="https://sustainability.mitrphol.com/en/environmental/farm-management/">Mitr Phol</a>) · Farmdar ทำงานกับมิตรผล TRR และ Cristalla (<a target="_blank" rel="noopener" href="https://www.nationthailand.com/business/corporate/40067198">Nation Thailand</a>) · บราซิล Solinftec ใช้ AI ประสานรถตัด รถขน ตารางหีบแบบเวลาจริง (<a target="_blank" rel="noopener" href="https://www.dol.gov/sites/dolgov/files/ILAB/Brazil%20Sugarcane%20Report_508.pdf">US DOL</a>)</li>
+    <li>ตัวเลขพื้นที่ที่บริษัทอ้างยังไม่ยืนยัน และ <b>ไม่พบงานที่ผ่านการประเมินซึ่งวัด ROI</b> ของ IoT, VRA, ระบบนำทางอัตโนมัติ หรือโดรนพ่นสารในอ้อย</li>
+  </ul>
+  <div class="callout th"><b class="h">ข้อคิดสำหรับฝ่ายจัดหาอ้อย <span class="bd it">ตีความ</span></b>Sentinel-2 เดือนพฤศจิกายน + RFR เป็นฐานที่พิสูจน์แล้วสำหรับประเมินปริมาณอ้อยล่วงหน้า (คลาดเคลื่อน ±0.6–1.1 ตัน/ไร่ เอนเอียง ~5–7% เทียบยอด สอน.) แต่ CCS ยังต้องเก็บ Brix ในแปลงก่อนตัดแล้วรวมกับภาพและข้อมูลอากาศ — <b>ยังไม่ควรใช้ภาพดาวเทียมเป็นเกณฑ์จ่ายเงิน</b> · ใช้ HLS-ANN ตรวจย้อนหลังว่าอ้อยที่ส่งเข้าเป็นอ้อยสดจริงได้ทันที</div>
+</section>
+
+<!-- 8 rain hypothesis -->
+<section id="rain">
+  <h2>8. สมมุติฐาน: ปริมาณน้ำฝนกับคุณภาพอ้อย</h2>
+  <p><b>ฝนช่วงสุกแก่กด CCS ส่วนฝนช่วงย่างปล้องเพิ่มตันอ้อย</b> — สรุปจากรายงาน “ปริมาณน้ำฝนกับคุณภาพอ้อย” (บันทึกค้นคว้า 3 ชุด รวบรวม 14 ธ.ค. 2569) ซึ่งต่อยอดจากรายงานหลักของหน้านี้ · ผลด้านกระบวนการโรงงานใช้ <span class="bd rn">Rein 2007</span></p>
+
+  <div class="callout"><b class="h">คำตอบต่อสมมุติฐาน “ปริมาณน้ำฝนมีผลต่อคุณภาพอ้อย”: ได้รับการสนับสนุน แต่มีเงื่อนไขสำคัญ</b>ทิศทางและขนาดของผลขึ้นกับว่า<b>ฝนตกในระยะใดของอ้อย</b> ไม่ได้ขึ้นกับปริมาณฝนรวมทั้งปี
+    <ul class="keys">
+      <li>ฝนช่วงตั้งตัว แตกกอ และย่างปล้อง → กำหนด <b>ตันอ้อย</b> เป็นหลัก</li>
+      <li>ฝนหรือดินชื้นช่วงสุกแก่ราว <b>3–5 เดือนก่อนตัด</b> → <b>CCS, pol, purity และ TRS ลดลง</b> เพราะอ้อยกลับมายืดปล้อง ใช้ซูโครสที่สะสมไว้ และน้ำในลำเจือจางน้ำอ้อย · ตรงกันข้าม ขาดน้ำปานกลาง + อากาศเย็นในช่วงนี้ทำให้ซูโครสสะสมเร็วขึ้น</li>
+      <li>หลักฐานไทยที่หนักแน่นที่สุด: ฝน 3 เดือนก่อนเก็บเกี่ยวมีผลลบต่อ CCS อย่างมีนัยสำคัญใน <b>ทั้ง 20 พันธุ์</b> (อ้อยตอ 18 แปลงทั่วประเทศ, <a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3405/1621/8083">Karapakdee et al. 2015</a>) และ CCS รายวันของ 8 โรงงานพบว่าโรงงานภาคตะวันออกเฉียงเหนือมี CCS สูงกว่าภาคเหนือเพราะฝนช่วงสะสมน้ำตาลน้อยกว่าและอากาศเย็นกว่า (<a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3344/1594/7891">Somjinda et al. 2013</a>)</li>
+      <li>ดัชนีภัยแล้งรายปีสัมพันธ์กับตันอ้อยได้ดี (r &gt; 0.7 ใน 11 จาก 15 พื้นที่) แต่สัมพันธ์กับ CCS แบบสุ่มไม่มีทิศทาง (<a target="_blank" rel="noopener" href="https://ph01.tci-thaijo.org/index.php/easr/article/download/258566/174125/1003427">Wongkhunkaew et al. 2025</a>)</li>
+      <li>ฝนยังลดคุณภาพอ้อย <b>ที่ส่งถึงโรงงาน</b> อีกเส้นทางหนึ่งซึ่งแยกจากสรีรวิทยา: อ้อยล้ม น้ำท่วมขัง ใบและดินติดมามากขึ้น หยุดตัด/หยุดหีบจนอ้อยรอหีบนานขึ้น</li>
+      <li>ข้อมูลระดับประเทศดูขัดกันได้ เช่น ฤดู 2565/66 เป็นปีลานีญาแต่ CCS เฉลี่ย <b>13.32%</b> <span class="bd sn">snippet</span> เพราะฝนส่วนใหญ่ตกช่วงอ้อยโต ไม่ใช่ช่วงสุกแก่</li>
+      <li><b>ไม่พบค่าสัมประสิทธิ์ “CCS ลดกี่หน่วยต่อฝนกี่มิลลิเมตร” ที่ใช้ได้ทั่วไปหรือใช้ระดับโรงงานได้</b> → โรงงานต้องหาค่าจากข้อมูลของตนเอง (ดู <a href="#rain-test">แผนทดสอบ</a>) · ข้อที่คุ้มที่สุดคือจัดคิวตัด/วันเปิดหีบตามฝนช่วงสุกแก่ และคุมเวลาตัดถึงหีบกับดินและใบปนช่วงฝนตก ส่วนการพยากรณ์ CCS จากฝนรวมทั้งปีหรือ ENSO อย่างเดียวไม่คุ้ม</li>
+    </ul>
+  </div>
+
+  <ul class="keys">
+    <li><b>ทำไมสำคัญ:</b> ราคาขั้นสุดท้าย 2567/68 ปรับ <b>±69.16 บาทต่อ 1 หน่วย CCS</b> (<a target="_blank" rel="noopener" href="https://www.thaipbs.or.th/news/content/501549">Thai PBS</a>) · โรงงานมิตรผลภูเวียง (หีบ 4.42 ล้านตัน ฤดู 2553/54) ประเมินว่า CCS +1 หน่วยมีค่ามากกว่า <b>20 ล้านดอลลาร์สหรัฐต่อปี</b> และ CCS รายวันแกว่งได้ราว 6 หน่วยในฤดูเดียว (<a target="_blank" rel="noopener" href="https://li01.tci-thaijo.org/index.php/TJAS/article/download/246099/168243">Hongthong et al. 2017, TJAS</a>) · <span class="bd it">ตีความ</span> คิดเฉพาะราคาอ้อย อ้อย 4.42 ล้านตันมีมูลค่าเปลี่ยนราว 306 ล้านบาทต่อ CCS 1 หน่วย</li>
+    <li>อ้อยไทยส่วนใหญ่อาศัยน้ำฝน (<a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">USDA FAS TH2026-0011</a>) และน้ำชลประทานส่วนใหญ่ถูกจัดสรรให้นาข้าว (<a target="_blank" rel="noopener" href="https://ph01.tci-thaijo.org/index.php/easr/article/download/258566/174125/1003427">EASR 2025</a>) — ฝนควบคุมไม่ได้ แต่วางแผนรับได้ (พันธุ์ วันตัด วันเปิดหีบ การตัดขนช่วงฝนตก)</li>
+    <li><b>สมมุติฐานย่อย:</b> H1 ฝน/ดินชื้นช่วงสุกแก่ (ราว 90–150 วันก่อนตัด) ทำให้ CCS ลด · H2 ฝนช่วงตั้งตัวและย่างปล้องมีผลต่อตันมากกว่า CCS · H3 ฝนรวมทั้งปีสัมพันธ์กับ CCS อ่อนหรือไม่มีทิศทาง · H4 น้ำท่วมขังทำให้ pol, purity, CCS ลด · H5 ฝนช่วงเก็บเกี่ยวลด CCS ที่โรงงานผ่านสิ่งปนเปื้อน อ้อยล้ม และความล่าช้า · H6 อุณหภูมิต่ำเป็นปัจจัยร่วมที่มีน้ำหนักใกล้เคียงหรือมากกว่าฝน</li>
+  </ul>
+
+  <h3>กลไก: ความแห้งและความเย็นหยุดการเติบโตก่อนหยุดการสังเคราะห์แสง</h3>
+  <ul class="keys">
+    <li>ความชื้นดินและอุณหภูมิเป็นสองตัวแปรหลักของการสุกแก่และทำงานร่วมกัน ในบราซิลตอนกลางใต้ อากาศเย็นช่วงปลายฝนถึงฤดูหนาว + ขาดน้ำปานกลาง ทำให้ซูโครสเพิ่ม “อย่างรวดเร็วมาก” (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Cardozo &amp; Sentelhas 2013, Scientia Agricola</a>)</li>
+    <li>ขาดน้ำ → ใบขยายและปล้องยืดช้าลงก่อน ยอดอ่อนดึงน้ำตาลไปใช้น้อยลง ขณะที่การสังเคราะห์แสงยังทำงาน → น้ำตาลส่วนเกินถูกเก็บในลำ · อีกทางหนึ่งคือลำเสียน้ำจนน้ำตาลเข้มข้นขึ้นเอง (Robertson &amp; Donaldson 1998 อ้างใน <a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Scientia Agricola</a>)</li>
+    <li>อุณหภูมิต่ำลด acid invertase ในแวคิวโอล เพิ่ม neutral invertase และ sucrose-phosphate synthase → สะสมซูโครสสุทธิ น้ำตาลรีดิวซ์ลดลง (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Scientia Agricola</a>)</li>
+    <li>ถ้าขาดน้ำรุนแรงหรือนานเกินไป การสังเคราะห์แสงถูกจำกัดด้วยและประโยชน์ต่อซูโครสหายไป <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5481406">Frontiers in Plant Science 2017</a>)</li>
+    <li><b>ฝนช่วงสุกแก่ทำให้กลไกกลับทิศ:</b> เมื่อกลับมามีน้ำหลังขาดน้ำ อัตรายืดปล้องเพิ่มได้ถึง <b>1.6 เท่า</b> (Inman-Bamber 1994) อ้อยใช้ซูโครสที่เก็บไว้สร้างเนื้อเยื่อใหม่ และน้ำในลำที่เพิ่มเจือจางน้ำอ้อย</li>
+    <li><b>เสียเร็วกว่าสะสม:</b> ในสภาพควบคุม ซูโครสเพิ่มจากราว 12% เป็น 17% ของน้ำหนักสดเมื่ออุณหภูมิลดต่อเนื่อง 3–6 เดือน แต่เมื่อกลับไปอุณหภูมิสูง การสูญเสียปรากฏภายใน <b>35 วัน</b> (Glasziou et al. 1964 อ้างใน <a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Scientia Agricola</a>) · <span class="bd it">ตีความ</span> ฝนชุกช่วงสั้น ๆ ในช่วงสุกแก่จึงทำให้เสีย CCS ได้มากกว่าที่ช่วงแล้งนานเท่ากันทำให้ได้คืน</li>
+    <li>กลไกที่ฝนทำให้น้ำตาลรีดิวซ์เพิ่มจน purity ลด เป็นการอนุมานจากงานด้านอุณหภูมิและน้ำท่วมขัง ยังไม่มีงานภาคสนามวัดหลังฝนก่อนตัดโดยตรง · อุตสาหกรรมยอมรับกลไกนี้: บราซิลใช้สารเร่งสุกมากที่สุดช่วงฝนต้นและปลายฤดูหีบ (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Scientia Agricola</a>)</li>
+  </ul>
+
+  <h3>ผลแยกตามระยะ: ฝนเดียวกัน ตกคนละช่วง ให้ผลตรงข้ามกัน</h3>
+  <figure class="chart">
+    <div class="ctitle">รอบการเจริญเติบโตของอ้อย: ฝนช่วยตันอ้อยตรงไหน และกด CCS ตรงไหน</div>
+    <svg viewBox="0 0 820 300" role="img" aria-label="แผนภาพเส้นเวลารอบอ้อย 12 เดือน แสดงว่าฝนช่วงตั้งตัวถึงย่างปล้องเพิ่มตันอ้อย ฝนช่วงสุกแก่ 3 ถึง 5 เดือนก่อนตัดทำให้ CCS ลด และฝนวันตัดลด CCS ที่โรงงาน">
+      <g stroke="#a8402a" stroke-width="1.5" fill="none">
+        <path d="M410 34 V28 H660 V34"/>
+      </g>
+      <text x="535" y="22" font-size="12" font-weight="700" fill="#a8402a" text-anchor="middle">3–5 เดือนก่อนตัด: หน้าต่างที่ CCS ไวต่อฝน</text>
+      <rect x="60" y="38" width="175" height="36" fill="#e9f2df" stroke="#9cc472"/>
+      <rect x="235" y="38" width="225" height="36" fill="#cfe5b9" stroke="#9cc472"/>
+      <rect x="460" y="38" width="200" height="36" fill="#fbf0d6" stroke="#e5c77d"/>
+      <g font-size="13.5" font-weight="700" fill="#173d24" text-anchor="middle">
+        <text x="147.5" y="61">ตั้งตัว/แตกกอ</text><text x="347.5" y="61">ย่างปล้อง</text><text x="560" y="61">สุกแก่</text>
+      </g>
+      <g font-size="11" fill="#5b665e" text-anchor="middle">
+        <text x="147.5" y="89">ราว 0–3.5 เดือน</text><text x="347.5" y="89">ราว 3.5–8 เดือน</text><text x="560" y="89">ราว 8–12 เดือน</text>
+      </g>
+      <rect x="60" y="98" width="400" height="30" rx="6" fill="#4f8f45"/>
+      <text x="260" y="118" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">ฝนมาก → ตันอ้อยมาก (ย่างปล้องไวต่อแล้งที่สุด)</text>
+      <rect x="410" y="138" width="50" height="30" fill="#a8402a" opacity=".45"/>
+      <rect x="460" y="138" width="200" height="30" rx="4" fill="#a8402a"/>
+      <text x="560" y="158" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">ฝนมาก/ดินชื้น → CCS ลด</text>
+      <text x="400" y="158" font-size="11.5" fill="#a8402a" text-anchor="end">ยืดปล้องกลับได้ถึง 1.6 เท่า · เสียซูโครสภายใน ~35 วัน →</text>
+      <rect x="460" y="178" width="200" height="30" rx="4" fill="#2d5d86"/>
+      <text x="560" y="198" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">แล้งปานกลาง + เย็น → CCS ขึ้น</text>
+      <text x="450" y="198" font-size="11.5" fill="#2d5d86" text-anchor="end">ดินขาดน้ำสะสมราว 120–145 มม. + อากาศเย็น →</text>
+      <rect x="60" y="218" width="600" height="24" rx="4" fill="#f3e9da" stroke="#7a4f27" stroke-dasharray="5 3"/>
+      <text x="360" y="235" font-size="11.5" fill="#7a4f27" text-anchor="middle">น้ำท่วมขัง (ทุกระยะ): pol −3.3 จุด · purity −3.6 จุด · CCS −1.0 หน่วย · Brix ไม่เปลี่ยน</text>
+      <line x1="660" y1="30" x2="660" y2="252" stroke="#1e2a22" stroke-width="2" stroke-dasharray="4 3"/>
+      <rect x="670" y="98" width="142" height="144" rx="8" fill="#f8e2dc" stroke="#a8402a"/>
+      <g text-anchor="middle" fill="#1e2a22" font-size="11.5">
+        <text x="741" y="118" font-size="12.5" font-weight="700" fill="#a8402a">วันตัด ±1–3 วัน</text>
+        <text x="741" y="138">ฝน → ดิน/ใบติดมาก</text>
+        <text x="741" y="155">อ้อยล้ม เผามากขึ้น</text>
+        <text x="741" y="172">หยุดตัด/หยุดหีบ</text>
+        <text x="741" y="189">อ้อยรอหีบนานขึ้น</text>
+        <text x="741" y="211" font-weight="700" fill="#a8402a">→ CCS โรงงานลด</text>
+        <text x="741" y="229" font-size="10.5" fill="#5b665e">(ซูโครสในลำอาจไม่เปลี่ยน)</text>
+      </g>
+      <line x1="60" y1="256" x2="660" y2="256" stroke="#8a948c" stroke-width="1.5"/>
+      <g stroke="#8a948c" stroke-width="1.5">
+        <line x1="60" y1="256" x2="60" y2="261"/><line x1="160" y1="256" x2="160" y2="261"/><line x1="260" y1="256" x2="260" y2="261"/><line x1="360" y1="256" x2="360" y2="261"/><line x1="460" y1="256" x2="460" y2="261"/><line x1="560" y1="256" x2="560" y2="261"/><line x1="660" y1="256" x2="660" y2="261"/>
+      </g>
+      <g font-size="11.5" fill="#5b665e" text-anchor="middle">
+        <text x="60" y="275">0</text><text x="160" y="275">2</text><text x="260" y="275">4</text><text x="360" y="275">6</text><text x="460" y="275">8</text><text x="560" y="275">10</text><text x="660" y="275">12 (ตัด)</text>
+      </g>
+      <text x="360" y="294" font-size="11.5" fill="#5b665e" text-anchor="middle">อายุอ้อย (เดือน) — อ้อยตอนับจากตัดครั้งก่อน</text>
+    </svg>
+    <figcaption>ระยะการเจริญเติบโตใช้คำของชาวไร่ไทย <span class="bd cb">Cane Brain</span> · ที่มา: <a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Scientia Agricola</a> (กลไก, 1.6 เท่า, 35 วัน, 120–145 มม.), <a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3405/1621/8083">Karapakdee 2015</a> (ฝน 3 เดือนก่อนตัด), <a target="_blank" rel="noopener" href="https://scielo.br/j/cbab/a/SgZQmZBz7Dr54rGKGNRGbXy">Teinseree 2024</a> (น้ำท่วมขัง, กระถาง), <a target="_blank" rel="noopener" href="https://connectsci.au/an/article/40/7/969/143091/Commercial-cane-sugar-trends-in-the-Tully-sugar">Lawes 2000</a> และ <a target="_blank" rel="noopener" href="https://apps.lsuagcenter.com/news_archive/2015/November/headline_news/Rain-plays-havoc-with-sugarcane-harvest.htm">LSU AgCenter</a> (ฝนช่วงเก็บเกี่ยว) · <span class="bd it">ตีความ</span> ตัวอย่างปฏิทินไทย: อ้อยตัด ธ.ค. มีช่วง 90–120 วันก่อนตัดราว ส.ค.–พ.ย. (ยังมีฝนปลายฤดู อากาศยังไม่เย็น) ส่วนอ้อยตัด ก.พ. อยู่ราว ต.ค.–ม.ค. (แห้งและเย็น)</figcaption>
+  </figure>
+
+  <div class="tw"><table>
+    <thead><tr><th>ระยะ</th><th>ฝนมาก</th><th>ฝนน้อย/แล้ง</th><th>ตันอ้อย</th><th>CCS</th><th>ความมั่นใจ</th></tr></thead>
+    <tbody>
+      <tr><td><b>ตั้งตัว/แตกกอ</b><br><small>ราว 0–3.5 เดือน; อ้อยตอนับจากตัดครั้งก่อน</small></td><td>งอกและแตกกอดี ได้ลำมาก; ถ้าดินแฉะนานเสี่ยงตาเน่าและรากขาดอากาศ <span class="bd it">ตีความ</span></td><td>ตั้งตัวช้า กอน้อย ตอแตกหน่อน้อย</td><td><b>มาก</b>: ฝนเดือนที่ 1–4 เป็นปัจจัยหลักของตันอ้อยตอ (Karapakdee 2015)</td><td>น้อยหรือไม่มีผลโดยตรง</td><td>ปานกลาง</td></tr>
+      <tr><td><b>ย่างปล้อง</b><br><small>ราว 3.5–8 เดือน</small></td><td>ลำยาว น้ำหนักลำสูง แต่ถ้าอ้อยหนัก (&gt;100 ตัน/เฮกตาร์ หรือ &gt;16 ตัน/ไร่) เสี่ยงล้มเมื่อมีลมฝน</td><td>ลำสั้น ปล้องสั้น — ระยะที่ไวต่อการขาดน้ำที่สุด</td><td><b>มากที่สุด</b></td><td>ทางอ้อม: แล้งทำให้อ้อยไม่ถึงอายุสุกแก่; อ้อยล้มทำให้ CCS ลด 3–12% <span class="bd sn">snippet</span></td><td>สูง (ตัน) · ต่ำ–ปานกลาง (CCS)</td></tr>
+      <tr class="hl"><td><b>สุกแก่</b><br><small>3–5 เดือนก่อนตัด; ราว 8–12 เดือน</small></td><td>กลับมายืดปล้อง (ถึง 1.6 เท่า) ใช้ซูโครสที่สะสม น้ำอ้อยเจือจาง CCS/TRS ลด</td><td>ขาดน้ำปานกลาง (ราว 120–145 มม.) + อากาศเย็น → ซูโครสเพิ่มเร็ว; ขาดน้ำรุนแรงทำให้เสียประโยชน์</td><td>น้อย (ลำโตเต็มแล้ว)</td><td><b>มาก ทิศลบเมื่อฝนมาก</b>: ลบใน 20/20 พันธุ์ (ไทย); r = −0.95 (บราซิล); งดน้ำ +8% ซูโครส</td><td><b>สูง</b> (สอดคล้องกัน แต่เป็นความสัมพันธ์)</td></tr>
+      <tr><td><b>เก็บเกี่ยว</b><br><small>วันตัด ±1–3 วัน รวมช่วงตัดถึงหีบ</small></td><td>ดินแฉะ รถเข้าแปลงไม่ได้ ดินและใบติดมาก อ้อยล้มตัดยาก เผามากขึ้น หยุดตัด/หยุดหีบ อ้อยรอนาน</td><td>ตัดขนสะดวก อ้อยสะอาด</td><td>อ้อยหลุดทิ้งในแปลง ตอเสียหายจากรถบนดินแฉะ</td><td><b>ลด CCS ที่โรงงาน</b>: −1.85 หน่วยขณะ CCS ลำสะอาดคงที่ (Tully); recovery −สูงสุด 20% หลังฝน (ลุยเซียนา)</td><td>ปานกลาง (ไทยมีแต่คำแถลง ไม่มีตัวเลข)</td></tr>
+      <tr><td><b>น้ำท่วมขัง</b><br><small>ทุกระยะ; ข้อมูลไทยที่อายุ 5 เดือน</small></td><td>pol −3.3 จุด, purity −3.6 จุด, CCS −1.0 หน่วย, ผลผลิต CCS −22% (กระถาง 30 วัน); Brix และเส้นใยไม่เปลี่ยน</td><td>—</td><td>ลด 15–45% <span class="bd sn">snippet</span></td><td><b>ลดชัดเจน</b> ขึ้นกับพันธุ์มาก</td><td>ปานกลาง (ไทย: กระถาง)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">สรุปจากตารางที่ 1 ของรายงาน · แหล่ง: <a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Scientia Agricola</a>, <a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3405/1621/8083">KU JST 2015</a>, <a target="_blank" rel="noopener" href="https://publish.csiro.au/AR/AR02044">Singh 2002</a>, <a target="_blank" rel="noopener" href="https://connectsci.au/an/article/40/7/969/143091/Commercial-cane-sugar-trends-in-the-Tully-sugar">Lawes 2000</a>, <a target="_blank" rel="noopener" href="https://apps.lsuagcenter.com/news_archive/2015/November/headline_news/Rain-plays-havoc-with-sugarcane-harvest.htm">LSU 2015</a>, <a target="_blank" rel="noopener" href="https://scielo.br/j/cbab/a/SgZQmZBz7Dr54rGKGNRGbXy">Teinseree 2024</a>, <a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s12355-014-0319-0/fulltext.html">Sugar Tech 2014</a></p>
+
+  <h4>ตัวเลขหลักของช่วงสุกแก่และช่วงอ้อยโต</h4>
+  <ul class="keys">
+    <li>Cardozo (2012): ฝนสะสม <b>120 วันก่อนตัด</b> สัมพันธ์กับการสุกแก่ <b>r = −0.95</b>; การขาดน้ำสัมพันธ์กับ Brix, Pol, TRS, purity ที่ r &gt; 0.95; ซูโครสในลำ 7.32% → 15.29% ใน 4 เดือนสุดท้าย ขณะมวลชีวภาพเพิ่มราว 8% (19.5 → 21.1 ตัน/ไร่) (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Scientia Agricola</a>)</li>
+    <li>Cardozo et al. (2015): TRS เป็นฟังก์ชันเอกซ์โพเนนเชียลของฝน 120 วันก่อนตัด adj. R² 0.92–0.95 (ข้อมูลสร้าง) และ 0.66–0.99 (ข้อมูลทดสอบอิสระ รวมโรงงานเชิงพาณิชย์ 6 แห่ง ปี 2005–2010, MAPE ≤ 5%) แต่บทคัดย่อไม่แสดงค่าสัมประสิทธิ์ (<a target="_blank" rel="noopener" href="https://repositorio.unesp.br/items/e99de87c-db0e-4030-80dc-9af247a886b3/full">UNESP</a>)</li>
+    <li>Goiás (งดน้ำ): TRS <b>153.7 → 182.7–184.1 กก./ตัน (+19.7%) ใน 90 วันสุดท้าย</b> ฝนรวมเพียง 19.6 มม. ความชื้นลำ 70.95 → 67.37%; TRS กับน้ำที่เป็นประโยชน์ r ≈ −0.96 ถึง −0.995 แต่ระยะงดน้ำแต่ละกรรมวิธีไม่ทำให้ TRS หรือผลผลิต (26.9–27.7 ตัน/ไร่) ต่างกันอย่างมีนัยสำคัญ (<a target="_blank" rel="noopener" href="https://scielo.br/j/brag/a/XBvSX7BgtCDX6Y7Y9nMGpDs/?lang=en">Araújo et al. 2016, Bragantia</a>) · <span class="bd it">ตีความ</span> เมื่อฝนธรรมชาติน้อยและอากาศเย็นอยู่แล้ว การงดน้ำเพิ่มไม่ได้อะไรมาก</li>
+    <li>เกณฑ์ปฏิบัติ: มวลชีวภาพเริ่มลดเมื่อดินขาดน้ำสะสมเกินราว <b>120 มม.</b> แต่การสะสมซูโครสถูกกระทบเมื่อเกินราว <b>145 มม.</b> (Inman-Bamber 2004) · Scarpari &amp; Beauclair (2004): ขาดน้ำสะสมเกิน <b>130 มม.</b> หลายเดือนก่อนตัดเอื้อการสะสมซูโครส (อ้างใน <a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Scientia Agricola</a>)</li>
+    <li>37 การทดลองในแอฟริกาตอนใต้: งดน้ำก่อนตัดเพิ่มความเข้มข้นซูโครสเฉลี่ย <b>8% (สูงสุดราว 15%)</b> แต่ผลผลิตซูโครสเพิ่มเฉพาะเมื่อมวลแห้งของลำลดไม่เกินราว 10% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://data.zhenzhi.com/details/1/913995801">Robertson &amp; Donaldson 1998</a>) · <span class="bd it">ตีความ</span> ที่ CCS 12–13 การเพิ่ม 8% ≈ 1 หน่วย CCS — ฝนที่เติมดินจนเต็มใน 1–3 เดือนสุดท้ายลบส่วนนี้ได้ทั้งหมด</li>
+    <li>ช่วงอ้อยโต: ฝนเดือนที่ 1–4 หลังปลูกและวันปลูกมีผลต่อตันอ้อยตอในจำนวนพันธุ์มากที่สุด (5 ใน 20 พันธุ์) แต่แบบจำลองผลผลิตอธิบายได้ไม่เกิน R² 0.330 (<a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3405/1621/8083">KU JST 2015</a>) · Tully: ฝนอธิบายความผันแปรของผลผลิตอ้อยระหว่างปี 34–61% ตลอด 20 ปี <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2024/12/Skocaj-et-al-2014-Identifying-climate-variables-having-the-greatest-influence-on-sugarcane-yields-in-the-Tully-Mill-Area.pdf">Skocaj et al. 2014</a>) · ฝนสูงกว่าปกติช่วงแตกกอ–ย่างปล้อง 2568/69 ในอีสาน (44% ของพื้นที่) และภาคเหนือตอนล่าง (24%) ช่วยให้ผลผลิตและความหวานฟื้นตัว (<a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">USDA TH2026-0011</a>) · <span class="bd it">ตีความ</span> ฝนช่วงนี้ไม่ได้ยก CCS โดยตรง แต่ช่วยให้ลำแก่พอจะสุกแก่ได้ดีเมื่อเข้าฤดูหนาว</li>
+  </ul>
+  <div class="callout warn"><b class="h">ข้อโต้แย้งที่ต้องรับฟัง</b>Robertson et al. (1999): ระยะงดน้ำที่ต้องใช้แปรปรวนตามชนิดดินและวันตัด และ “ไม่จำเป็นต้องสัมพันธ์กับปริมาณฝนโดยตรง”; ที่ Ord River งดน้ำนานถึง 80 วันก็ไม่เพิ่มซูโครส <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://publish.csiro.au/AR/A98051">CSIRO A98051</a>) · งานแอฟริกาใต้: ความชื้นดินไม่มีนัยสำคัญต่อซูโครส แต่การเติบโตของลำและอุณหภูมิเฉลี่ยมีนัยสำคัญ <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://researchspace.ukzn.ac.za/bitstreams/7d9d2a22-089c-4fcc-abb3-b8fe12944036/download">UKZN</a>) · <span class="bd it">ตีความ</span> ไม่หักล้าง H1 แต่ชี้ว่าฝนออกฤทธิ์ผ่าน “น้ำในดินที่อ้อยใช้ได้” และ “การเติบโตที่กลับมา” ไม่ใช่มิลลิเมตรตรง ๆ — ดินทรายกับดินเหนียวตอบสนองต่อฝน 100 มม. ไม่เท่ากัน</div>
+
+  <div class="grid2">
+    <div>
+      <h4>ภัยแล้ง: กดตันแรง แต่ไม่ได้กด CCS เสมอไป</h4>
+      <ul class="keys">
+        <li>ดัชนีภัยแล้ง SEaI12 สัมพันธ์กับผลผลิต r 0.49–0.86 แต่กับ CCS r −0.517 ถึง +0.407 ไม่มีทิศทางคงที่ ผู้วิจัยเรียกว่า “สุ่ม… ไม่มีความหมาย” (<a target="_blank" rel="noopener" href="https://ph01.tci-thaijo.org/index.php/easr/article/download/258566/174125/1003427">EASR 2025</a>)</li>
+        <li>สุพรรณบุรี: ปีลานีญา 2010 ได้ <b>12.3 ตัน/ไร่</b> CCS 10.94% · ปีเอลนีโญ 2019 <b>6.1 ตัน/ไร่</b> แต่ CCS 11.39% · ขอนแก่น 2019 และ 2020: <b>7.4 และ 7.8 ตัน/ไร่</b> CCS 12.98% และ 13.70% สูงกว่าปี 2010–2014 (ราว 11 ตัน/ไร่ CCS 12.4–12.8%) (<a target="_blank" rel="noopener" href="https://ph01.tci-thaijo.org/index.php/easr/article/download/258566/174125/1003427">EASR 2025</a>)</li>
+        <li>กระถางของ Watanabe et al.: แล้งกระทบผลผลิตแต่ไม่กระทบ CCS (อ้างใน EASR) · แล้งช่วงตั้งตัวลดผลผลิตอย่างมีนัยสำคัญ (p ≤ 0.01) ขอนแก่น 3 รักษาผลผลิตได้ดีกว่า <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://www.mdpi.com/2073-4395/11/11/2319/htm">Leanasawat 2021</a>) · บราซิลกึ่งแห้งแล้ง: Brix และ pol สูงสุดที่ระดับน้ำ 1,081 มม. ไม่ตอบสนองแบบเส้นตรง <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://scielo.br/j/bjb/a/H7fC65PwQRSVXZZ4TpsHFRr/?lang=en">Braz. J. Biol.</a>) · อินเดีย: ผลต่อ Brix, pol, CCS ต่างตามพันธุ์ <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://epubs.icar.org.in/index.php/IJAgS/article/download/86160/35288/220559">ICAR IJAgS</a>)</li>
+        <li><span class="bd it">ตีความ</span> ตัน CCS/ไร่ สุพรรณบุรี: 12.3 × 0.1094 = <b>1.34</b> (ปีฝนดี) เทียบ 6.1 × 0.1139 = <b>0.69</b> (ปีแล้ง) — CCS +0.5 ชดเชยตันที่หายครึ่งหนึ่งไม่ได้ · ความเสี่ยงที่ถูกมองข้ามคือ <b>ฝนที่ตกหลังแล้งช่วงใกล้ตัด</b> ซึ่งยังไม่มีงานภาคสนามติดตาม CCS รายสัปดาห์</li>
+      </ul>
+    </div>
+    <div>
+      <h4>น้ำท่วมขัง: Brix คงที่ แต่ purity และ CCS ลด</h4>
+      <div class="tw"><table>
+        <thead><tr><th>ค่า (กระถาง ขังน้ำ 45 ซม. 30 วัน ที่อายุ 5 เดือน)</th><th class="n">ไม่ขัง</th><th class="n">ขังน้ำ</th></tr></thead>
+        <tbody>
+          <tr><td>pol</td><td class="n">71.89</td><td class="n">68.56</td></tr>
+          <tr><td>purity</td><td class="n">84.60</td><td class="n">81.04</td></tr>
+          <tr class="hl"><td>CCS</td><td class="n">12.83</td><td class="n">11.82</td></tr>
+          <tr><td>Brix (ไม่ต่างอย่างมีนัยสำคัญ)</td><td class="n">20.32</td><td class="n">20.20</td></tr>
+          <tr><td>เส้นใย (ไม่ต่างอย่างมีนัยสำคัญ)</td><td class="n">12.19</td><td class="n">12.42</td></tr>
+          <tr><td>ผลผลิตอ้อย / ผลผลิต CCS ต่อกอ</td><td class="n" colspan="2">−16% / −22%</td></tr>
+        </tbody>
+      </table></div>
+      <p class="caption">ม.เกษตรศาสตร์ กำแพงแสน ทั้งอ้อยปลูกและอ้อยตอ (<a target="_blank" rel="noopener" href="https://scielo.br/j/cbab/a/SgZQmZBz7Dr54rGKGNRGbXy">Teinseree et al. 2024, CBAB</a>)</p>
+      <ul class="keys">
+        <li>อินเดีย: น้ำตาลรีดิวซ์ของโคลนที่ถูกน้ำขัง 0.45–2.15% มีเพียง 7 ใน 16 โคลนต่ำกว่า 1.0% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://epubs.icar.org.in/index.php/JSR/article/view/135564">ICAR JSR 2023</a>) · อ้อยตอถูกน้ำขังซูโครสลดราว 7% (CoJ 64 อ่อนไหวสุด) <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://indianjournals.com/article/aar1-15-1and2-001">ICAR-IISR 2024</a>) · ผลผลิตลด 15–45% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s12355-014-0319-0/fulltext.html">Sugar Tech 2014</a>) · อ้อยต้นเตี้ยเสียหายมากที่สุด <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2025/04/Managing-flood-damaged-cane-IS13015.pdf">SRA IS13015</a>)</li>
+        <li><span class="bd it">ตีความ</span> Brix คงที่ขณะ pol/purity ลด = สารที่ไม่ใช่ซูโครสเพิ่ม → <b>รีแฟรกโตมิเตอร์ (Brix อย่างเดียว) ประเมินอ้อยที่เคยถูกน้ำท่วมสูงเกินจริง</b> · แปลงลุ่ม/หมุนเวียนนาข้าวอาจเสียราว 1 CCS ≈ 70 บาท/ตัน (ขยายผลจากกระถาง)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h4>อุณหภูมิเป็นคู่หูของฝน</h4>
+  <ul class="keys">
+    <li>Goiás: TRS สัมพันธ์กับผลรวมองศาวันต่ำกว่า 20 °C ที่ r ≈ +0.98–0.99 สูงพอ ๆ กับความสัมพันธ์กับน้ำ (<a target="_blank" rel="noopener" href="https://scielo.br/j/brag/a/XBvSX7BgtCDX6Y7Y9nMGpDs/?lang=en">Bragantia</a>) · ถ้าไม่ขาดน้ำ อุณหภูมิเฉลี่ยต้องต่ำกว่าราว <b>21 °C นานสามเดือน</b> การสุกแก่จึงเริ่ม (Glover 1971) · อุณหภูมิฐานพันธุ์สุกแก่เร็วของบราซิล 20–21 °C พันธุ์กลางถึงช้า 18–19 °C · แต่เย็นเกินไม่ดี: สังเคราะห์แสงลด 84% เมื่อ 23.0 → 13.6 °C (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">Scientia Agricola</a>)</li>
+    <li>แอฟริกาใต้ 2002/03 ฝนฤดูหนาวสูงกว่าปกติ “ไม่กระทบรุนแรง” ต่อซูโครสเพราะอากาศหนาว <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://sasta.co.za/download/7/2000-2009/2214/2003_singels_the-exceptional-2002-2003-season-3.pdf">SASTA 2003</a>) · NSW 2021 ผลผลิตเสียจากน้ำท่วม แต่ CCS เพิ่ม 3% เป็น 12.27% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://www.dpi.nsw.gov.au/about-us/publications/pdi/2022/sugarcane">NSW DPI 2022</a>) · มิตรผลภูเวียง: CCS ไต่ขึ้นช่วงหีบที่เย็นและแห้ง ลดลงปลายฤดูเมื่อร้อน (<a target="_blank" rel="noopener" href="https://li01.tci-thaijo.org/index.php/TJAS/article/download/246099/168243">Hongthong 2017</a>)</li>
+    <li><span class="bd it">ตีความ</span> ฝนช่วงหีบที่เย็น (ธ.ค.–ม.ค.) น่าจะเสียหายน้อยกว่าฝนต้นฤดูที่ยังอุ่น (พ.ย.) หรือปลายฤดูที่ร้อน (มี.ค.–เม.ย.) · พันธุ์สุกแก่เร็วเหมาะกับคิวต้นฤดูในปีที่ฝนลากยาว · ยังไม่มีงานหาอุณหภูมิฐานของพันธุ์ไทย เช่น ขอนแก่น 3 หรือ LK92-11</li>
+  </ul>
+
+  <h3>หลักฐานจากไทย: ฝนช่วงสะสมน้ำตาลเป็นตัวแปรที่ CCS ตอบสนองชัดที่สุด</h3>
+  <ul class="keys">
+    <li><b>การทดลองพันธุ์อ้อยตอ 18 แปลงทั่วประเทศ</b> (อ้อยตอ 1 ของโคลนกำแพงแสน 16 โคลน + พันธุ์เปรียบเทียบ 4 พันธุ์ รวม K95-84, LK92-11, ขอนแก่น 3 ในร้อยเอ็ด นครราชสีมา อุดรธานี กำแพงเพชร นครสวรรค์ เพชรบูรณ์ ชลบุรี สระแก้ว ประจวบคีรีขันธ์ เพชรบุรี กาญจนบุรี ราชบุรี นครปฐม สุพรรณบุรี): <b>ฝน 3 เดือนก่อนเก็บเกี่ยวมีผลต่อ CCS อย่างมีนัยสำคัญในทั้ง 20 พันธุ์ ค่าสัมประสิทธิ์เป็นลบทุกสมการ</b> R² สูงสุด 0.672 (KS 00-148) · ค่าสัมประสิทธิ์ราว −0.007 ถึง −0.012 หน่วย CCS ต่อหน่วยตัวแปรฝน แต่ <b>หน่วยไม่ชัด</b> (บทคัดย่อว่า “เฉลี่ย” ตารางว่า “รวม”) (<a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3405/1621/8083">Karapakdee, Lersrutaiyotin &amp; Songkrasin 2015, KU JST</a>) · <span class="bd it">ตีความ</span> ยืนยันได้เพียงทิศทางและความสม่ำเสมอข้ามพันธุ์ ใช้เป็นตัวคูณ “CCS ต่อมิลลิเมตร” ของโรงงานไม่ได้</li>
+    <li><b>CCS รายวัน 8 โรงงาน (2550/51–2552/53)</b> ภาคเหนือ 4 + อีสาน 4 คู่กับสถานีอุตุฯ ในรัศมี 80 กม. แบ่งช่วงเจริญเติบโต 275 วัน + ช่วงสะสมน้ำตาล 90 วัน: ฝนช่วงสะสมน้ำตาลภาคเหนือ <b>10–480 มม.</b> เทียบอีสาน <b>80–140 มม.</b> → อีสาน CCS สูงกว่าเพราะ “ฝนน้อย อุณหภูมิต่ำ และองศาวันความร้อนต่ำ” · ผู้วิจัยเสนอให้ใช้แบบจำลองเลือกวันเปิดหีบรายโรงงาน (<a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3344/1594/7891">Somjinda, Trakoonyingcharoen &amp; Sangkhasila 2013, KU JST</a>)</li>
+    <li><b>ระดับแปลงในหมู่บ้านเดียว</b> (มิตรผลภูเวียง 2557/58, 123 แปลง CCS 9.70–13.90): <b>อายุอ้อยตอนตัดและประเภทอ้อยอธิบายความผันแปร CCS รายวันได้ 68%</b> แนะนำตัดที่ 10–13 เดือน ฝนไม่อยู่ในปัจจัยที่มีนัยสำคัญ (<a target="_blank" rel="noopener" href="https://li01.tci-thaijo.org/index.php/TJAS/article/download/246099/168243">Hongthong et al. 2017</a>) · <span class="bd it">ตีความ</span> ไม่ขัด H1 เพราะแปลงในหมู่บ้านเดียวได้ฝนใกล้กัน แต่เตือนว่า <b>อายุอ้อยเป็นตัวแปรควบคุมที่ขาดไม่ได้</b></li>
+  </ul>
+  <figure class="chart">
+    <div class="ctitle">“ฝนตกเมื่อไร” สำคัญกว่า “ฝนตกเท่าไรทั้งปี”: ช่วง CCS ของสองกลุ่มโรงงาน/ฤดู (Somjinda et al. 2013)</div>
+    <svg viewBox="0 0 680 170" role="img" aria-label="กราฟช่วง CCS สองกลุ่ม กลุ่มฝนรวมน้อยกว่าแต่สัดส่วนฝนช่วงสะสมน้ำตาลสูง CCS 8.71 ถึง 11.53 กลุ่มฝนรวมมากกว่าแต่สัดส่วนฝนช่วงสะสมน้ำตาลต่ำ CCS 10.63 ถึง 12.09">
+      <g stroke="#d9ddd2" stroke-width="1">
+        <line x1="250" y1="20" x2="250" y2="128"/><line x1="335" y1="20" x2="335" y2="128"/><line x1="420" y1="20" x2="420" y2="128"/><line x1="505" y1="20" x2="505" y2="128"/><line x1="590" y1="20" x2="590" y2="128"/>
+      </g>
+      <g font-size="12" fill="#1e2a22">
+        <text x="10" y="50">ร้อน · ฝนทั้งฤดู 964–1,556 มม.</text>
+        <text x="10" y="66" font-size="11" fill="#a8402a">สัดส่วนฝนช่วงสะสมน้ำตาลสูง 0.18–0.80</text>
+        <text x="10" y="100">เย็นกว่า · ฝนทั้งฤดู 1,548–2,149 มม.</text>
+        <text x="10" y="116" font-size="11" fill="#2c6b3c">สัดส่วนฝนช่วงสะสมน้ำตาลต่ำ 0.09–0.51</text>
+      </g>
+      <rect x="310.35" y="44" width="239.7" height="18" rx="9" fill="#a8402a"/>
+      <rect x="473.55" y="94" width="124.1" height="18" rx="9" fill="#4f8f45"/>
+      <g font-size="12" font-weight="700" text-anchor="middle">
+        <text x="302" y="40" fill="#a8402a">8.71</text><text x="558" y="40" fill="#a8402a">11.53</text>
+        <text x="465" y="90" fill="#2c6b3c">10.63</text><text x="606" y="90" fill="#2c6b3c">12.09</text>
+      </g>
+      <line x1="250" y1="128" x2="660" y2="128" stroke="#8a948c" stroke-width="1.5"/>
+      <g font-size="11.5" fill="#5b665e" text-anchor="middle">
+        <text x="250" y="144">8</text><text x="335" y="144">9</text><text x="420" y="144">10</text><text x="505" y="144">11</text><text x="590" y="144">12</text>
+      </g>
+      <text x="455" y="163" font-size="11.5" fill="#5b665e" text-anchor="middle">CCS (%)</text>
+    </svg>
+    <figcaption>ที่มา: <a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3344/1594/7891">KU JST 2013</a> (CCS รายวัน 8 โรงงาน) · <span class="bd it">ตีความ</span> กลุ่มที่ฝนรวมมากกว่ากลับได้ CCS สูงกว่า เพราะฝนตกช่วงอ้อยโตมากกว่าช่วงสะสมน้ำตาล</figcaption>
+  </figure>
+
+  <h4>สภาพฝน/ENSO กับคุณภาพอ้อยไทยรายฤดู</h4>
+  <div class="tw"><table>
+    <thead><tr><th>ฤดู (พ.ศ.) / MY</th><th>สภาพฝน / ENSO</th><th>CCS หรือน้ำตาลต่อตันอ้อย</th><th>ข้อมูลประกอบ</th><th>สถานะ · แหล่ง</th></tr></thead>
+    <tbody>
+      <tr><td>2550/51–2552/53<br><small>2007/08–2009/10</small></td><td>ฝนช่วงสะสมน้ำตาล: เหนือ 10–480 มม., อีสาน 80–140 มม.</td><td>CCS ปลายฤดู เหนือ 11.45–12.94%, อีสาน 11.59–12.99%</td><td>8 โรงงาน CCS รายวัน</td><td>ฉบับเต็ม · <a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3344/1594/7891">KU JST 2013</a></td></tr>
+      <tr><td>2558/59<br><small>2015/16</small></td><td>เอลนีโญรุนแรง</td><td>ระดับประเทศ: ไม่พบ; ขอนแก่น (ปี 2015) CCS 12.22% ผลผลิต 9.1 ตัน/ไร่</td><td>ภัยแล้ง 2015–2017 เสียหาย 3.3 พันล้านดอลลาร์</td><td>ฉบับเต็ม (ระดับพื้นที่) · <a target="_blank" rel="noopener" href="https://ph01.tci-thaijo.org/index.php/easr/article/download/258566/174125/1003427">EASR 2025</a></td></tr>
+      <tr><td>2559/60<br><small>2016/17</small></td><td>ฤดูฝนยาว; ต้นปีแล้ง</td><td>คาดว่า CCS ลด (ไม่มีตัวเลข)</td><td>เปิดหีบ 6 ธ.ค. 2559 ช้าราว 1 เดือน</td><td><span class="bd sn">snippet</span> · <a target="_blank" rel="noopener" href="https://www.bangkokpost.com/business/news/1154437/bad-weather-threatens-to-put-a-damper-on-sugar-harvest">Bangkok Post</a></td></tr>
+      <tr><td>2562/63<br><small>2019/20</small></td><td>แล้งรุนแรงที่สุดในรอบ 10 ปีขึ้นไป</td><td>CCS 11.75 หลังหีบ 22 วัน (ไม่ใช่ค่าทั้งฤดู); สุพรรณบุรี CCS 11.39% ที่ 6.1 ตัน/ไร่</td><td>อ้อยเข้าหีบ 74.89 ล้านตัน (คาดไว้ ~100)</td><td><span class="bd sn">snippet</span> / ฉบับเต็ม (พื้นที่) · <a target="_blank" rel="noopener" href="https://www.thebangkokinsight.com/news/business/375968/">Bangkok Insight</a>; <a target="_blank" rel="noopener" href="https://ph01.tci-thaijo.org/index.php/easr/article/download/258566/174125/1003427">EASR 2025</a></td></tr>
+      <tr><td>2564/65<br><small>2021/22</small></td><td>ลานีญา ฝนชุก อ้อยล้มวงกว้าง</td><td>น้ำตาล ~110 กก./ตันอ้อย (−3%) USDA ระบุว่ามาจาก “ฝนมากเกินไปในช่วงสุกแก่”</td><td>87.75 ล้านตันใน 104 วัน; อ้อยไฟไหม้เกินเป้า 10%</td><td><span class="bd sn">snippet</span> · <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/Reports/Sugar_Annual_Thailand_300522.pdf">USDA 2022 (mirror)</a>; <a target="_blank" rel="noopener" href="https://www.thansettakij.com/economy/515255">ฐานเศรษฐกิจ</a></td></tr>
+      <tr class="hl"><td>2565/66<br><small>2022/23</small></td><td>ลานีญา ฝนมาก</td><td><b>CCS 13.32%</b></td><td>อ้อยไฟไหม้ 32.78% (จากรายงานหลัก)</td><td><span class="bd sn">snippet</span> · <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/Reports/Sugar%20Annual_Bangkok_Thailand_TH2024-0026.pdf">USDA TH2024-0026 (mirror)</a>; <a target="_blank" rel="noopener" href="https://ap.fftc.org.tw/node/3596">FFTC-AP</a></td></tr>
+      <tr><td>2566/67<br><small>2023/24</small></td><td>เอลนีโญ; ฝนปี 2023 ต่ำกว่าค่าเฉลี่ย 30 ปี 6%; ฝน 1 ม.ค.–10 ก.ย. 2023 ต่ำกว่าปี 2022 อยู่ 32%</td><td><b>CCS 12.35%</b> (ต่ำสุดในรอบ 7 ปี) <span class="bd sn">snippet</span>; น้ำตาล 107.20 กก./ตันอ้อย</td><td>82.16 ล้านตัน (−12.49%); หีบ 10 ธ.ค. 66–17 เม.ย. 67 (130 วัน); อ้อยไฟไหม้ 29.64% <span class="bd sn">snippet</span></td><td><span class="bd sn">snippet</span> / ฉบับเต็ม · <a target="_blank" rel="noopener" href="https://www.fas.usda.gov/data/thailand-sugar-annual-7">USDA TH2024-0026</a>; <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">USDA TH2026-0011</a>; <a target="_blank" rel="noopener" href="https://www.prachachat.net/economy/news-1547703">ประชาชาติ</a></td></tr>
+      <tr><td>2567/68<br><small>2024/25</small></td><td>—</td><td>น้ำตาล 109.17 กก./ตันอ้อย</td><td>อ้อยสด 85%</td><td>ฉบับเต็ม · <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">USDA TH2026-0011</a></td></tr>
+      <tr><td>2568/69<br><small>2025/26</small></td><td>ลานีญา ฝนสูงกว่าปกติช่วงแตกกอ–ย่างปล้อง (อีสาน ภาคเหนือตอนล่าง)</td><td>น้ำตาล 110 กก./ตันอ้อย; “ฟื้นตัวทั้งผลผลิตและความหวาน”</td><td>อ้อยสด 97%; หีบได้ 102.3 ล้านตัน ณ 30 มี.ค. 2569</td><td>ฉบับเต็ม · <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">USDA TH2026-0011</a></td></tr>
+      <tr><td>2569/70<br><small>2026/27</small></td><td>คาดการณ์ “ซูเปอร์เอลนีโญ”</td><td>—</td><td>KSL คาดอ้อยลดเหลือ ~100 ล้านตัน</td><td><span class="bd sn">snippet</span> · <a target="_blank" rel="noopener" href="https://www.chinimandi.com/thailand-sugar-output-seen-falling-as-super-el-nino-threatens-2026-27-crop/">ChiniMandi</a></td></tr>
+    </tbody>
+  </table></div>
+  <p class="caption">CCS เฉลี่ยประเทศ 2558–2563 ราว 12.41% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://link.springer.com/10.1007/s12355-021-00996-2">Sugar Tech review</a>) · หา CCS เฉลี่ยรายฤดูของ สอน. ครบชุดไม่ได้ · ราคาอ้างอิง 12.63 CCS ของฤดู 2565/66–2567/68 เป็นค่าตามสัญญา ไม่ใช่ CCS จริง (<a target="_blank" rel="noopener" href="https://www.thaipost.net/economy-news/104387/">Thai Post</a>)</p>
+
+  <div class="callout int"><b class="h">ทำไมปีลานีญา 2565/66 ได้ CCS 13.32% แต่ปีเอลนีโญ 2566/67 เหลือ 12.35% (ลดราว 7%) <span class="bd sn">snippet</span> — ดูเหมือนสมมุติฐานกลับทิศ <span class="bd it">ตีความ</span></b>
+    <ol>
+      <li><b>ฝนปีลานีญาส่วนใหญ่ตกช่วงอ้อยโต ไม่ใช่ช่วงสุกแก่</b> — ลำยาว อายุถึง ถ้าปลายปีแห้งและเย็นตามปกติก็สุกแก่ได้เต็มที่ ตรงกับกลุ่ม “ฝนรวมมากแต่ฝนช่วงสะสมน้ำตาลน้อย” ของ Somjinda (ยังไม่มีฝนรายเดือน ต.ค.–ธ.ค. 2565 มายืนยัน)</li>
+      <li><b>แล้งปี 2566 เป็นแล้งช่วงอ้อยโต</b> (ฝน ม.ค.–ก.ย. 2566 ต่ำกว่าปี 2565 ถึง 32%) → ตันลด (อ้อยเข้าหีบ −12.49%) และอ้อยอาจยังไม่สุกแก่ทางสรีรวิทยา — ไม่ใช่ “ขาดน้ำปานกลางช่วงสุกแก่” ที่ทำให้ CCS สูง</li>
+      <li><b>อ้อยไฟไหม้อธิบายส่วนต่างไม่ได้</b> — สองฤดูใกล้กัน (32.78% กับ 29.64%)</li>
+      <li><b>ค่าเฉลี่ยประเทศถ่วงด้วยตันอ้อย</b> — แล้งกระทบภูมิภาคไม่เท่ากัน สัดส่วนอ้อยจากภาคที่ CCS สูง/ต่ำจึงเปลี่ยน</li>
+      <li><b>ค่าเฉลี่ยประเทศปนอายุอ้อย ความยาวฤดูหีบ และวันเปิดหีบ</b> — อายุและประเภทอ้อยอธิบาย CCS ระดับแปลงได้ 68% มากกว่าตัวแปรอากาศใดเคยทำได้</li>
+    </ol>
+    ข้อสรุปเชิงวิธีการ: <b>ข้อมูลระดับประเทศรายปีใช้ยืนยันหรือหักล้าง H1 ไม่ได้</b> (ปีละจุดเดียว ปนตัวกวนมาก) ต้องทดสอบระดับโรงงาน/แปลงโดยนับฝนย้อนจากวันตัดจริง · กรณี 2564/65 ที่ USDA โยงน้ำตาลต่อตัน −3% กับ “ฝนช่วงสุกแก่” และ สอน. โยงอ้อยไฟไหม้กับอ้อยล้มจากฝน <span class="bd sn">snippet</span> สอดคล้องกับ H1 และ H5
+  </div>
+
+  <h3>ฝนช่วงเก็บเกี่ยว: CCS ที่โรงงานลดได้ แม้ซูโครสในลำไม่เปลี่ยน</h3>
+  <div class="grid2">
+    <div class="callout"><b class="h">เส้นทางที่ 1 — คุณภาพในตัวอ้อย (cane-intrinsic)</b>ซูโครส pol purity ในลำ เปลี่ยนตามสรีรวิทยา (ฝนช่วงสุกแก่ น้ำท่วมขัง อุณหภูมิ) ใช้เวลา <b>เป็นสัปดาห์ถึงเดือน</b> → แก้ด้วยการจัดคิวตัดและวันเปิดหีบ</div>
+    <div class="callout warn"><b class="h">เส้นทางที่ 2 — อ้อยที่ส่งถึงโรงงาน (mill-delivered)</b>ใบ ยอด ดิน อ้อยล้ม อ้อยไฟไหม้ เวลารอหีบ เปลี่ยนได้ <b>ภายในวันเดียวกับที่ฝนตก</b> → แก้ด้วยการจัดการตัดขนและคิวหีบ</div>
+  </div>
+  <div class="grid2">
+    <figure class="chart">
+      <div class="ctitle">Tully ออสเตรเลีย: CCS ที่โรงงานลด ขณะที่ CCS ลำสะอาดคงที่</div>
+      <div class="hbar">
+        <div class="lb">CCS โรงงาน (ต้นช่วง)</div><div class="tr"><div class="br" style="width:91.1%">12.76</div></div>
+        <div class="lb">CCS โรงงาน (ปลายช่วง)</div><div class="tr"><div class="br rd" style="width:77.9%">10.91</div></div>
+      </div>
+      <div class="axis"><div></div><div class="sc"><span>0</span><span>7</span><span>14 CCS</span></div></div>
+      <figcaption>ตัวอย่างลำสะอาด 1,516 แปลง ปี 1988–1998 แบบจำลองผสม: CCS ลำสะอาดคงที่ แต่ CCS โรงงาน −1.85 หน่วย (ราว −14.5%) ส่วนต่างมาจากปัจจัยการตัดและขนส่ง เช่น ใบและดินที่ติดมา (<a target="_blank" rel="noopener" href="https://connectsci.au/an/article/40/7/969/143091/Commercial-cane-sugar-trends-in-the-Tully-sugar">Lawes et al. 2000</a>) · <span class="bd it">ตีความ</span> ที่ 69.16 บาท/CCS ≈ 128 บาท/ตัน และโรงงานที่ไม่วัด CCS ลำสะอาดจะสรุปผิดว่าอ้อยในพื้นที่หวานน้อยลง</figcaption>
+    </figure>
+    <div>
+      <div class="flow bad">
+        <div class="st"><b>ฝนช่วงตัด</b>ดินแฉะ ทรงพุ่มเปียก</div><div class="ar">→</div>
+        <div class="st"><b>ล้ม · ดิน/ใบ · หยุดตัด</b>อ้อยค้าง คิวยาว</div><div class="ar">→</div>
+        <div class="st"><b>CCS โรงงานลด</b>recovery ลด</div>
+      </div>
+      <ul class="keys">
+        <li><b>(ก) อ้อยล้ม:</b> Pongola แอฟริกาใต้ ERC −20.6% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://repository.up.ac.za/handle/2263/49190">Univ. Pretoria</a>) · ควีนส์แลนด์: ป้องกันอ้อยล้มเพิ่มผลผลิต 11–15% <b>CCS 3–12%</b> น้ำตาลต่อพื้นที่ 15–35% มักล้มเมื่อผลผลิตเกินราว 16 ตัน/ไร่ + ดินแฉะ ทรงพุ่มเปียก ลมแรง <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://publish.csiro.au/AR/AR02044">Singh et al. 2002</a>) · อ้อยล้ม/ไม่สมบูรณ์ CCS ต่ำกว่าอ้อยตั้งตรงราว 25% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://elibrary.sugarresearch.com.au/handle/11079/1024">SRDC SD02005</a>)</li>
+        <li><b>(ข) สิ่งปนเปื้อน:</b> ลุยเซียนา 2015 recovery บางโรงงานลด <b>สูงสุด 20%</b> หลังฝน “สภาพอากาศหลัง” ฝนเป็นตัวกำหนด (<a target="_blank" rel="noopener" href="https://apps.lsuagcenter.com/news_archive/2015/November/headline_news/Rain-plays-havoc-with-sugarcane-harvest.htm">LSU AgCenter 2015</a>) · ใบปน +1% → ผลึกน้ำตาลที่กู้ได้ลดราว 0.2% <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://portal.nifa.usda.gov/web/crisprojectpages/0206205-maximizing-the-efficiency-of-cane-cleaning-extraction-and-steam-generation-in-raw-sugar-factories.html">USDA NIFA/LSU</a>)</li>
+        <li><b>(ค) หยุดตัด/หยุดหีบ:</b> ฟิจิเสียเวลาหีบ <b>273 ชม. ใน 4 สัปดาห์</b> (<a target="_blank" rel="noopener" href="https://www.pressreader.com/fiji/fiji-sun/20201022/281792811515723">Fiji Sun</a>) · ควีนส์แลนด์แฉะจนตัดไม่ได้ ขาดอ้อยป้อน รถตัดทำลายตอ (<a target="_blank" rel="noopener" href="https://www.pressreader.com/australia/the-cairns-post/20170630/281612420416682">Cairns Post</a>) · บราซิลตอนกลางใต้ ปลาย ก.ย. 2026 หยุดตัดราว 8.5 วัน <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/100926-cs-brazil-sugar-output-set-to-fall-as-persistent-rains-disrupt-harvest-survey">S&amp;P Global</a>) · <span class="bd it">ตีความ</span> เมื่อกลับมาตัด อ้อยค้างและคิวรถทำให้เวลาตัดถึงหีบนานขึ้นต่อเนื่อง</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout"><b class="h">ผลต่อกระบวนการในโรงงาน <span class="bd rn">Rein 2007</span></b>ใบ/ยอด +1% → CCS −0.15–0.20 หน่วย กำลังหีบ −ราว 3% น้ำอ้อย Brix ต่ำ ต้องระเหยน้ำมากขึ้น purity ต่ำ ตกผลึกช้า · ดิน/ทราย → อุปกรณ์สึก น้ำหนักบรรทุก −ราว 15% ตะกอนมาก เสียน้ำตาลไปกับกากตะกอนหม้อกรอง · อ้อยค้าง &gt;24 ชม. → กรดแล็กติกสูง คุม pH ยาก purity ลด สีเข้ม yield −ราว 1%/วัน · purity &lt;80% → น้ำตาลค้างในกากน้ำตาลมากขึ้น · การเสื่อม 0.35 / 1.0 / 1.32 CCS/วัน (ต้น/กลาง/ปลายฤดู) · ชานความชื้น 50% → 52% ค่าความร้อน 7.9 → 7.4 MJ/kg และความชื้นชาน −2% เพิ่มไอน้ำราว 5% · แคเมอรูน: ตัดช่วงฝนมีโคลน/ทรายติด ชานเปียกและเถ้าสูง <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://assets-eu.researchsquare.com/files/rs-3831642/v1/62e05a61-d1d6-49bd-895a-ca92788636fb.pdf?c=1712232364">Research Square preprint</a>) · <b>ยังไม่มีงานที่ตรวจสอบแล้ว</b> ให้ตัวเลข “ดิน/เถ้าเพิ่มกี่ % ต่อฝน 1 มม.” หรือวัดเด็กซ์แทรน แป้ง สี จากสภาพฝนโดยตรง</div>
+  <div class="callout th"><b class="h">หลักฐานไทยในเส้นทางนี้ยังเป็นคำแถลงอุตสาหกรรม ไม่ใช่ตัวเลขวัด</b>ฤดู 2559/60 เปิดหีบช้าราวหนึ่งเดือน (6 ธ.ค. 2559) เพราะฤดูฝนยาว และคาดว่าฝนหนักช่วงหีบจะทำให้ CCS ลด <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://www.bangkokpost.com/business/news/1154437/bad-weather-threatens-to-put-a-damper-on-sugar-harvest">Bangkok Post</a>) · ฤดู 2564/65 เลขาธิการ สอน. ระบุว่าอ้อยไฟไหม้เกินเป้า 10% เพราะ <b>ฝนต่อเนื่องทำให้อ้อยล้มเป็นวงกว้าง</b> <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://www.thansettakij.com/economy/515255">ฐานเศรษฐกิจ</a>) · <span class="bd it">ตีความ</span> สายเหตุผลที่หลักฐานไทยรองรับมากที่สุด: ฝนปลายฤดู/ฝนหนัก (ต.ค.–ธ.ค.) → เปิดหีบช้า/อ้อยล้ม → อ้อยไฟไหม้มากขึ้นและตัดนอกช่วงอายุที่เหมาะ + เจือจางช่วงสุกแก่ → CCS ลด · เมื่อไทยตัดอ้อยสด 97% (2568/69) ด้วยรถตัดเป็นส่วนใหญ่ ปัญหาดินและใบปนในอ้อยท่อนช่วงแปลงแฉะจะสำคัญขึ้น ส่วนปัญหาอ้อยไฟไหม้จะลดลง</div>
+
+  <h3 id="rain-test">แผนทดสอบสมมุติฐานด้วยข้อมูลโรงงาน <span class="bd it">ตีความ</span></h3>
+  <p>ไม่มีงานใดให้ค่า CCS ต่อฝน 100 มม. ระดับโรงงานพร้อมตัวแปรควบคุมครบ แผนนี้สังเคราะห์จากวิธีของงานที่ได้ผล: แบบจำลองผสมแยก CCS ลำสะอาดกับ CCS โรงงาน (<a target="_blank" rel="noopener" href="https://connectsci.au/an/article/40/7/969/143091/Commercial-cane-sugar-trends-in-the-Tully-sugar">Lawes 2000</a>) · แบบจำลองเอกซ์โพเนนเชียล TRS–ฝน 120 วันที่ทดสอบกับข้อมูลโรงงานอิสระ (<a target="_blank" rel="noopener" href="https://repositorio.unesp.br/items/e99de87c-db0e-4030-80dc-9af247a886b3/full">Cardozo 2015</a>) · หน้าต่างฝนและอุณหภูมิ 11 สัปดาห์ของแอฟริกาใต้ <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://researchspace.ukzn.ac.za/bitstreams/7d9d2a22-089c-4fcc-abb3-b8fe12944036/download">UKZN</a>) · ตัวแปรอากาศวันตัดของแบบจำลอง recovery ลุยเซียนา <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7711531">US Patent 7,711,531</a>) · Random Forest จัดลำดับตัวแปรอากาศหลัง detrend (<a target="_blank" rel="noopener" href="https://researchonline.jcu.edu.au/41484/">JCU 41484</a>; <a target="_blank" rel="noopener" href="https://researchonline.jcu.edu.au/43901/">Everingham 2016</a>) ซึ่งงาน 23 พื้นที่ในออสเตรเลียพบว่าดีกว่าการถดถอยเชิงเส้นพหุคูณ <span class="bd sn">snippet</span> (<a target="_blank" rel="noopener" href="https://researchers.westernsydney.edu.au/en/publications/assessing-the-impact-of-climate-variability-on-australias-sugarca/">WSU</a>)</p>
+  <div class="tw"><table>
+    <thead><tr><th>กลุ่มตัวแปร</th><th>หน้าต่าง (นับย้อนจาก <b>วันตัดจริงของแต่ละคันรถ</b>)</th><th>ทดสอบ</th></tr></thead>
+    <tbody>
+      <tr><td>เส้นทางการตัดขน</td><td>ฝนวันตัด + ฝนสะสม 1–3 วันก่อนตัด</td><td>H5</td></tr>
+      <tr class="hl"><td>เส้นทางสรีรวิทยา</td><td>ฝนสะสม 0–30, 31–60, 61–90, 91–120 วัน (ไม่ซ้อนทับ) + 0–120 วัน + จำนวนวันฝนตกแต่ละหน้าต่าง</td><td>H1</td></tr>
+      <tr><td>ช่วงเติบโต</td><td>ฝน 121–270 วัน หรือฝนเดือนที่ 1–4 หลังปลูก/ตัดตอ (คาดผลต่อตันมากกว่า CCS อาจกลับทิศผ่านอ้อยล้ม)</td><td>H2, H3</td></tr>
+      <tr><td>อากาศอื่น</td><td>Tmin เฉลี่ยหรือองศาวันต่ำกว่า 20 °C ช่วง 30–60 และ 90–120 วัน · ช่วงอุณหภูมิกลางวัน–กลางคืน · รังสี (ถ้ามี) · ENSO (ONI/SOI) เฉพาะระดับฤดู และทดสอบว่าเพิ่มความแม่น <b>นอกเหนือจาก</b> ฝนที่วัดได้หรือไม่</td><td>H6</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="keys">
+    <li><b>ตัวแปรตาม:</b> CCS รายคันรถ/รายใบนำส่ง + pol % อ้อย, Brix, purity, เส้นใย · ถ้ามี CCS ลำสะอาดจากแปลง (ตัวอย่างวัดความสุกแก่) ให้เป็นตัวแปรตามชุดที่สองเพื่อแยกสองเส้นทาง</li>
+    <li><b>รูปแบบฝน:</b> ลอง log(1 + ฝน) หรือเอกซ์โพเนนเชียลตาม Cardozo · ใช้สถานีใกล้แปลงที่สุดหรือข้อมูลกริด ดีที่สุดคือเครื่องวัดฝนของโรงงานตามเขตส่งเสริม · ถ้ามีข้อมูลดินให้ใช้สมดุลน้ำอย่างง่าย (ฝน − การคายระเหย) เพราะเกณฑ์ 120–145 มม. เป็นค่าการขาดน้ำในดิน ไม่ใช่ค่าฝน</li>
+    <li><b>ตัวแปรควบคุม:</b> ลำดับวันในฤดูหีบ (spline) · อายุอ้อยตอนตัด · ประเภทอ้อย (ปลูก ตอ 1 ตอ 2+) · พันธุ์ · อ้อยสด/ไฟไหม้ · ตัดรถ/แรงคน · เวลาตัดถึงหีบ · ชาวไร่/เขต (random effect) · ปี (fixed effect)</li>
+    <li><b>ตัวแปรส่งผ่านที่ควรบันทึก:</b> สิ่งปนเปื้อน % (ใบ ยอด ดิน) · เถ้าหรือค่าการนำไฟฟ้าน้ำอ้อย · ความชื้นชาน · ตันกากตะกอนต่อตันอ้อย · ชั่วโมงหยุดหีบเพราะฝน</li>
+  </ul>
+  <h4>แบบจำลองที่แนะนำ</h4>
+<pre class="f"><span class="c"># ชั้นที่ 1: แบบจำลองผสม (อธิบายผล) — รันทั้งแบบมีและไม่มีตัวแปรส่งผ่าน</span>
+CCS ~ ฝน(0–3 วัน) + ฝน(0–30) + ฝน(31–60) + ฝน(61–90) + ฝน(91–120)
+      + องศาวันเย็น + s(วันในฤดู) + อายุ + ประเภทอ้อย + พันธุ์
+      + อ้อยไฟไหม้ + วิธีตัด + (1 | ชาวไร่/เขต) + ปี
+<span class="c"># ชั้นที่ 2: Random Forest / gradient boosting คัดกรองหน้าต่างและหาเกณฑ์ไม่เป็นเส้นตรง</span>
+<span class="c"># ทุกแบบจำลอง: ทดสอบแบบเว้นหนึ่งฤดู (leave-one-season-out)</span></pre>
+  <ul class="keys">
+    <li>ส่วนต่างระหว่างแบบมีและไม่มีสิ่งปนเปื้อน อ้อยไฟไหม้ และเวลาตัดถึงหีบ บอกว่าผลของฝนผ่านเส้นทางการตัดขนมากเท่าไร</li>
+    <li>ถ้าข้อมูลน้อย: เทียบ CCS ของ <b>ชาวไร่รายเดียวกัน พันธุ์เดียวกัน ประเภทอ้อยเดียวกัน สัปดาห์หีบเดียวกัน</b> ระหว่างฤดูที่ฝน 90 วันก่อนตัดสูงกับต่ำ</li>
+  </ul>
+  <h4>กับดักที่ต้องระวัง</h4>
+  <ol>
+    <li><b>ฝนกับลำดับวันในฤดูหีบเคลื่อนไปด้วยกัน</b> — CCS ไต่ขึ้นตามธรรมชาติช่วงต้นถึงกลางฤดู และฝน 90 วันก่อนตัดสูงในอ้อยต้นฤดูเสมอ → ใช้ค่าผิดปกติของฝน (ฝนจริง − ค่าเฉลี่ยระยะยาวของสัปดาห์นั้น) หรือ spline ของวันในฤดู</li>
+    <li><b>ฝนเปลี่ยนส่วนผสมของอ้อยที่เข้าหีบ</b> — ช่วงฝนได้อ้อยจากแปลงดอน แปลงที่เข้าถึงได้ แปลงตัดแรงคน หรือแปลงเผามากขึ้น</li>
+    <li><b>ไม่มี CCS ลำสะอาด</b> — แยกเส้นทางสรีรวิทยากับการตัดขนไม่ได้</li>
+    <li><b>สหสัมพันธ์ในอนุกรมเวลารายวัน</b> — ใช้ค่าคลาดเคลื่อน HAC หรือพจน์ AR</li>
+    <li><b>หน้าต่างที่ซ้อนกันและ ENSO สัมพันธ์กันสูง</b> — ใช้หน้าต่างไม่ซ้อน การถดถอยแบบมีบทลงโทษ หรือ RF</li>
+    <li><b>ผลไม่เป็นเส้นตรงและมีเกณฑ์</b> — ฝนนิดหน่อยอาจไม่มีผล แต่ฝนหนักทำให้หยุดหีบ → spline หรือแบบจำลองต้นไม้</li>
+    <li><b>ผลกลับทิศที่ช่วงยาว</b> — ฝน 6–12 เดือนก่อนตัดเพิ่มการเติบโตและความเสี่ยงอ้อยล้ม ต้องวิเคราะห์แยก</li>
+    <li><b>ใช้ข้อมูลระดับประเทศหรือรายปีสรุป</b> — ให้ผลที่เข้าใจผิดได้ (กรณี 2565/66 ข้างบน)</li>
+  </ol>
+  <h4>รายการตรวจสอบ 10 ขั้น</h4>
+  <ol>
+    <li><b>รวบรวมข้อมูลรายคันรถ</b> อย่างน้อย 3–5 ฤดู: รหัสแปลง/ชาวไร่ เขต พิกัด วันเวลาตัด วันเวลาเข้าหีบ CCS Brix pol purity เส้นใย อ้อยสด/ไฟไหม้ วิธีตัด พันธุ์ ประเภทอ้อย วันปลูกหรือวันตัดตอครั้งก่อน</li>
+    <li><b>รวบรวมสภาพอากาศรายวัน</b> (สถานีกรมอุตุฯ ใกล้ที่สุด ข้อมูลกริด หรือเครื่องวัดฝนโรงงาน): ฝน Tmax/Tmin รังสีถ้ามี จับคู่แปลงตามพิกัด</li>
+    <li><b>สร้างตัวแปรหน้าต่าง</b> นับย้อนจากวันตัดแต่ละคัน: ฝน 0–3 วัน, 0–30, 31–60, 61–90, 91–120, 121–270 วัน วันฝนตก องศาวันต่ำกว่า 20 °C ค่าผิดปกติของฝน</li>
+    <li><b>บันทึกตัวแปรส่งผ่าน</b> ตั้งแต่ฤดูนี้: สิ่งปนเปื้อน % เวลาตัดถึงหีบ ชั่วโมงหยุดหีบเพราะฝน ความชื้นชาน กากตะกอนต่อตันอ้อย</li>
+    <li><b>เก็บ CCS ลำสะอาดคู่ขนาน</b> จากแปลงตัวแทนก่อนตัด</li>
+    <li><b>สำรวจข้อมูลเบื้องต้น</b>: CCS ตามวันในฤดูแยกปี CCS กับฝนแต่ละหน้าต่างหลังหักแนวโน้ม ตรวจค่าผิดปกติและข้อมูลขาด</li>
+    <li><b>ประมาณแบบจำลองผสม</b> ทั้งมีและไม่มีตัวแปรส่งผ่าน รายงานเป็น “หน่วย CCS ต่อฝน +50 หรือ +100 มม. ในหน้าต่างนั้น” พร้อมช่วงความเชื่อมั่น</li>
+    <li><b>คัดกรองด้วย RF</b> ดู partial dependence หาเกณฑ์ฝนที่ผลเริ่มชัด</li>
+    <li><b>ทดสอบแบบเว้นหนึ่งฤดู</b> รายงาน R², RMSE, MAPE เทียบ baseline (วันในฤดู + อายุ + ประเภทอ้อย) — ถ้าฝนไม่ช่วยให้แม่นขึ้น ถือว่าข้อมูลโรงงานไม่สนับสนุน H1 ในทางปฏิบัติ</li>
+    <li><b>แปลงผลเป็นเงินและการตัดสินใจ</b>: หน่วย CCS × 69.16 บาท/ตัน (หรือราคาฤดูนั้น) × ตันอ้อยที่ได้รับผล แล้วกำหนดกติกาจัดคิว เช่น เลื่อนแปลงที่ฝน 60 วันก่อนตัดสูงผิดปกติ</li>
+  </ol>
+
+  <h3>ข้อเสนอเชิงปฏิบัติด้านน้ำฝน (เรียงผลตอบแทนต่อแรงที่ลง) <span class="bd it">ตีความ</span></h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>ข้อเสนอ</th><th>หลักฐานรองรับ</th><th>ผู้ทำ</th><th>ผลที่คาด</th></tr></thead>
+    <tbody>
+      <tr class="top"><td><span class="rk">1</span></td><td><b>จัดคิวตัดและเลือกวันเปิดหีบตามฝนช่วงสุกแก่และความสุกแก่จริง</b> ปีที่ฝนลากยาว (ต.ค.–พ.ย. ฝนมาก) ให้แปลงดอน พันธุ์สุกแก่เร็ว อ้อยอายุ 10–13 เดือนได้คิวต้นฤดู เลื่อนแปลงที่เพิ่งได้ฝนหนักหรือเคยถูกน้ำขัง</td><td>Somjinda 2013; Karapakdee 2015; Hongthong 2017 (10–13 เดือน); เสียภายใน 35 วันแต่สะสมคืน 3–6 เดือน</td><td>โรงงาน (ฝ่ายไร่)</td><td>ทุก +1 CCS ≈ +69 บาท/ตัน; ที่ 11 ตัน/ไร่ ≈ +760 บาท/ไร่</td></tr>
+      <tr class="top"><td><span class="rk">2</span></td><td><b>วัดความสุกแก่ด้วย pol/purity ไม่ใช่ Brix อย่างเดียว</b> ในแปลงที่เคยถูกน้ำขังหรือได้ฝนหนักก่อนตัด</td><td>น้ำท่วม: Brix ไม่เปลี่ยน แต่ pol −3.3, purity −3.6, CCS −1.0</td><td>โรงงาน</td><td>ไม่ตัดอ้อยที่ดูหวานแต่ purity ต่ำ</td></tr>
+      <tr class="top"><td><span class="rk">3</span></td><td><b>ช่วงฝนตกระหว่างหีบ: ห้ามตัดเกินกำลังขนและหีบ คุมเวลาตัดถึงหีบ &lt;16 ชม. (อ้อยท่อน &lt;12 ชม.)</b> วางแผนหยุดตัดล่วงหน้าตามพยากรณ์ฝน แทนตัดค้างในแปลง</td><td>Rein 2007 (0.35–1.32 CCS/วัน); ฟิจิ 273 ชม./4 สัปดาห์; LSU (recovery −20%)</td><td>โรงงาน + ผู้รับเหมาตัด</td><td>ลดการเสื่อม 24–91 บาท/ตันต่อวันที่ประหยัดได้</td></tr>
+      <tr><td><span class="rk">4</span></td><td><b>ช่วงแปลงแฉะ: ลดความเร็วเดินหน้ารถตัด วัดสิ่งปนเปื้อนและดินหน้าโรงงาน</b> ให้แปลงระบายน้ำดีได้คิวก่อนหลังฝน</td><td>Lawes 2000 (−1.85 CCS ขณะลำสะอาดคงที่); Rein 2007 (1% = −0.15–0.20 CCS); หัวข้อ 5</td><td>โรงงาน + คนขับรถตัด</td><td>สิ่งปนเปื้อน −1% ≈ +10–14 บาท/ตัน</td></tr>
+      <tr><td><span class="rk">5</span></td><td><b>ลดความเสี่ยงอ้อยล้ม:</b> ไม่ใส่ N เกินคำแนะนำในแปลงที่คาดว่าเกิน ~16 ตัน/ไร่ เลือกพันธุ์ลำแข็ง ให้คิวต้นแก่แปลงที่ล้มแล้ว</td><td>Singh 2002 (CCS −3–12% <span class="bd sn">snippet</span>); SRDC (~25% <span class="bd sn">snippet</span>); หัวข้อ 3 (N เกิน CCS ลด)</td><td>ชาวไร่ + ฝ่ายส่งเสริม</td><td>ลดการเสีย CCS และอ้อยไฟไหม้ที่ตามมา</td></tr>
+      <tr><td><span class="rk">6</span></td><td><b>ระบายน้ำแปลงลุ่มและแปลงหมุนเวียนนาข้าว</b> ใช้พันธุ์ทนน้ำขังในพื้นที่เสี่ยง</td><td>Teinseree 2024; ICAR (น้ำตาลรีดิวซ์ต่างตามโคลน <span class="bd sn">snippet</span>)</td><td>ชาวไร่</td><td>กัน CCS −1 หน่วย และผลผลิต CCS −22% ในปีน้ำท่วม</td></tr>
+      <tr><td><span class="rk">7</span></td><td><b>ให้น้ำช่วงย่างปล้องก่อน และงดน้ำราว 30 วันก่อนตัด</b> (แปลงที่มีน้ำ)</td><td>Bragantia 2016; Inman-Bamber 2004 (120–145 มม.); Robertson &amp; Donaldson (+8% <span class="bd sn">snippet</span>)</td><td>ชาวไร่ที่มีน้ำ</td><td>รักษาตันโดยไม่เสียความหวาน</td></tr>
+      <tr><td><span class="rk">8</span></td><td><b>สารเร่งสุกแบบเจาะจงในปีที่ฝนปลายฤดูมาก</b> เฉพาะแปลงคิวต้นฤดู พันธุ์ที่ตอบสนอง พ่นล่วงหน้า 4–7 สัปดาห์</td><td>บราซิลใช้ช่วงฝนต้น/ปลายฤดู; หัวข้อ 3 (+0.5–2.5 CCS แต่น้ำตาลต่อไร่ไม่แน่นอน)</td><td>โรงงาน + ชาวไร่</td><td>ยก CCS ต้นฤดูในปีที่ธรรมชาติไม่ช่วย</td></tr>
+      <tr><td><span class="rk">9</span></td><td><b>ตั้งเครือข่ายเครื่องวัดฝนตามเขตส่งเสริม และเริ่มบันทึกตัวแปรตาม <a href="#rain-test">แผนทดสอบ</a></b></td><td>ไม่มีค่าสัมประสิทธิ์ระดับโรงงานในวรรณกรรม</td><td>โรงงาน</td><td>ได้กติกาจัดคิวจากข้อมูลพื้นที่ตนเองภายใน 2–3 ฤดู</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">แถวสีส้ม (1–3) = ผลตอบแทนต่อแรงสูงสุด · “ผลที่คาด” เป็นประมาณการของรายงานที่ 69.16 บาท/CCS</p>
+
+  <h4>สิ่งที่หลักฐานชี้ว่าไม่คุ้มทำ (ด้านน้ำฝน)</h4>
+  <div class="tw"><table>
+    <thead><tr><th style="width:36%">สิ่งที่ไม่ควรทำ</th><th>เหตุผลจากหลักฐาน</th></tr></thead>
+    <tbody>
+      <tr><td><b>พยากรณ์ CCS จากฝนรวมทั้งปีหรือดัชนีภัยแล้งรายปี</b></td><td>ดัชนีภัยแล้งสัมพันธ์กับ CCS แบบสุ่ม (<a target="_blank" rel="noopener" href="https://ph01.tci-thaijo.org/index.php/easr/article/download/258566/174125/1003427">EASR 2025</a>) และกลุ่มที่ฝนรวมมากกว่ากลับได้ CCS สูงกว่า (<a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3344/1594/7891">KU JST 2013</a>)</td></tr>
+      <tr><td><b>ใช้ ENSO อย่างเดียวพยากรณ์ CCS</b></td><td>ระบบ SOI ของออสเตรเลียสร้างมาพยากรณ์ผลผลิต ไม่พบค่าความแม่นยำที่ตีพิมพ์สำหรับ CCS (<a target="_blank" rel="noopener" href="https://researchonline.jcu.edu.au/40131">JCU 40131</a>) · ไทยปีลานีญา 2565/66 ได้ CCS สูง</td></tr>
+      <tr><td><b>ใช้ค่า “CCS ลด X หน่วยต่อฝน Y มม.” จากงานอื่นหรือข้อมูลประเทศมากำหนดราคาหรือคิว</b></td><td>ยังไม่มีค่าที่ใช้ได้ทั่วไป ค่าที่มีมาจากแปลงทดลองอ้อยตอ 1 และหน่วยไม่ชัด</td></tr>
+      <tr><td><b>ชะลอการตัดอ้อยที่แล้งเพื่อรอฝน</b></td><td>ฝนหลังแล้งทำให้อ้อยกลับมายืดปล้องและเสียซูโครสเร็ว</td></tr>
+      <tr><td><b>ให้น้ำเสริมในช่วงสุกแก่</b> (ยกเว้นขาดน้ำรุนแรงจนใบแห้ง)</td><td>น้ำช่วงนี้ไม่เพิ่มตันมากแต่ลดความหวาน</td></tr>
+      <tr><td><b>ตัดอ้อยค้างไว้ในแปลงก่อนฝนตกเพื่อ “ตุนอ้อย”</b></td><td>เมื่อรถเข้าแปลงไม่ได้หรือโรงงานหยุดหีบ อ้อยที่ตัดแล้วเสื่อมเร็วกว่าอ้อยที่ยังยืนต้น</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>ช่องว่างความรู้ด้านน้ำฝน <span class="bd it">ตีความ</span></h4>
+  <ol>
+    <li><b>ยังไม่มีงานระดับโรงงาน (ไทยหรือที่ใดในโลก) ที่ให้ค่า CCS ต่อฝน 100 มม. ก่อนตัดพร้อมตัวแปรควบคุมครบ</b> — งาน CCS รายวันไทย (Somjinda) ครอบคลุมแค่ 2550/51–2552/53 และค่าสัมประสิทธิ์ (Karapakdee) มาจากแปลงทดลองที่หน่วยฝนไม่ชัด</li>
+    <li><b>ข้อมูลระดับประเทศ</b> — หา CCS เฉลี่ยรายฤดูของ สอน. 2553/54–2568/69 ครบชุดไม่ได้ และไม่มีฝนรายเดือนรายภูมิภาคมาจับคู่</li>
+    <li><b>การแยกเส้นทาง</b> — ไทยไม่มีข้อมูลสิ่งปนเปื้อน ดิน หรือชั่วโมงหยุดหีบเทียบกับฝน และไม่มี CCS ลำสะอาดคู่ CCS โรงงานที่ตีพิมพ์</li>
+    <li><b>กลไกหลังฝน</b> — ไม่มีงานวัดน้ำตาลรีดิวซ์ purity หรือ CCS รายสัปดาห์หลังฝนที่ตกหลังแล้ง และไม่มีงานวัดการฟื้นตัวของ purity หลังน้ำลด</li>
+    <li><b>น้ำท่วมขังระดับแปลง</b> — หลักฐานไทยมาจากกระถาง</li>
+    <li><b>พันธุ์ไทย</b> — ไม่มีอุณหภูมิฐานของการสุกแก่สำหรับขอนแก่น 3, LK92-11 หรือพันธุ์ใหม่ ไม่มีการเทียบ CCS อ้อยอาศัยน้ำฝนกับอ้อยมีน้ำเสริม หรืออ้อยข้ามแล้งกับอ้อยต้นฝน</li>
+    <li><b>การออกดอก</b> — NSW DPI ระบุว่าเป็นปัจจัยของ CCS แต่ไม่พบงานเชิงปริมาณที่เชื่อมฝน การออกดอก และ CCS</li>
+    <li><b>ผลต่อโรงงาน</b> — ไม่พบงานที่ตรวจสอบแล้วซึ่งวัดเด็กซ์แทรน แป้ง สี หรือกากตะกอนต่อฝน 1 มม.</li>
+  </ol>
+  <div class="callout th"><b class="h">งานที่คุ้มที่สุดสำหรับไทย <span class="bd it">ตีความ</span></b>โครงการร่วมโรงงาน–มหาวิทยาลัยที่ใช้ข้อมูลรายคันรถหลายฤดูตาม <a href="#rain-test">แผนทดสอบ</a> เพราะใช้ข้อมูลที่โรงงานมีอยู่แล้วเป็นส่วนใหญ่ และให้คำตอบที่ใช้กับพื้นที่ของโรงงานได้ทันที</div>
+
+  <h3 id="rain-data">ทดสอบเบื้องต้นกับข้อมูลโรงงาน (มิตรลาว) <span class="bd it">ตีความ</span></h3>
+  <div class="callout warn"><b>สรุป:</b> ข้อมูลที่มีตอนนี้ <b>ยังทดสอบสมมุติฐานไม่ได้</b> เพราะน้ำฝนเป็นยอดสะสมรายปี (มีแค่ 2 ปี) ส่วน CCS เป็นค่ารายรอบของทั้งโรงงาน ไม่ได้แยกเขต จึงจับคู่ฝนกับ CCS ไม่ได้ สิ่งที่เห็นชัดคือ <b>CCS ขึ้นตามช่วงฤดูหีบราว 2.5–2.7 หน่วย</b> ซึ่งมากกว่าความต่างระหว่างปี ตรงกับกับดักข้อแรกในแผนทดสอบด้านบน</div>
+  <div class="grid2">
+    <figure class="chart">
+      <div class="ctitle">CCS เฉลี่ยรายเดือน (ค่ารายรอบ First/Mixed Juice) แยกฤดู</div>
+      <div class="hbar">
+        <div class="lb">2567/68 ธ.ค.</div><div class="tr"><div class="br th" style="width:80.9%">12.94</div></div>
+        <div class="lb">2567/68 ม.ค.</div><div class="tr"><div class="br th" style="width:84.2%">13.47</div></div>
+        <div class="lb">2567/68 ก.พ.</div><div class="tr"><div class="br th" style="width:89.4%">14.31</div></div>
+        <div class="lb">2567/68 มี.ค.</div><div class="tr"><div class="br th" style="width:88.8%">14.20</div></div>
+        <div class="lb">2568/69 ธ.ค.</div><div class="tr"><div class="br" style="width:73.8%">11.81</div></div>
+        <div class="lb">2568/69 ม.ค.</div><div class="tr"><div class="br" style="width:84.1%">13.45</div></div>
+        <div class="lb">2568/69 ก.พ.</div><div class="tr"><div class="br" style="width:90.4%">14.47</div></div>
+        <div class="lb">2568/69 มี.ค.</div><div class="tr"><div class="br" style="width:90.8%">14.52</div></div>
+        <div class="lb">2569/70 ธ.ค. (ถึง 14)</div><div class="tr"><div class="br bl" style="width:72.8%">11.65</div></div>
+      </div>
+      <div class="axis"><div></div><div class="sc"><span>0</span><span>4</span><span>8</span><span>12</span><span>16 CCS</span></div></div>
+      <figcaption>คำนวณจากชีต “01.อ้อย - CCS” (186 วันหีบ: 16 ธ.ค. 2567–22 มี.ค. 2568, 28 ธ.ค. 2568–2 เม.ย. 2569, 30 พ.ย.–14 ธ.ค. 2569) เฉลี่ยค่า CCS รายรอบต่อวัน แล้วเฉลี่ยรายเดือน · ค่าแต่ละรอบไม่ได้ถ่วงน้ำหนักด้วยตันอ้อย</figcaption>
+    </figure>
+    <figure class="chart">
+      <div class="ctitle">น้ำฝนสะสม ม.ค.–ธ.ค. (มม.)</div>
+      <div class="hbar">
+        <div class="lb">โรงงาน 2568</div><div class="tr"><div class="br bl" style="width:70.9%">1,782</div></div>
+        <div class="lb">โรงงาน 2569 (ถึง 10 ธ.ค.)</div><div class="tr"><div class="br bl" style="width:64.3%">1,616</div></div>
+        <div class="lb">เขตต่ำสุด 2568 (เขต30 โนนสัน)</div><div class="tr"><div class="br am" style="width:60.4%">1,516</div></div>
+        <div class="lb">เขตสูงสุด 2568 (CF5 ท่าค้อ)</div><div class="tr"><div class="br rd" style="width:85.7%">2,153</div></div>
+        <div class="lb">เขตต่ำสุด 2569 (เขต11 หนองเรือทอง)</div><div class="tr"><div class="br am" style="width:46.4%">1,165</div></div>
+        <div class="lb">เขตสูงสุด 2569 (CF9 นาแค)</div><div class="tr"><div class="br rd" style="width:100%">2,518</div></div>
+      </div>
+      <div class="axis"><div></div><div class="sc"><span>0</span><span>1,250</span><span>2,500 มม.</span></div></div>
+      <figcaption>ที่มา: รายงานปริมาณน้ำฝน ด้านอ้อย บริษัท น้ำตาลมิตรลาว จำกัด ประจำวันที่ 10 ธ.ค. 2569 (22 เขต) · ปี 2569 ฝนที่โรงงานน้อยกว่า 2568 ราว 9% แต่บางเขตต่างกันเกือบ 2 เท่า</figcaption>
+    </figure>
+  </div>
+  <ul class="keys">
+    <li><b>ข้ามปี:</b> ปี 2569 ฝนที่โรงงานน้อยกว่าปี 2568 ราว 9% แต่ CCS ช่วงแรกของฤดู 2569/70 (11.65) ก็ไม่ได้สูงกว่าฤดู 2568/69 (11.81) <b>สรุปไม่ได้</b> เพราะฤดูนี้เปิดหีบเร็วกว่าเกือบ 1 เดือน (30 พ.ย. เทียบกับ 28 ธ.ค.) และอ้อยที่ตัดต้นฤดูยังสุกแก่ไม่เต็มที่ <span class="bd it">ตีความ</span></li>
+    <li><b>ในฤดู:</b> CCS ไต่จากประมาณ 11.8–12.9 ใน ธ.ค. ขึ้นไปประมาณ 14.2–14.5 ใน ก.พ.–มี.ค. ทุกฤดู หากเอาฝนรายวันไปเทียบกับ CCS รายวันโดยไม่คุมช่วงฤดู จะได้ความสัมพันธ์ปลอม</li>
+    <li><b>จุดแข็งที่ยังไม่ได้ใช้:</b> ฝนต่างกันมากระหว่างเขต (1,165–2,518 มม. ในปี 2569) ถ้า CCS แยกตามเขตได้ จะเทียบข้ามเขตในวันเดียวกันได้ ซึ่งคุมผลของช่วงฤดูได้เอง</li>
+  </ul>
+  <div class="callout int"><b>ข้อมูลที่ต้องมีเพิ่มเพื่อทดสอบจริง</b>
+    <ol>
+      <li><b>ฝนรายวันหรือรายเดือนของแต่ละเขต</b> ย้อนหลังอย่างน้อย 2–3 ปี โดยเฉพาะ ก.ย.–พ.ย. (ช่วงสุกแก่) และช่วงหีบ</li>
+      <li><b>CCS แยกตามเขตหรือรายคันรถ</b> พร้อมวันตัด ชีต “CCS OF ZONE” มีช่องทะเบียนรถอยู่แล้ว ถ้ามีตารางจับคู่ทะเบียนรถกับเขต ก็ใช้ได้ทันที</li>
+      <li>พันธุ์ อ้อยปลูกหรืออ้อยตอ อ้อยสดหรือไฟไหม้ ตัดด้วยรถหรือคน (ชีตมีบางส่วนแล้ว)</li>
+    </ol>
+  </div>
+
+</section>
+
+<!-- 5 conclusion + reco -->
+<section id="reco">
+  <h2>ข้อเสนอเรียงตามความคุ้มค่า (ผลตอบแทนต่อแรงที่ลง)</h2>
+  <div class="callout"><b class="h">ภาพรวม</b>น้ำตาลต่อไร่ถูกกำหนดที่ “รอยต่อ” ระหว่างแปลงกับโรงงาน — การเลือกพันธุ์ให้ตรงคิวหีบ วันตัด เวลาตัดถึงหีบ และความสะอาดของอ้อย แทบไม่มีต้นทุนเพิ่มแต่มีผลต่อ CCS เป็นหน่วยเต็ม ขณะที่ปัจจัยที่ต้องจ่ายเงิน (N เพิ่ม สารเร่งสุก น้ำหยด หัวเชื้อ) มักได้ผลไม่แน่นอนหรือไม่ได้ผลด้านความหวาน <span class="bd it">ตีความ</span> ความเสี่ยงหลักต่อจากนี้คือ <b>พันธุ์เดียวกับโรคใบขาว</b> และ <b>อ้อยท่อนที่มีใบปนและรอหีบนาน</b></div>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>ข้อเสนอ</th><th>หลักฐานรองรับ</th><th>ต้นทุน / แรง</th><th>ผลที่คาด (ประมาณการ)</th></tr></thead>
+    <tbody>
+      <tr class="top"><td><span class="rk">1</span></td><td><b>วัด Maturity Index (Brix ยอด ÷ Brix โคน) ก่อนตัด และจับคู่พันธุ์สุกแก่เร็ว/ช้ากับคิวหีบต้น/ปลายฤดู</b></td><td>Co 0238, GT42 ยก recovery ได้มากที่สุด; <span class="bd cb">Cane Brain</span></td><td>แทบไม่มี (hand refractometer)</td><td>ทุก +1 CCS ≈ +69 บาท/ตัน; ที่ 11 ตัน/ไร่ ≈ +760 บาท/ไร่</td></tr>
+      <tr class="top"><td><span class="rk">2</span></td><td><b>คุมเวลาตัดถึงหีบ &lt;16 ชม. (อ้อยท่อน &lt;12 ชม.) ห้ามตัดเกินคิวรถ วางคิวไม่ให้เพดานรายวันกลายเป็นคิวรอยาว</b></td><td>SASRI (purity −1.25%/วัน), Rein (0.35–1.32 CCS/วัน), ออสเตรเลีย 12 ชม.</td><td>การจัดการเชิงระบบ (คิวดิจิทัล)</td><td>ลดความสูญเสีย 24–91 บาท/ตัน ต่อวันที่ประหยัดได้</td></tr>
+      <tr class="top"><td><span class="rk">3</span></td><td><b>ปรับรถตัด: ลดความเร็วเดินหน้าและปริมาณอ้อยเข้าเครื่อง แทนเร่งพัดลมเกิน ~800 rpm</b> อบรมคนขับเป็นกลุ่ม</td><td>SRA HBP, Qld DPI (+0.15 ตันน้ำตาล/เฮกตาร์หายเมื่อเร่งพัดลม), ลุยเซียนา</td><td>อบรม + ยอมรับว่ารถตัดได้วันละน้อยลง</td><td>น้ำตาลกลับมา ~24 กก./ไร่ สิ่งปนเปื้อนต่ำลง (−1% ≈ +0.15–0.20 CCS)</td></tr>
+      <tr><td><span class="rk">4</span></td><td><b>ระบบท่อนพันธุ์สะอาด 3 ระดับ (เพาะเลี้ยงเนื้อเยื่อ → แปลงขยาย → แปลงจำหน่าย) + ตรวจ LAMP ก่อนปล่อยท่อนพันธุ์</b></td><td>คู่มือ JIRCAS–KKU–OCSB, LAMP 30 นาที, RSD เสีย 12–37%</td><td>ปานกลาง (โรงงานเป็นศูนย์กลาง)</td><td>ลดความเสี่ยงผลผลิตหาย 50% จากใบขาว ตออยู่นานขึ้น</td></tr>
+      <tr><td><span class="rk">5</span></td><td><b>กระจายพันธุ์: ไม่ให้พันธุ์ใดเกิน ~30–40% ของพื้นที่โรงงาน เร่งทดสอบพันธุ์ทนใบขาว (เช่น MPT12-618)</b></td><td>Co 0238/CF13, Q124/ราสนิมส้ม, KK3 85–90%</td><td>ปานกลาง ใช้เวลา</td><td>ป้องกันการล่มทั้งพื้นที่ (เพดานที่เหมาะ <b>ยังไม่มีงานใดกำหนด</b>; 30–40% เป็นการตีความ <span class="bd it">ตีความ</span>)</td></tr>
+      <tr><td><span class="rk">6</span></td><td><b>ใส่ N ตามค่าวิเคราะห์ดินแบบ 6ES ลด N หลังพักดินด้วยถั่ว/ปอเทือง ไม่ใส่ N หลัง 7–8 เดือน ใส่ K ตามค่าดิน ใส่ปุ๋ยตอภายใน 2–4 สัปดาห์</b></td><td>Project Catalyst, RP20, UF/IFAS, Frontiers 2025 (KK3)</td><td>ต่ำ อาจลดค่าปุ๋ย</td><td>CCS ไม่ลด ต้นทุนต่ำลง</td></tr>
+      <tr><td><span class="rk">7</span></td><td><b>ไม่เผาใบ คลุมใบรักษาตอ พักดินด้วยพืชตระกูลถั่วเมื่อรื้อปลูก</b></td><td>YDJV (+20% ตลอดรอบ), งานอีสาน (บ้านคำม่วง บ้านไผ่)</td><td>ปานกลาง (เสียรายได้ 1 ฤดูถ้าพัก)</td><td>ผลผลิตตลอดรอบ +~20% ตอทรุดช้าลง</td></tr>
+      <tr><td><span class="rk">8</span></td><td><b>งดน้ำก่อนตัด ~3–5 สัปดาห์ (แปลงที่มีน้ำ) ดูความชื้นดิน ให้น้ำช่วงย่างปล้องก่อน</b></td><td>Bragantia (~30 วัน), CSIRO (ขึ้นกับพื้นที่)</td><td>ต่ำ</td><td>รักษาซูโครสโดยตันไม่ลดมาก</td></tr>
+      <tr><td><span class="rk">9</span></td><td><b>สารเร่งสุกเฉพาะอ้อยหีบต้นฤดู พันธุ์ที่ตอบสนอง พ่นล่วงหน้า 4–7 สัปดาห์</b></td><td>+0.5–2.5 CCS แต่น้ำตาลต่อไร่ไม่แน่นอน</td><td>ค่าสาร + ค่าพ่น</td><td>CCS ต้นฤดูสูงขึ้น ช่วยจัดคิวหีบ</td></tr>
+      <tr><td><span class="rk">10</span></td><td><b>ดิจิทัล: Sentinel-2 พ.ย. + RFR ประเมินปริมาณอ้อย, HLS-ANN ตรวจพื้นที่เผา, นำร่อง NIR วัดสิ่งปนเปื้อนที่โรงงาน</b></td><td>Som-ard 2024, Smart Agric. Tech 2023, LSU NIR</td><td>ปานกลาง</td><td>วางแผนหีบแม่นขึ้น เริ่มคิดสิ่งปนเปื้อนในราคาอ้อยได้</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">แถวสีส้ม (1–3) = กลุ่มที่แทบไม่มีต้นทุนเพิ่ม แต่ให้ผลต่อ CCS เป็นหน่วยเต็ม · ตัวเลข “ผลที่คาด” เป็นประมาณการของรายงาน</p>
+</section>
+
+<section id="avoid">
+  <h2>สิ่งที่หลักฐานชี้ว่าไม่คุ้มทำ (หรือยังไม่ควรทำ)</h2>
+  <div class="tw"><table>
+    <thead><tr><th style="width:36%">สิ่งที่ไม่ควรทำ</th><th>เหตุผลจากหลักฐาน</th></tr></thead>
+    <tbody>
+      <tr><td><b>เร่งพัดลมรถตัดเพื่อให้อ้อยสะอาด</b></td><td>น้ำตาลหลุดทิ้งในแปลงเพิ่ม สิ่งปนเปื้อนไม่ลดอย่างมีนัยสำคัญ ความสูญเสียย้ายไปอยู่ในแปลงซึ่งไม่มีใครวัด (<a target="_blank" rel="noopener" href="https://era.dpi.qld.gov.au/id/eprint/7315/1/Economic%20evaluation%20of%20sugarcane%20harvesting%20best.pdf">Qld DPI</a>)</td></tr>
+      <tr><td><b>ใส่ N เกินคำแนะนำเพื่อเร่งตัน</b></td><td>ได้ตันเพิ่มแต่ CCS ลดจนไม่มีผลได้ทางเศรษฐกิจ (<a target="_blank" rel="noopener" href="https://www.publications.qld.gov.au/dataset/05fe1bbd-1933-4205-851b-a469f915327e/resource/c8152471-ee77-4e3b-aff9-40326bf73d47/download/project-catalyst-2021-economics-summary-report.pdf">Project Catalyst</a>)</td></tr>
+      <tr><td><b>พ่นสารเร่งสุกเหมาทั้งพื้นที่ หรือพ่นไกลโฟเสตในแปลงที่จะไว้ตอ</b></td><td>2 ใน 9 พันธุ์ไม่ตอบสนอง น้ำตาลต่อไร่ไม่เพิ่ม ผลผลิตอ้อยลด 7–9% (<a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6586340/">PMC6586340</a>; <a target="_blank" rel="noopener" href="https://repository.lsu.edu/gradschool_dissertations/1362">LSU</a>)</td></tr>
+      <tr><td><b>พ่น K ทางใบซ้ำบนแปลงที่ใส่ K ทางดินแล้ว</b></td><td>ไม่ได้ผลเพิ่มในอ้อยตอ KK3 (<a target="_blank" rel="noopener" href="https://www.frontiersin.org/articles/10.3389/fsoil.2025.1502972/full">Frontiers Soil Sci. 2025</a>)</td></tr>
+      <tr><td><b>แช่น้ำร้อนเป็นมาตรการเดียวคุมใบขาวหรือ RSD</b></td><td>กำจัดเชื้อไม่หมด และทำ RSD แพร่ในแปลงพันธุ์ (<a target="_blank" rel="noopener" href="https://publish.csiro.au/CP/fulltext/CP24053">CP24053</a>)</td></tr>
+      <tr><td><b>แบ่งใส่น้ำกากส่าหลายครั้ง หรือใส่เข้มข้นเฉพาะจุด</b></td><td>TRS ไม่เปลี่ยน ไม่คุ้มทุน; ใส่เฉพาะจุดทำดินเค็ม (<a target="_blank" rel="noopener" href="https://scielo.br/j/rcaat/a/BSDLWLDgSqTvHXg9tqxntZw/?lang=en">Rev. Caatinga</a>; <a target="_blank" rel="noopener" href="https://revistas.fca.unesp.br/index.php/irriga/article/view/4753/3765">Irriga</a>)</td></tr>
+      <tr><td><b>ลงทุนน้ำหยดโดยหวังว่าความหวานจะเพิ่ม</b></td><td>“+2% ซูโครส” มาจากผู้ขาย ความหวานขึ้นกับการงดน้ำก่อนตัดมากกว่า น้ำหยดคุ้มเพราะเพิ่มตันและประหยัดน้ำ (<a target="_blank" rel="noopener" href="https://www.netafim.com/crop/sugarcane/best-practice">Netafim</a>; <a target="_blank" rel="noopener" href="https://repository.up.ac.za/handle/2263/40346">Univ. Pretoria</a>)</td></tr>
+      <tr><td><b>ใช้ภาพดาวเทียมหรือโดรนประเมิน CCS เพื่อจ่ายเงิน</b></td><td>R² 0.68 จากตัวอย่างเล็กมาก (<a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s12355-020-00802-5">Chea 2020</a>)</td></tr>
+      <tr><td><b>รออ้อย Bt/GM เป็นทางออกเรื่องหนอนกอในไทย</b></td><td>ไทยยังไม่มีอ้อย GM ที่อนุมัติ และแม้บราซิลก็ยังไม่ถึง 1% ของพื้นที่ (<a target="_blank" rel="noopener" href="https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=16248">ISAAA</a>)</td></tr>
+      <tr><td><b>ปลูกอ้อยพลังงานเส้นใยสูงส่งโรงงานที่ไม่มีรายได้ไฟฟ้า</b></td><td>ซูโครสต่ำ เส้นใยเพิ่มการสูญเสียไปกับชาน (<a target="_blank" rel="noopener" href="https://www.nature.com/articles/s41598-020-78329-8">Sci. Rep. 2020</a>; Rein 2007)</td></tr>
+      <tr><td><b>เก็บใบเข้าโรงงานไปกับอ้อย (integral harvest) โดยไม่มีสถานีทำความสะอาดแห้ง</b></td><td>สิ่งปนเปื้อนเพิ่ม และสถานีทำความสะอาดเองก็ทำน้ำตาลหาย 1.1–4.9% (<a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/bMm7jRXJDqxnp3L465wL3CK/?lang=en">Scientia Agricola</a>)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="gaps">
+  <h2>ช่องว่างความรู้ที่ไทยควรวิจัยต่อ <span class="bd it">ตีความ</span></h2>
+  <ol>
+    <li><b>การทดลองอัตรา N คู่กับการวัด CCS</b> ในดินอีสานและพันธุ์หลัก</li>
+    <li><b>วัดเวลาตัดถึงหีบและสิ่งปนเปื้อนจริงของอ้อยท่อนจากรถตัดในไทย</b> เทียบกับ Brix, purity และเด็กซ์แทรนที่หน้าโรงงาน</li>
+    <li><b>อัตราการติดโรคใบขาวระดับชาติล่าสุด</b> — ข้อมูลสาธารณะล่าสุดที่พบคือฤดู 2554/55</li>
+    <li><b>การทดลองสารเร่งสุกหลายพันธุ์</b> ที่คิดเป็นน้ำตาลต่อไร่</li>
+    <li><b>ประเมิน carbon footprint ใหม่</b> — ค่าเดิม 0.55 kg CO₂e/kg น้ำตาล (ภาคตะวันออก) คำนวณจากยุคที่ยังเผา และการเผาคิดเป็น 19% ของการปล่อยในขั้นเพาะปลูก (<a target="_blank" rel="noopener" href="https://www.sciencedirect.com/science/article/abs/pii/S095965261100271X">J. Cleaner Production</a>); ตัวเลขใหม่ใช้สนับสนุนการรับรอง Bonsucro ได้ (ปัจจุบันรับรองน้ำตาล ~7.8% ของโลก, <a target="_blank" rel="noopener" href="https://www.evidensia.eco/resources/outcome-report-2023-2024/">Bonsucro Outcome Report 2023-24</a>)</li>
+  </ol>
+  <p class="small">ช่องว่างอื่นที่รายงานระบุไว้ในเนื้อหา: ไม่มีงานคาดการณ์ CCS ภายใต้โลกร้อน · ไม่มีงานวัดเด็กซ์แทรนจากแผลหนอนเจาะ · ไม่พบข้อมูลประสิทธิผล <i>Trichogramma</i> ในอ้อยเอเชีย · ไม่พบตัวเลขผลสิ่งปนเปื้อนต่อสี ICUMSA/เถ้า · ไม่พบงานวัด ROI ของ IoT/VRA/โดรน · ยังไม่มีงานกำหนดเพดานสัดส่วนพันธุ์ที่เหมาะสม</p>
+</section>
+
+<section id="refs" class="refs">
+  <h2>เอกสารอ้างอิง</h2>
+  <p class="small">รายการตามหัวข้อ 6 ของรายงาน (ลิงก์ที่รายงานระบุว่า “ดูลิงก์ในเนื้อหา” ได้ใส่ลิงก์จากเนื้อหาแล้ว) · แหล่งอื่นที่อ้างในเนื้อหามีลิงก์อยู่ในแต่ละหัวข้อด้านบน · ทุกลิงก์เปิดในแท็บใหม่</p>
+  <h3>ภาพรวมการผลิตและนโยบาย</h3>
+  <ul>
+    <li>USDA FAS (2026). <i>Sugar: World Markets and Trade</i>, November 2026. <a target="_blank" rel="noopener" href="https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf">apps.fas.usda.gov/…/sugar.pdf</a></li>
+    <li>USDA FAS GAIN (2026). <i>Thailand Sugar Annual</i> TH2026-0011. <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/1039705032026421145036177.pdf">agriexchange.apeda.gov.in/…pdf</a></li>
+    <li>OECD-FAO (2025). <i>Agricultural Outlook 2025-2034</i>, Sugar chapter. <a target="_blank" rel="noopener" href="https://www.oecd.org/en/publications/2025/07/oecd-fao-agricultural-outlook-2025-2034_3eb15914/full-report/sugar_a824c3c3.html">oecd.org</a></li>
+    <li>FAOSTAT Analytical Brief 96. <a target="_blank" rel="noopener" href="https://openknowledge.fao.org/server/api/core/bitstreams/df90e6cf-4178-4361-97d4-5154a9213877/content">openknowledge.fao.org</a></li>
+    <li>FFTC-AP. นโยบายลดอ้อยไฟไหม้ของไทย. <a target="_blank" rel="noopener" href="https://ap.fftc.org.tw/node/3596">ap.fftc.org.tw/node/3596</a></li>
+    <li>Thai PBS (28 ม.ค. 2569). ราคาอ้อยขั้นสุดท้าย 2567/68 และสถานะอ้อยสด 2568/69. <a target="_blank" rel="noopener" href="https://www.thaipbs.or.th/news/content/501549">thaipbs.or.th/news/content/501549</a></li>
+    <li>Nation Thailand (2025). <a target="_blank" rel="noopener" href="https://www.nationthailand.com/blogs/sustainability/40045324">40045324</a> ; <a target="_blank" rel="noopener" href="https://www.nationthailand.com/news/policy/40045296">40045296</a></li>
+    <li>Bangkok Post. <a target="_blank" rel="noopener" href="https://www.bangkokpost.com/business/general/2948207/big-sugar-harvest-faces-burning-checks">Big sugar harvest faces burning checks</a></li>
+  </ul>
+  <h3>พันธุ์และจีโนม</h3>
+  <ul>
+    <li>ICAR. Co 0238 – The Wonder Variety. <a target="_blank" rel="noopener" href="https://icar.org.in/node/4869">icar.org.in/node/4869</a></li>
+    <li>Mahadevaiah C. et al. (2021). <i>Front. Plant Sci.</i> 12:708233. <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8502939">PMC8502939</a></li>
+    <li>Healey A. et al. (2024). The complex polyploid genome architecture of sugarcane. <i>Nature</i> 628:804–810. <a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41586-024-07231-4">doi:10.1038/s41586-024-07231-4</a></li>
+    <li>Souza G.M. et al. (2019). <i>GigaScience</i> 8(12):giz129. <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6884061">PMC6884061</a></li>
+    <li>ANRES (2025). White-leaf tolerant sugarcane &amp; profitability. <a target="_blank" rel="noopener" href="https://li01.tci-thaijo.org/index.php/anres/article/view/267444">tci-thaijo.org/…/267444</a></li>
+    <li>SABRAO J. Breed. Genet. 57(2):504-515 (2025). <a target="_blank" rel="noopener" href="https://sabraojournal.org/wp-content/uploads/2025/04/SABRAO-J-Breed-Genet-57-2-504-515-MS24-210.pdf">sabraojournal.org</a></li>
+    <li>Pesquisa FAPESP. Sugarcane editing. <a target="_blank" rel="noopener" href="https://revistapesquisa.fapesp.br/en/sugarcane-editing/">revistapesquisa.fapesp.br</a></li>
+    <li>ISAAA. Bt sugarcane adoption, Brazil. <a target="_blank" rel="noopener" href="https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=16248">isaaa.org</a></li>
+  </ul>
+  <h3>การจัดการแปลงและภูมิอากาศ</h3>
+  <ul>
+    <li>Thorburn P. et al. (2017). <i>Front. Plant Sci.</i> doi:10.3389/fpls.2017.01504. <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5591824/">PMC5591824</a></li>
+    <li>Project Catalyst (2020, 2021). Queensland Government publications. <a target="_blank" rel="noopener" href="https://www.publications.qld.gov.au/dataset/05fe1bbd-1933-4205-851b-a469f915327e/resource/1c9bc0b0-02c6-4929-86ed-ffc6b393624f/download/variable-n-rate-project-catalyst-case-study-mackay-2020.pdf">Mackay 2020</a> ; <a target="_blank" rel="noopener" href="https://www.publications.qld.gov.au/dataset/05fe1bbd-1933-4205-851b-a469f915327e/resource/c8152471-ee77-4e3b-aff9-40326bf73d47/download/project-catalyst-2021-economics-summary-report.pdf">2021 Economics summary</a></li>
+    <li>SRA RP20 Trial Results. <a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2024/12/RP20-Trial-Results-Site-6.pdf">Site 6</a></li>
+    <li>Frontiers in Soil Science (2025). doi:10.3389/fsoil.2025.1502972. <a target="_blank" rel="noopener" href="https://www.frontiersin.org/articles/10.3389/fsoil.2025.1502972/full">frontiersin.org</a></li>
+    <li>Qld DPI. <a target="_blank" rel="noopener" href="https://era.dpi.qld.gov.au/id/eprint/11567/1/The%20value%20of%20legume%20breaks%20to%20the%20sugarcane%20cropping%20system%20-%20cumulative%20yields%20for%20the%20next%20cycle%2C%20potential%20cash%20returns%20from%20the%20legume%2C%20and%20duration%20of%20the%20break%20effect.pdf">Value of legume breaks</a> ; <a target="_blank" rel="noopener" href="https://era.dpi.qld.gov.au/id/eprint/11006/1/Managing%20yield%20decline%20in%20sugarcane%20cropping%20systems.pdf">Managing yield decline</a></li>
+    <li>Bragantia. Drying-off in drip-irrigated sugarcane. <a target="_blank" rel="noopener" href="https://scielo.br/j/brag/a/XBvSX7BgtCDX6Y7Y9nMGpDs/?lang=en">scielo.br</a></li>
+    <li>PLoS ONE (2019) ripeners, 9 cultivars. <a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6586340/">PMC6586340</a></li>
+    <li>Pipitpukdee S., Attavanich W., Bejranonda S. (2020). <i>Atmosphere</i> 11(4):408. <a target="_blank" rel="noopener" href="https://mdpi.com/2073-4433/11/4/408">mdpi.com/2073-4433/11/4/408</a></li>
+    <li>MDPI Plants 14(5):796 (2025). <a target="_blank" rel="noopener" href="https://www.mdpi.com/2223-7747/14/5/796">mdpi.com/2223-7747/14/5/796</a></li>
+  </ul>
+  <h3>โรคและแมลง</h3>
+  <ul>
+    <li>Scientific Reports (2021). SCWL elicitors in KK3. <a target="_blank" rel="noopener" href="https://www.nature.com/articles/s41598-021-94746-9.pdf">nature.com</a></li>
+    <li>JIRCAS (2020, 2021). Healthy Seedcane Propagation Manual. <a target="_blank" rel="noopener" href="https://www.jircas.go.jp/en/publication/research_results/2020_b10">jircas.go.jp</a></li>
+    <li>Sugar Tech (2021). Red rot CF13 / Co 0238. <a target="_blank" rel="noopener" href="https://link.springer.com/doi/10.1007/s12355-021-01013-2">link.springer.com</a></li>
+    <li>Bhuiyan S. et al. (2021). <i>J. Fungi</i>. <a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8703903/">PMC8703903</a></li>
+    <li>Scientia Agricola (2021). Borer damage, 16 varieties. <a target="_blank" rel="noopener" href="https://dx.doi.org/10.1590/1678-992x-2021-0274">doi:10.1590/1678-992x-2021-0274</a></li>
+    <li>SRA. Rusts; Canegrubs. <a target="_blank" rel="noopener" href="https://sugarresearch.com.au/diseases/rusts/">Rusts</a> ; <a target="_blank" rel="noopener" href="https://sugarresearch.com.au/pests/canegrubs/">Canegrubs</a></li>
+  </ul>
+  <h3>การเก็บเกี่ยว คุณภาพอ้อย และโรงงาน</h3>
+  <ul>
+    <li>SASRI Information Sheet 15.3: Harvest to crush delays (2017). <a target="_blank" rel="noopener" href="https://sasri.org.za/wp-content/uploads/Information_Sheets/IS_15.3-Harvest-to-crush-delays.pdf">sasri.org.za</a></li>
+    <li>SRA IS14025: Harvesting Best Practice origins (2025). <a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2025/04/Harvesting_Best_Practice_Origins_IS14025.pdf">sugarresearch.com.au</a></li>
+    <li>Qld DPI. Economic evaluation of sugarcane harvesting best practice. <a target="_blank" rel="noopener" href="https://era.dpi.qld.gov.au/id/eprint/7315/1/Economic%20evaluation%20of%20sugarcane%20harvesting%20best.pdf">era.dpi.qld.gov.au</a></li>
+    <li>Scientia Agricola review: vegetal/mineral impurities. <a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/bMm7jRXJDqxnp3L465wL3CK/?lang=en">scielo.br</a></li>
+    <li>CONSECANA Manual. <a target="_blank" rel="noopener" href="https://edisciplinas.usp.br/pluginfile.php/3116035/mod_resource/content/1/Manual%20do%20Consecana.pdf">edisciplinas.usp.br</a></li>
+    <li>Rein P. (2007). <i>Cane Sugar Engineering</i>. Verlag Dr. Albert Bartens, Berlin (อ้างผ่านฐานความรู้ Sugar Brain: บทคุณภาพอ้อย สูตร CCS/BHR/Recovery และตารางเกณฑ์มาตรฐาน) — ไม่มีลิงก์ออนไลน์</li>
+  </ul>
+  <h3>ดิจิทัล</h3>
+  <ul>
+    <li>Som-ard J. et al. (2024). <i>Land</i> 13(9):1481. <a target="_blank" rel="noopener" href="https://doi.org/10.3390/land13091481">doi:10.3390/land13091481</a></li>
+    <li>Chea C. et al. (2020). <i>Sugar Tech</i>. <a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s12355-020-00802-5">link.springer.com</a></li>
+    <li>Smart Agricultural Technology 6 (2023) 100347. Burnt-area detection, Thailand. <a target="_blank" rel="noopener" href="https://www.sciencedirect.com/science/article/am/pii/S2772375523001764">sciencedirect.com</a></li>
+    <li>Mitr Phol Sustainability: Farm Management. <a target="_blank" rel="noopener" href="https://sustainability.mitrphol.com/en/environmental/farm-management/">sustainability.mitrphol.com</a></li>
+  </ul>
+  <h3>ความรู้ภาคสนามไทย (ไม่ใช่การอ้างอิงงานวิจัย) <span class="bd cb">Cane Brain</span></h3>
+  <ul>
+    <li>Cane Brain reference files: agronomy.md (พันธุ์ ปุ๋ย น้ำ อ้อยตอ), diseases.md (โรคใบขาว ระบบแปลงพันธุ์ 3 ระดับ), pests-weeds.md (หนอนกอ ชีววิธี), downstream-economics.md (Maturity Index, CCS, KPI ตัน CCS/ไร่)</li>
+  </ul>
+
+  <h3>อ้างอิง: ปริมาณน้ำฝน</h3>
+  <p class="small">แหล่งเพิ่มเติมของหัวข้อ 8 ตามรายการอ้างอิงของรายงาน “ปริมาณน้ำฝนกับคุณภาพอ้อย” · รายการที่มีอยู่แล้วด้านบน (Bragantia, USDA TH2026-0011, Thai PBS, FFTC-AP, Rein 2007) ไม่ได้ลงซ้ำ</p>
+  <h4>สรีรวิทยาและการทดลองภาคสนาม</h4>
+  <ul>
+    <li>Cardozo &amp; Sentelhas (2013). Review on sugarcane ripening (soil moisture and temperature). <i>Scientia Agricola</i> 70(6), DOI 10.1590/S0103-90162013000600011. <a target="_blank" rel="noopener" href="https://www.scielo.br/j/sa/a/ZDjTLTDjhHFFyhqrSbQHV5w/?lang=en">scielo.br</a></li>
+    <li>Robertson &amp; Donaldson (1998). Analysis of 37 drying-off experiments. <i>Field Crops Research</i> 55:201–208. <a target="_blank" rel="noopener" href="https://data.zhenzhi.com/details/1/913995801">data.zhenzhi.com</a></li>
+    <li>Robertson et al. (1999). Estimating the risk associated with drying-off strategies for irrigated sugarcane before harvest. <i>Aust. J. Agric. Res.</i> <a target="_blank" rel="noopener" href="https://publish.csiro.au/AR/A98051">publish.csiro.au/AR/A98051</a></li>
+    <li>Inman-Bamber N.G. (2004). <i>Field Crops Research</i> 89:107–122. <a target="_blank" rel="noopener" href="https://www.scilit.net/publications/cdd437e7ca8145d9228f4f401b188ba7">scilit.net</a></li>
+    <li>Frontiers in Plant Science (2017). Review of sugarcane water stress. <a target="_blank" rel="noopener" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5481406">PMC5481406</a></li>
+    <li>Sugar Tech (2021). Ripening review. <a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s12355-021-01062-7">link.springer.com</a></li>
+    <li>Singh et al. (2002). Lodging effects on sugarcane, Queensland wet and dry tropics. <i>Aust. J. Agric. Res.</i> <a target="_blank" rel="noopener" href="https://publish.csiro.au/AR/AR02044">AR02044</a> ; <a target="_blank" rel="noopener" href="https://researchonline.jcu.edu.au/13486/">researchonline.jcu.edu.au/13486</a></li>
+    <li>University of Pretoria. Lodging in sugarcane, Pongola. <a target="_blank" rel="noopener" href="https://repository.up.ac.za/handle/2263/49190">repository.up.ac.za</a></li>
+    <li>Singels A. et al. (2003). The exceptional 2002/2003 season. SASTA. <a target="_blank" rel="noopener" href="https://sasta.co.za/download/7/2000-2009/2214/2003_singels_the-exceptional-2002-2003-season-3.pdf">sasta.co.za</a></li>
+    <li>UKZN ResearchSpace. Cane quality model / sucrose regression thesis. <a target="_blank" rel="noopener" href="https://researchspace.ukzn.ac.za/bitstreams/7d9d2a22-089c-4fcc-abb3-b8fe12944036/download">researchspace.ukzn.ac.za</a></li>
+    <li>NSW DPI (2022). Sugarcane. <a target="_blank" rel="noopener" href="https://www.dpi.nsw.gov.au/about-us/publications/pdi/2022/sugarcane">dpi.nsw.gov.au</a></li>
+    <li>Skocaj et al. (2014). Identifying climate variables having the greatest influence on sugarcane yields in the Tully Mill Area. <a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2024/12/Skocaj-et-al-2014-Identifying-climate-variables-having-the-greatest-influence-on-sugarcane-yields-in-the-Tully-Mill-Area.pdf">sugarresearch.com.au</a></li>
+    <li>ICAR IJAgS. Genotype response to moisture deficit. <a target="_blank" rel="noopener" href="https://epubs.icar.org.in/index.php/IJAgS/article/download/86160/35288/220559">epubs.icar.org.in</a></li>
+    <li>Braz. J. Biol. Irrigation depth and sugarcane quality, semi-arid. <a target="_blank" rel="noopener" href="https://scielo.br/j/bjb/a/H7fC65PwQRSVXZZ4TpsHFRr/?lang=en">scielo.br</a></li>
+    <li>Leanasawat et al. (2021). <i>Agronomy</i> 11(11):2319. <a target="_blank" rel="noopener" href="https://www.mdpi.com/2073-4395/11/11/2319/htm">mdpi.com</a></li>
+    <li>Teinseree et al. (2024). <i>Crop Breeding and Applied Biotechnology</i> 24(2). <a target="_blank" rel="noopener" href="https://scielo.br/j/cbab/a/SgZQmZBz7Dr54rGKGNRGbXy">scielo.br</a></li>
+    <li>ICAR <i>Journal of Sugarcane Research</i> (2023). Waterlogging tolerance of tropical clones. <a target="_blank" rel="noopener" href="https://epubs.icar.org.in/index.php/JSR/article/view/135564">epubs.icar.org.in</a></li>
+    <li>ICAR-IISR (2024). Waterlogging in ratoon cane. <a target="_blank" rel="noopener" href="https://indianjournals.com/article/aar1-15-1and2-001">indianjournals.com</a></li>
+    <li>Sugar Tech (2014). Waterlogging review. <a target="_blank" rel="noopener" href="https://link.springer.com/article/10.1007/s12355-014-0319-0/fulltext.html">link.springer.com</a></li>
+    <li>SRA IS13015. Managing flood damaged cane. <a target="_blank" rel="noopener" href="https://sugarresearch.com.au/wp-content/uploads/2025/04/Managing-flood-damaged-cane-IS13015.pdf">sugarresearch.com.au</a></li>
+  </ul>
+  <h4>หลักฐานจากไทย</h4>
+  <ul>
+    <li>Karapakdee, Lersrutaiyotin &amp; Songkrasin (2015). วารสารวิทยาศาสตร์และเทคโนโลยี ม.เกษตรศาสตร์ 4(2). <a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3405/1621/8083">kuojs.lib.ku.ac.th</a></li>
+    <li>Somjinda, Trakoonyingcharoen &amp; Sangkhasila (2013). วารสารวิทยาศาสตร์และเทคโนโลยี ม.เกษตรศาสตร์ 2(3). <a target="_blank" rel="noopener" href="https://kuojs.lib.ku.ac.th/index.php/jstku/article/download/3344/1594/7891">kuojs.lib.ku.ac.th</a></li>
+    <li>Wongkhunkaew, Sriboonlue &amp; Konyai (2025). <i>Engineering and Applied Science Research</i> 52(2):148–158. <a target="_blank" rel="noopener" href="https://ph01.tci-thaijo.org/index.php/easr/article/download/258566/174125/1003427">ph01.tci-thaijo.org</a></li>
+    <li>Hongthong, Patanothai &amp; Klomsa-ard (2017). <i>Thai J. Agric. Sci.</i> 50(1):49–65. <a target="_blank" rel="noopener" href="https://li01.tci-thaijo.org/index.php/TJAS/article/download/246099/168243">li01.tci-thaijo.org</a></li>
+    <li>USDA FAS GAIN (2024). Thailand Sugar Annual TH2024-0026. <a target="_blank" rel="noopener" href="https://www.fas.usda.gov/data/thailand-sugar-annual-7">fas.usda.gov</a> ; <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/Reports/Sugar%20Annual_Bangkok_Thailand_TH2024-0026.pdf">mirror</a></li>
+    <li>USDA FAS GAIN (2022). Thailand Sugar Annual. <a target="_blank" rel="noopener" href="https://agriexchange.apeda.gov.in/MarketReport/Reports/Sugar_Annual_Thailand_300522.pdf">agriexchange.apeda.gov.in</a></li>
+    <li>ประชาชาติธุรกิจ. ผลการหีบอ้อยฤดู 2566/67. <a target="_blank" rel="noopener" href="https://www.prachachat.net/economy/news-1547703">prachachat.net</a></li>
+    <li>ฐานเศรษฐกิจ. อ้อยไฟไหม้และอ้อยล้มฤดู 2564/65. <a target="_blank" rel="noopener" href="https://www.thansettakij.com/economy/515255">thansettakij.com</a></li>
+    <li>Bangkok Post (2016). Bad weather threatens to put a damper on sugar harvest. <a target="_blank" rel="noopener" href="https://www.bangkokpost.com/business/news/1154437/bad-weather-threatens-to-put-a-damper-on-sugar-harvest">bangkokpost.com</a></li>
+    <li>The Bangkok Insight. ภัยแล้งฤดู 2562/63. <a target="_blank" rel="noopener" href="https://www.thebangkokinsight.com/news/business/375968/">thebangkokinsight.com</a></li>
+    <li>ChiniMandi. Thailand sugar output seen falling as super El Niño threatens 2026/27 crop. <a target="_blank" rel="noopener" href="https://www.chinimandi.com/thailand-sugar-output-seen-falling-as-super-el-nino-threatens-2026-27-crop/">chinimandi.com</a></li>
+    <li>Sugar Tech review, doi 10.1007/s12355-021-00996-2. <a target="_blank" rel="noopener" href="https://link.springer.com/10.1007/s12355-021-00996-2">link.springer.com</a></li>
+    <li>Thai Post. ราคาอ้างอิง 12.63 CCS. <a target="_blank" rel="noopener" href="https://www.thaipost.net/economy-news/104387/">thaipost.net</a></li>
+  </ul>
+  <h4>แบบจำลองสถิติและการพยากรณ์</h4>
+  <ul>
+    <li>Cardozo et al. (2015). <i>Int. J. Biometeorology</i> 59(12):1913–1925. <a target="_blank" rel="noopener" href="https://repositorio.unesp.br/items/e99de87c-db0e-4030-80dc-9af247a886b3/full">repositorio.unesp.br</a></li>
+    <li>Everingham Y. et al. (2016). <i>Agron. Sustain. Dev.</i> 36:27. <a target="_blank" rel="noopener" href="https://researchonline.jcu.edu.au/43901/">researchonline.jcu.edu.au/43901</a></li>
+    <li>Everingham, Sexton &amp; Robson. Climate drivers: stepwise regression, regression trees and random forest. <a target="_blank" rel="noopener" href="https://researchonline.jcu.edu.au/41484/">researchonline.jcu.edu.au/41484</a></li>
+    <li>Everingham et al. SOI phases and sugarcane yield. <a target="_blank" rel="noopener" href="https://researchonline.jcu.edu.au/40131">researchonline.jcu.edu.au/40131</a></li>
+    <li>Western Sydney University. Climate variability and Australia's sugarcane yield, 23 sites. <a target="_blank" rel="noopener" href="https://researchers.westernsydney.edu.au/en/publications/assessing-the-impact-of-climate-variability-on-australias-sugarca/">westernsydney.edu.au</a></li>
+    <li>US Patent 7,711,531. System and method for sugarcane recovery estimation. <a target="_blank" rel="noopener" href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7711531">uspto.gov</a></li>
+  </ul>
+  <h4>ผลกระทบของฝนช่วงเก็บเกี่ยวต่อโรงงาน</h4>
+  <ul>
+    <li>Lawes R.A. et al. (2000). Commercial cane sugar trends in the Tully sugar district. <i>Aust. J. Exp. Agric.</i> 40(7):969–973. <a target="_blank" rel="noopener" href="https://connectsci.au/an/article/40/7/969/143091/Commercial-cane-sugar-trends-in-the-Tully-sugar">connectsci.au</a></li>
+    <li>SRDC SD02005. Understanding why potential field CCS is not realised at the factory. <a target="_blank" rel="noopener" href="https://elibrary.sugarresearch.com.au/handle/11079/1024">elibrary.sugarresearch.com.au</a></li>
+    <li>LSU AgCenter (2015). Rain plays havoc with sugarcane harvest. <a target="_blank" rel="noopener" href="https://apps.lsuagcenter.com/news_archive/2015/November/headline_news/Rain-plays-havoc-with-sugarcane-harvest.htm">lsuagcenter.com</a></li>
+    <li>USDA NIFA / LSU. Maximizing the efficiency of cane cleaning, extraction and steam generation. <a target="_blank" rel="noopener" href="https://portal.nifa.usda.gov/web/crisprojectpages/0206205-maximizing-the-efficiency-of-cane-cleaning-extraction-and-steam-generation-in-raw-sugar-factories.html">portal.nifa.usda.gov</a></li>
+    <li>Fiji Sun (22 ต.ค. 2020). <a target="_blank" rel="noopener" href="https://www.pressreader.com/fiji/fiji-sun/20201022/281792811515723">pressreader.com</a></li>
+    <li>Cairns Post (30 มิ.ย. 2017). <a target="_blank" rel="noopener" href="https://www.pressreader.com/australia/the-cairns-post/20170630/281612420416682">pressreader.com</a></li>
+    <li>S&amp;P Global Platts (2026). CS Brazil sugar output set to fall as persistent rains disrupt harvest. <a target="_blank" rel="noopener" href="https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/100926-cs-brazil-sugar-output-set-to-fall-as-persistent-rains-disrupt-harvest-survey">spglobal.com</a></li>
+    <li>Research Square preprint rs-3831642. Bagasse quality under wet harvest, Cameroon. <a target="_blank" rel="noopener" href="https://assets-eu.researchsquare.com/files/rs-3831642/v1/62e05a61-d1d6-49bd-895a-ca92788636fb.pdf?c=1712232364">researchsquare.com</a></li>
+  </ul>
+</section>
+
+</main>
+</div>
+
+<footer>
+  สรุปจากรายงาน “งานวิจัยอ้อยเพื่อโรงงานน้ำตาลทั่วโลก” (ธันวาคม 2569) และ “ปริมาณน้ำฝนกับคุณภาพอ้อย” (หัวข้อ 8, 14 ธ.ค. 2569) · ไม่มีการเพิ่มข้อมูลนอกรายงาน · ตัวเลขที่มีป้าย <span class="bd sn">snippet</span> ควรตรวจกับต้นฉบับก่อนอ้างต่อ · <a href="#top">กลับด้านบน ↑</a>
+</footer>
+</body>
+</html>
