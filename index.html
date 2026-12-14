@@ -232,6 +232,25 @@ footer .credits{max-width:900px;margin:10px auto 0;font-size:.78rem;line-height:
 #sim .hint{font-size:13px;color:var(--muted);margin:0}
 @media(max-width:900px){.game{grid-template-columns:minmax(0,1fr)}.g-stage{min-height:420px}.g-panel{max-height:none}}
 @media(max-width:520px){.g-stage{min-height:380px}.g-score{min-width:0;padding:8px 10px}.g-score .n{font-size:28px}.g-score .m{display:none}.g-steps button{font-size:13px;padding-right:9px}#sim .rows{grid-template-columns:minmax(0,1fr) 64px}#sim .rows .bar{display:none}}
+/* fit without scrolling + fullscreen */
+.game{height:clamp(560px,calc(100vh - 110px),780px);grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.g-stage{min-height:0}
+.g-panel{max-height:none;overflow:hidden;min-height:0;padding:14px 16px 0;gap:6px}
+#g-ctl{flex:1;min-height:0;overflow:auto}
+.g-nav{background:var(--solid);padding:10px 0 12px;margin-top:0}
+.g-sc{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.g-sc select{flex:1;font:inherit;font-size:14px;font-weight:600;min-height:38px;border:1px solid var(--line);border-radius:6px;padding:4px 8px;background:var(--solid);color:var(--ink)}
+.g-panel h3{margin:2px 0 4px}
+.g-q{margin:0 0 9px}.g-q>span{font-size:13px;margin-bottom:3px}
+#sim .g-panel .g-ch button{min-height:36px;padding:4px 11px;font-size:13.5px}
+#sim .g-fs{position:absolute;right:12px;bottom:12px;font:inherit;font-size:14px;font-weight:600;min-height:40px;padding:6px 14px;border-radius:99px;border:0;background:rgba(9,32,19,.82);color:#fff;cursor:pointer;backdrop-filter:blur(6px)}
+#sim .g-fs:hover{background:rgba(9,32,19,.95)}
+.game:fullscreen{width:100vw;height:100vh;border-radius:0;border:0}
+.game:-webkit-full-screen{width:100vw;height:100vh;border-radius:0;border:0}
+.game.g-full{position:fixed;inset:0;z-index:9999;height:auto;margin:0;border-radius:0;border:0}
+@media(max-width:900px){.game{height:auto;grid-template-columns:minmax(0,1fr)}.g-stage{height:420px}.g-panel{overflow:visible;padding-bottom:4px}#g-ctl{overflow:visible}
+ .game:fullscreen,.game.g-full{grid-template-rows:55% 45%}.game:fullscreen .g-stage,.game.g-full .g-stage{height:auto}.game:fullscreen .g-panel,.game.g-full .g-panel{overflow:hidden}.game:fullscreen #g-ctl,.game.g-full #g-ctl{overflow:auto}}
+@media(max-width:520px){.g-stage{height:380px}}
 
 </style>
 </head>
@@ -345,10 +364,11 @@ footer .credits{max-width:900px;margin:10px auto 0;font-size:.78rem;line-height:
         <div class="g-score" id="g-score"></div>
       </div>
       <div class="g-clock" id="g-clock"></div>
+      <button type="button" class="g-fs" id="g-fs" aria-pressed="false">⛶ เต็มจอ</button>
       <div class="g-result" id="g-result" hidden></div>
     </div>
     <div class="g-panel">
-      <div class="g-sc"><span>เริ่มจากสถานการณ์</span><div id="g-presets"></div></div>
+      <label class="g-sc">สถานการณ์ตั้งต้น <select id="g-presets"></select></label>
       <div id="g-ctl"></div>
       <div class="g-nav"><button id="g-back" type="button">← ย้อนกลับ</button><button id="g-play" type="button" class="p">เล่นฉากนี้ ▶</button><button id="g-next" type="button" class="p">ด่านถัดไป →</button></div>
     </div>
@@ -1453,7 +1473,7 @@ const ST=[
  {n:'ดูแล',d:[
   {id:'n',l:'ไนโตรเจน',o:[['ok','ตามค่าดิน'],['over','ใส่เกิน'],['lateN','ใส่ช้าหลัง 8 เดือน']]},
   {id:'bore',l:'หนอนกอ (% ปล้องถูกเจาะ)',o:[[1,'1%'],[3,'3%'],[8,'8%'],[15,'15%']]},
-  {id:'rip',l:'ฝน 3 เดือนก่อนตัด',o:[[80,'น้อย 80 มม.'],[150,'ปกติ 150'],[250,'มาก 250'],[350,'ชุก 350'],[450,'หนัก 450']]},
+  {id:'rip',l:'ฝน 3 เดือนก่อนตัด (มม.)',o:[[80,'น้อย 80'],[150,'ปกติ 150'],[250,'มาก 250'],[350,'ชุก 350'],[450,'หนัก 450']]},
   {id:'temp',l:'อากาศช่วงสุกแก่',o:[['cold','หนาวดี'],['norm','ปกติ'],['warm','อุ่นผิดปกติ']]},
   {id:'dry',l:'งดน้ำก่อนตัด 3–5 สัปดาห์',o:[[false,'ไม่งด'],[true,'งดน้ำ']]},
   {id:'ripe',l:'สารเร่งสุก',o:[[false,'ไม่ใช้'],[true,'ใช้']]},
@@ -1497,14 +1517,23 @@ function result(){
  el.innerHTML=`<div class="card"><div class="star">${'★'.repeat(st)}<i>${'★'.repeat(3-st)}</i></div><div class="l">อ้อยถึงลูกหีบ CCS</div><div class="n">${f2(R.del)}</div><p>ในแปลง ${f2(R.field)} → เสียระหว่างตัดถึงหีบ ${f2(R.field-R.del)} หน่วย · ได้ ${f2(R.tccs)} ตัน CCS/ไร่</p>${neg.length?`<p><b>เสีย CCS มากที่สุด:</b></p><ul>${neg.map(([l,v])=>`<li>${esc(l)} <b>${sg(v)}</b></li>`).join('')}</ul>`:''}<button type="button" id="g-again" class="p">เล่นใหม่</button></div>`;
  $('again').onclick=()=>{el.hidden=true;stage=0;ui();score();scene3&&scene3.apply(0,true)};
 }
-$('presets').innerHTML=Object.keys(P).map(k=>`<button type="button" data-p="${k}">${k}</button>`).join('');
-$('presets').addEventListener('click',e=>{const k=e.target.dataset.p;if(!k)return;Object.assign(S,D,P[k]);$('result').hidden=true;ui();score();scene3&&scene3.apply(stage,true)});
-$('ctl').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const c=ST[stage].d.find(c=>c.id===b.dataset.id);S[c.id]=c.o[+b.dataset.k][0];ui();score();});
+$('presets').innerHTML='<option value="">กำหนดเอง</option>'+Object.keys(P).map(k=>`<option>${k}</option>`).join('');$('presets').value='ทั่วไป';
+$('presets').addEventListener('change',e=>{const k=e.target.value;if(!k)return;Object.assign(S,D,P[k]);$('result').hidden=true;ui();score();scene3&&scene3.apply(stage,true)});
+$('ctl').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const c=ST[stage].d.find(c=>c.id===b.dataset.id);S[c.id]=c.o[+b.dataset.k][0];$('presets').value='';ui();score();});
 $('steps').addEventListener('click',e=>{const b=e.target.closest('button[data-s]');if(!b)return;stage=+b.dataset.s;$('result').hidden=true;ui();score();scene3&&scene3.apply(stage,true)});
 $('next').onclick=()=>{if(stage<3){stage++;ui();score();scene3&&scene3.apply(stage,true)}};
 $('back').onclick=()=>{if(stage>0){stage--;$('result').hidden=true;ui();score();scene3&&scene3.apply(stage,true)}};
 $('play').onclick=()=>{$('result').hidden=true;if(scene3)scene3.apply(stage,true);else if(stage===3)result()};
 $('src').innerHTML=SRC.map(([a,b,c,t])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td><td>${esc(c)}</td><td><span class="tag ${t}">${t==='r'?'จากงานวิจัย':'สมมุติ'}</span></td></tr>`).join('');
+
+const gm=$('game'),fsb=$('fs');
+const isFS=()=>document.fullscreenElement===gm||document.webkitFullscreenElement===gm||gm.classList.contains('g-full');
+function fsUI(){const on=isFS();fsb.textContent=on?'✕ ออกจากเต็มจอ':'⛶ เต็มจอ';fsb.setAttribute('aria-pressed',on);document.documentElement.style.overflow=gm.classList.contains('g-full')?'hidden':'';window.dispatchEvent(new Event('g-fs'))}
+fsb.onclick=()=>{if(isFS()){if(document.fullscreenElement)document.exitFullscreen();else if(document.webkitFullscreenElement)document.webkitExitFullscreen();else gm.classList.remove('g-full');fsUI();return}
+ const r=gm.requestFullscreen||gm.webkitRequestFullscreen;let p;try{p=r&&r.call(gm)}catch(e){p=Promise.reject(e)}
+ if(!r)gm.classList.add('g-full');Promise.resolve(p).catch(()=>gm.classList.add('g-full')).then(fsUI)};
+document.addEventListener('fullscreenchange',fsUI);document.addEventListener('webkitfullscreenchange',fsUI);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&gm.classList.contains('g-full')){gm.classList.remove('g-full');fsUI()}});
 
 /* ---------- 3D scene ---------- */
 let scene3=null;
@@ -1586,7 +1615,7 @@ function init3d(){
  });
  // camera presets per stage
  const CAM=[[[-4,8,15],[-7,0,0]],[[-15,5,9],[-7,1,0]],[[2,9,14],[-6,0,0]],[[6,12,22],[12,0,1]]];
- const ctl=T.OrbitControls?new T.OrbitControls(cam,cv):null;if(ctl){ctl.enableDamping=true;ctl.maxPolarAngle=1.45;ctl.minDistance=6;ctl.maxDistance=45;ctl.enablePan=false}
+ const ctl=T.OrbitControls?new T.OrbitControls(cam,cv):null;if(ctl){ctl.enableDamping=true;ctl.maxPolarAngle=1.45;ctl.minDistance=6;ctl.maxDistance=45;ctl.enablePan=false;ctl.enableZoom=false;addEventListener('g-fs',()=>{ctl.enableZoom=isFS()})}
  let camFrom=null,camT=1,camGoal=CAM[0],t0=0,play=false,clock=0,vis=true;
  function apply(s,anim){if(anim){camFrom=[cam.position.clone(),ctl?ctl.target.clone():new T.Vector3()];camGoal=CAM[s];camT=0;t0=performance.now();play=true;cut.fill(0)}paint(s,0)}
  scene3={apply};
