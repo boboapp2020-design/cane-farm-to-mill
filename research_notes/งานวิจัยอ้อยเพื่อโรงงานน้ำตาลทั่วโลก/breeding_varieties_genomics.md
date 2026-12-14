@@ -97,7 +97,7 @@ Energy cane, from *S. spontaneum* introgression, gives much more biomass and fib
 - Early maturity: Co 0238 (early, NW India) and GT42 (early, high sugar) are both early-maturing and drove recovery gains. — [ICAR](https://icar.org.in/node/4869); [Sugar Tech 2025](https://aminer.org/pub/6790fc10ae8580e7ff25697a/sugarcane-varieties-gt-and-gt-not-a-flash-in-the-pan-but)
 
 ### Inferences
-- For a sugar mill (as opposed to an ethanol or cogeneration plant), high-fibre energy cane trades sucrose recovery for bagasse and power. Type I energy cane may suit mills with strong cogeneration revenue, but higher fibre raises milling load and pol in bagasse losses.
+- For a sugar mill (as opposed to an ethanol or cogeneration plant), high-fibre energy cane trades sucrose recovery for bagasse and power. Type I energy cane may suit mills with a strong cogeneration focus, but higher fibre raises milling load and pol in bagasse losses.
 
 ### Gaps
 - No specific salinity-tolerance variety results were retrieved.

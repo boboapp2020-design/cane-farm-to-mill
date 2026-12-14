@@ -12,7 +12,7 @@ Across Australian on-farm trials, applying N above SIX EASY STEPS (6ES) rates us
 - RP20 trial (Bria Farm): higher N rates reduced CCS in the 1st and 2nd ratoon crops. — [SRA RP20 Trial Results Site 6](https://sugarresearch.com.au/wp-content/uploads/2024/12/RP20-Trial-Results-Site-6.pdf)
 - Project Catalyst, Mackay 2020 (variable N rate): N above industry recommendations gave higher cane yields, but lower CCS offset them, with no economic advantage over the 6ES rate. — [Qld Gov / Project Catalyst Mackay 2020](https://www.publications.qld.gov.au/dataset/05fe1bbd-1933-4205-851b-a469f915327e/resource/1c9bc0b0-02c6-4929-86ed-ffc6b393624f/download/variable-n-rate-project-catalyst-case-study-mackay-2020.pdf)
 - Project Catalyst 2021 economics summary: no economic benefit from N rates above 6ES guidelines. — [Project Catalyst 2021 economics report](https://www.publications.qld.gov.au/dataset/05fe1bbd-1933-4205-851b-a469f915327e/resource/c8152471-ee77-4e3b-aff9-40326bf73d47/download/project-catalyst-2021-economics-summary-report.pdf)
-- RP20 Aloomba trial (variety Q253A): urea at 33% below the 6ES rate gave significantly higher net revenue than urea at the 6ES rate. — [SRA RP20 site 19 / site 15 case studies](https://sugarresearch.com.au/wp-content/uploads/2024/12/RP20-Case-Studies_Trial-Results_site-19.pdf); see also [site 15](https://sugarresearch.com.au/wp-content/uploads/2024/12/RP20-Case-Studies_Trial-Results_site-15.pdf)
+- RP20 Aloomba trial (variety Q253A): urea at 33% below the 6ES rate was compared with urea at the 6ES rate. The retrieved summary reports the result only in economic terms, not in CCS or yield units. — [SRA RP20 site 19 / site 15 case studies](https://sugarresearch.com.au/wp-content/uploads/2024/12/RP20-Case-Studies_Trial-Results_site-19.pdf); see also [site 15](https://sugarresearch.com.au/wp-content/uploads/2024/12/RP20-Case-Studies_Trial-Results_site-15.pdf)
 - Wet Tropics plant cane: matching N rate to plant-crop requirements reduced runoff and leaching losses and kept CCS at good commercial levels. — [Reef Plan Qld case study](https://reefplan.qld.gov.au/land-use/cane/case-studies/nitrogen-wet-tropics)
 - After a sunn hemp green-manure fallow, the lowest N rate (28 kg N/ha) was the most profitable. Yield differences between rates were not significant. — [Qld Gov: green manure sunn hemp nutrient implications](https://publications.qld.gov.au/dataset/05fe1bbd-1933-4205-851b-a469f915327e/resource/30e90962-65cf-4df3-bf0e-e723d8ebc4f1/download/implications-sugarcane-nutrient-management-green-manure-crop-sunn-hemp.pdf)
 - Background syntheses: Queensland DAF review of alternative N strategies (6ES, N-replacement, enhanced-efficiency fertilizers) — [DAF ERA](https://era.daf.qld.gov.au/id/eprint/11574/1/Alternative%20nitrogen%20management%20strategies%20for%20sugarcane%20production%20in%20Australia%20The%20essence%20of%20what%20they%20mean.pdf); Sugarcane Field Trial Compendium 2012–2019 — [DPI ERA](https://era.dpi.qld.gov.au/id/eprint/7581/1/SugarcaneFieldTrialCompendium2012-2019.pdf); SRA enhanced-efficiency fertilizer (EEF) case studies, Aug 2023 — [SRA EEF](https://sugarresearch.com.au/wp-content/uploads/2024/12/EEF-Case-Study-document-August-2023.pdf)
@@ -34,7 +34,7 @@ Across Australian on-farm trials, applying N above SIX EASY STEPS (6ES) rates us
 - **Thailand (2025)**: in Khon Kaen 3 first-ratoon cane, foliar KNO3 or K2SiO3 without soil K kept cane and sugar yields comparable to soil-applied K. Adding foliar K on top of soil K gave no extra gain. — [Frontiers in Soil Science, DOI 10.3389/fsoil.2025.1502972](https://www.frontiersin.org/articles/10.3389/fsoil.2025.1502972/full)
 
 ### Inferences
-- For mills, over-applying N is a CCS risk. The extra cane tonnage dilutes sucrose and often lowers sugar per hectare and grower net revenue. Grower N advice tied to 6ES-style block-specific rates (soil organic carbon, previous legume) protects CCS.
+- For mills, over-applying N is a CCS risk. The extra cane tonnage dilutes sucrose and often lowers sugar per hectare. Grower N advice tied to 6ES-style block-specific rates (soil organic carbon, previous legume) protects CCS.
 - Given the 31% production / 50% N-use imbalance in India and China, similar over-fertilization is plausible in other Asian systems (including Thailand), but no Thai N-rate × CCS dataset was found.
 - K is a tonnage and ratoon-longevity input more than a CCS input. Excess K may lower sucrose and raise juice ash, which hurts recovery.
 
@@ -123,7 +123,7 @@ Ripeners reliably raise sucrose concentration in responsive cultivars, typically
 - For mills, ripeners are a harvest-scheduling tool. They lift CCS of early-season deliveries and improve factory throughput quality. They should be targeted by cultivar responsiveness and sprayed with enough lead time (about 4–7 weeks). Glyphosate on cane to be ratooned carries a risk of ratoon damage, so the label and local guidance must be followed.
 
 ### Gaps
-- No recent (2015–2026) Thai multi-cultivar ripener trial with sugar/ha economics was found.
+- No recent (2015–2026) Thai multi-cultivar ripener trial with sugar/ha data was found.
 - No pooled meta-analysis of ripener effect on sugar per hectare was found.
 
 ## 5. Ratoon management, planting density, planting methods (MPB, single-bud)

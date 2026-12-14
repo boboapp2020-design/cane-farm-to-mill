@@ -115,7 +115,6 @@ World centrifugal sugar output peaked at **187.1 Mt raw value in 2025/26**. USDA
   - **China** 13.4 Mt: cane-led growth, production up >20% since 2020/21. Imports 3.6 Mt.
   - **Mexico** 5.6 Mt: input costs and pests.
 - 2025/26 major exporters: Brazil 34.05 Mt, Thailand 6.2 Mt, India 3.55 Mt. — [USDA FAS Nov 2026](https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf)
-- World sugar prices (ICE No.11) rose more than 20% year on year by late 2026 on El Niño supply shocks, from multi-year lows about six months earlier. — [USDA FAS Nov 2026](https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf)
 - The December 2025 FAS edition had forecast 2025/26 world production at 189.3 Mt (+8.3 Mt year on year), later revised to 187.1 Mt. — [USDA FAS Dec 2025](https://www.fas.usda.gov/sites/default/files/2025-12/sugar.pdf)
 - FAO Food Outlook (Nov 2025): 2025/26 world sugar trade forecast at 65.2 Mt (+3.0%). — [FAO Food Outlook Nov 2025](https://openknowledge.fao.org/server/api/core/bitstreams/c6c5ab30-5487-4734-adad-04394f439a82/content)
 
@@ -131,18 +130,18 @@ World centrifugal sugar output peaked at **187.1 Mt raw value in 2025/26**. USDA
   - cane to ethanol about 2.8 Mt per year
 - Sugar production (Post): 10.24 | 11.26 | 9.50 Mt.
 - **Green (unburnt) cane share: 97% in MY 2025/26 (record), against 85% in 2024/25 and a 10-year average of 63%.** OCSB has paid a green-cane premium since June 2021, and Post treats fire-free harvest as structural.
-- **OCSB extraction: about 110 kg sugar per t cane** at 97% green cane. The report's Table 3 lists sugar yield per t cane of 100.51 / 103.84 / 103.00 kg and molasses 39.92 / 35.66 / 35.00 kg. Column years were inferred as 2024/25-2026/27 from the matching farm-price row: 1,126 / 890 / 940 baht/t.
-- The initial cane price for MY 2025/26 is 890 baht/t (about $29/t), 23% below the 1,160 baht/t of 2024/25 and the lowest since 2020/21. This is driving a shift to cassava, with planted area forecast down 1.5% in 2026/27.
+- **OCSB extraction: about 110 kg sugar per t cane** at 97% green cane. The report's Table 3 lists sugar yield per t cane of 100.51 / 103.84 / 103.00 kg and molasses 39.92 / 35.66 / 35.00 kg. Column years were inferred as 2024/25-2026/27 from the report's table layout.
+- Cane planted area is forecast down 1.5% in 2026/27, with a shift to cassava.
 - There are two juice-based ethanol plants (total capacity 2.8 Mt cane equivalent). One serves fuel ethanol (about 1.0 Mt cane); the other serves industrial uses including **bioplastics**.
 
 **OECD-FAO Agricultural Outlook 2025-2034**
-- Global sugar production is projected to grow about 15% over the outlook period. **About 24% of global sugar crops are projected to go to ethanol by 2034.** Sugar/ethanol allocation in Brazil remains driven by relative prices. Real sugar prices are expected to ease slightly. — [OECD-FAO Outlook 2025-2034, Sugar chapter](https://www.oecd.org/en/publications/2025/07/oecd-fao-agricultural-outlook-2025-2034_3eb15914/full-report/sugar_a824c3c3.html); [FAO PDF](https://openknowledge.fao.org/server/api/core/bitstreams/b9c3e378-457e-4ee0-8b8c-ebc6fcb6f1e7/content) (chapter page returned 403; figures are from search snippets)
+- Global sugar production is projected to grow about 15% over the outlook period. **About 24% of global sugar crops are projected to go to ethanol by 2034.** — [OECD-FAO Outlook 2025-2034, Sugar chapter](https://www.oecd.org/en/publications/2025/07/oecd-fao-agricultural-outlook-2025-2034_3eb15914/full-report/sugar_a824c3c3.html); [FAO PDF](https://openknowledge.fao.org/server/api/core/bitstreams/b9c3e378-457e-4ee0-8b8c-ebc6fcb6f1e7/content) (chapter page returned 403; figures are from search snippets)
 - India's share of sugar diverted to ethanol is reported to rise from about 9% to **22% by 2034** (press summary of OECD-FAO). — [ChiniMandi](https://www.chinimandi.com/indias-ethanol-drive-expected-to-use-22-of-sugar-output-by-2034-oecd-fao-report/)
 - [OECD-FAO Biofuels chapter](https://www.oecd.org/en/publications/oecd-fao-agricultural-outlook-2025-2034_601276cd-en/full-report/biofuels_6d29857a.html): first-generation (maize/sugar) ethanol continues to dominate.
 
 ### Inferences
 - Thailand's cane yield (about 57-65 t/ha) is roughly 15-25% below Brazil (about 77 t/ha) and India (about 83 t/ha). The gap is mostly due to rain-fed production. Its recovery gains since 2021 come mainly from green-cane policy rather than field yield.
-- 2026/27 is a deficit year (production 178.1 Mt vs consumption 176.4 Mt, but stocks falling). Price support may partially offset Thailand's low farm-gate cane price.
+- 2026/27 is a deficit year (production 178.1 Mt vs consumption 176.4 Mt, but stocks falling).
 
 ### Gaps
 - FAOSTAT 2023/2024 values were not pulled directly from FAOSTAT, so verify them.

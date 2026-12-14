@@ -28,11 +28,11 @@ Burnt cane deteriorates faster than green cane after cutting. Burning also adds 
 
 **Thailand: burnt-cane share and policy timeline**
 - Burnt-cane share of cane crushed: 61.11% (2018/19), 49.65% (2019/20), 26.42% (2020/21), 27.27% (2021/22), 32.78% (2022/23). — [FFTC-AP policy article](https://ap.fftc.org.tw/node/3596)
-- From 2020/21: a subsidy of 120 THB/t for fresh (unburnt) cane and a penalty of 30 THB/t for burnt cane. — [FFTC-AP](https://ap.fftc.org.tw/node/3596); a 6 bn THB subsidy package was approved — [Nation Thailand 40000772](https://www.nationthailand.com/in-focus/40000772); about USD 192 m for roughly 300,000 farmers — [VietnamPlus](https://en.vietnamplus.vn/thailand-approves-192mlnusd-subsidy-to-reduce-burning-of-sugarcane-fields/201378.vnp). About 14.4 bn THB had been spent by Sept 2022, but burning continued — [Bangkok Post 2642219](https://www.bangkokpost.com/thailand/general/2642219/government-mulls-ways-to-stop-field-burning). An 8 bn THB package for cane farmers followed in 2023 — [Bangkok Post 2698488](https://bangkokpost.com/business/general/2698488/cabinet-okays-b8bn-package-for-sugarcane-farmers).
+- From 2020/21: a subsidy per tonne for fresh (unburnt) cane and a per-tonne penalty for burnt cane. — [FFTC-AP](https://ap.fftc.org.tw/node/3596); a subsidy package was approved — [Nation Thailand 40000772](https://www.nationthailand.com/in-focus/40000772); covering roughly 300,000 farmers — [VietnamPlus](https://en.vietnamplus.vn/thailand-approves-192mlnusd-subsidy-to-reduce-burning-of-sugarcane-fields/201378.vnp). Subsidies were still being paid by Sept 2022, but burning continued — [Bangkok Post 2642219](https://www.bangkokpost.com/thailand/general/2642219/government-mulls-ways-to-stop-field-burning). A further support package for cane farmers followed in 2023 — [Bangkok Post 2698488](https://bangkokpost.com/business/general/2698488/cabinet-okays-b8bn-package-for-sugarcane-farmers).
 - 2020/21: crushing slowed after the government tightened rules on crop burning, including daily quotas for burnt-cane intake. — [S&P Global, 7 Jan 2021](https://www.spglobal.com/commodity-insights/en/news-research/latest-news/agriculture/010721-thailands-cane-crushing-slows-as-government-tightens-regulation-on-crop-burning)
 - 2023/24: burnt cane averaged about 30% of cane entering mills. — [Nation Thailand 40045324, 19 Jan 2025](https://www.nationthailand.com/blogs/sustainability/40045324)
 - 2024/25 measures:
-  - The burnt-cane deduction went from a flat 30 THB/t to a sliding 30–130 THB/t. One earlier report gave the range as 30–100 THB/t, so sources disagree on the top of the range.
+  - The burnt-cane deduction went from a flat rate to a sliding scale. Sources disagree on the top of the range.
   - The OCSB asked mills to keep burnt cane below 10% of purchases.
   - On 11 Jan 2025 the national share was 19.57%. Four mills in the Udon Thani area had exceeded a 25% threshold and were warned.
   - One analyst reported a daily cap of 25% burnt cane per mill, which caused queues. — [Bangkok Post 2948207](https://www.bangkokpost.com/business/general/2948207/big-sugar-harvest-faces-burning-checks); [CZApp Insight Focus](https://czapp.com/?p=48929); [Nation Thailand 40045296](https://www.nationthailand.com/news/policy/40045296)
@@ -57,24 +57,24 @@ Burnt cane deteriorates faster than green cane after cutting. Burning also adds 
 - A recent techno-economic assessment found environmental gains and technical modernization after burning ended. It also found that farm productivity stagnated and became more variable from 2010 onward, which it links to mechanized traffic and soil compaction (snippet). — [Even3 proceedings PDF](https://static.even3.com/anais/1494910.pdf)
 
 ### Inferences
-- In Thailand, the move from flat incentives (120 THB/t subsidy plus a 30 THB/t penalty), which still left the share at 27–33% in 2021/22–2022/23, to enforced mill-level purchase caps, a sliding penalty, and purchase bans in 2024/25 coincided with the share falling to about 19% early in 2024/25 and about 2% early in 2025/26. Caps and enforcement appear to have worked better than price signals alone.
+- In Thailand, the move from flat incentives (a fresh-cane subsidy plus a flat burnt-cane penalty), which still left the share at 27–33% in 2021/22–2022/23, to enforced mill-level purchase caps, a sliding penalty, and purchase bans in 2024/25 coincided with the share falling to about 19% early in 2024/25 and about 2% early in 2025/26. Caps and enforcement appear to have worked better than financial incentives alone.
 - Fresh-cane supply improves mill quality: less dextran, less dilution, and shorter delays. It also brings more trash (see section 2) unless harvesters are set and managed properly.
 
 ### Gaps
 - Official OCSB (สอน.) season reports with exact burnt-cane percentages for 2023/24, full-season 2024/25, and full-season 2025/26 were not retrieved; the figures above come from news reports.
 - No controlled Thai mill study was found that gives dextran ppm or CCS for burnt vs green cane. No source was found that separates sugarcane burning's share of Thai PM2.5.
 - The India burning policy (e.g., Punjab/UP) and Australian green-cane trash blanketing (GCTB) adoption figures were not retrieved within the call budget.
-- The exact 2024/25 Thai penalty schedule (30–100 vs 30–130 THB/t) needs checking against the official OCSB announcement.
+- The exact 2024/25 Thai penalty schedule (sources disagree on the top of the sliding scale) needs checking against the official OCSB announcement.
 
 ---
 
 ## 2. Mechanical harvesting: extraneous matter (EM), harvester losses, fan and ground speed, mill effects
 
 ### Takeaway
-Extractor fan speed sets a trade-off between cane loss in the field and EM delivered to the mill. Above about 800 rpm on standard John Deere extractors, cane loss rises sharply with little further cut in EM; field losses reach up to AUD 1,500/ha. At the mill, EM raises fibre, lowers pol, purity, and extraction, and reduces crushing rate.
+Extractor fan speed sets a trade-off between cane loss in the field and EM delivered to the mill. Above about 800 rpm on standard John Deere extractors, cane loss rises sharply with little further cut in EM. At the mill, EM raises fibre, lowers pol, purity, and extraction, and reduces crushing rate.
 
 ### Cited Findings
-- Fan speed largely determines cane loss and has limited effect on EM. Cane loss rises rapidly above 800 rpm on a standard John Deere chamber (above 1,000 rpm on older models). SRA field trials found losses of up to AUD 1,500/ha. — [SRA Information Sheet IS14025 – Harvesting Best Practice origins (2025)](https://sugarresearch.com.au/wp-content/uploads/2025/04/Harvesting_Best_Practice_Origins_IS14025.pdf)
+- Fan speed largely determines cane loss and has limited effect on EM. Cane loss rises rapidly above 800 rpm on a standard John Deere chamber (above 1,000 rpm on older models). — [SRA Information Sheet IS14025 – Harvesting Best Practice origins (2025)](https://sugarresearch.com.au/wp-content/uploads/2025/04/Harvesting_Best_Practice_Origins_IS14025.pdf)
 - Lower ground speed lowers the pour rate, which greatly improves cleaning. That allows a lower fan speed, which in turn cuts cane loss, stool damage, and soil in cane. — [SRA Harvesting Best Practice Manual (2017)](https://sugarresearch.com.au/wp-content/uploads/2017/02/Harvesting-Best-Practice-Manual-FINAL-LR.pdf)
 - When operators raise primary extractor speed to remove more EM, billets are thrown out with it. In trials, sugar loss from the extractor rose on average by 0.15 t/ha over Harvesting Best Practice settings, with no significant gain in EM or bin mass. — [Queensland DPI, Economic evaluation of sugarcane harvesting best practice](https://era.dpi.qld.gov.au/id/eprint/7315/1/Economic%20evaluation%20of%20sugarcane%20harvesting%20best.pdf)
 - As pour rate rises, the extractor becomes less able to separate trash from billets, so sugar loss increases. — [USQ ISSCT paper (AE17)](https://research.usq.edu.au/download/630b7311ab1d5160078969b8353932bcf9c8baa42d8e45ce5e03551a432f8794/151048/ISSCT%20Full%20Paper%20%28Submission%20AE17%29%20%28amended%20by%20the%20comments%29.pdf)
@@ -109,7 +109,7 @@ Extractor fan speed sets a trade-off between cane loss in the field and EM deliv
 Sucrose loss accumulates continuously. South Africa estimates about 1.25% purity loss per day (about 2% RV, 2.2% sucrose). Dextran and oligosaccharides cause further factory losses of at least 20% more over 96 h. Chopped billets deteriorate fastest, which is why Australia limits cut-to-crush to about 12 h.
 
 ### Cited Findings
-- Delays of 3–4 days or more are common in South Africa, where the average burn-to-crush delay is over 72 h. Average purity loss is about 1.25%/day, equal to about 2% RV loss or 2.2% sucrose loss per day. At 2004 export prices this was worth about R79 m/yr, of which R48 m went to growers. — [SASRI IS 15.3](https://sasri.org.za/wp-content/uploads/Information_Sheets/IS_15.3-Harvest-to-crush-delays.pdf)
+- Delays of 3–4 days or more are common in South Africa, where the average burn-to-crush delay is over 72 h. Average purity loss is about 1.25%/day, equal to about 2% RV loss or 2.2% sucrose loss per day. — [SASRI IS 15.3](https://sasri.org.za/wp-content/uploads/Information_Sheets/IS_15.3-Harvest-to-crush-delays.pdf)
 - Degradation products such as dextrans and oligosaccharides cause secondary factory losses. These can add at least a further 20% to sugar loss over 96 h, and more for longer delays. — [SASRI IS 15.3](https://sasri.org.za/wp-content/uploads/Information_Sheets/IS_15.3-Harvest-to-crush-delays.pdf)
 - A separate SASRI manual chapter puts loss at about 0.75 RV units per 24 h of delay (snippet). — [SASRI 4.5 Managing deterioration losses between harvesting and crushing](https://sasri.org.za/download/159/4-cane-quality-management/29455/4-5-managing-deterioration-losses-in-cane-quality-between-harvesting-and-crushing.pdf)
 - In Australia, where all cane is machine harvested, the cut-to-crush delay allowed before grower penalties is generally no more than 12 h. — [SASRI IS 15.3](https://sasri.org.za/wp-content/uploads/Information_Sheets/IS_15.3-Harvest-to-crush-delays.pdf)
@@ -141,26 +141,25 @@ All the major systems pay on a recoverable-sugar index rather than weight alone:
 
 ### Cited Findings
 - **Thailand (CCS):**
-  - 2024/25 (2567/68) initial cane price: 1,160 THB/t at 10 CCS, equal to 90.01% of the estimated average price. The reported per-CCS adjustment was 69.60 THB per CCS unit; another source said 66 THB, so the figures conflict. — [Thai PBS 346617](https://www.thaipbs.or.th/news/content/346617); [Thansettakij 616862](https://www.thansettakij.com/business/trade-agriculture/616862)
-  - Final 2567/68 price approved by Cabinet on 27 Jan 2026: 1,152.62 THB/t at 10 CCS, with ±69.16 THB per CCS unit. It was computed across 9 zones; the sugar production and sales return was 493.98 THB/t. — [Thai PBS 501549](https://www.thaipbs.or.th/news/content/501549)
-  - On top of this, burnt cane carries a deduction (30 THB/t, raised to 30–100/130 THB/t in 2024/25). — [FFTC-AP](https://ap.fftc.org.tw/node/3596); [Bangkok Post 2948207](https://www.bangkokpost.com/business/general/2948207/big-sugar-harvest-faces-burning-checks)
+  - Cane is paid against a 10 CCS reference, with a per-CCS-unit adjustment set for each season's initial and final payment (the final 2567/68 figures were computed across 9 zones). — [Thai PBS 346617](https://www.thaipbs.or.th/news/content/346617); [Thansettakij 616862](https://www.thansettakij.com/business/trade-agriculture/616862); [Thai PBS 501549](https://www.thaipbs.or.th/news/content/501549)
+  - On top of this, burnt cane carries a deduction, which moved from a flat rate to a sliding scale in 2024/25. — [FFTC-AP](https://ap.fftc.org.tw/node/3596); [Bangkok Post 2948207](https://www.bangkokpost.com/business/general/2948207/big-sugar-harvest-faces-burning-checks)
 - **Australia (CCS):**
-  - Historical recognised formula: price of cane = price of sugar × 0.009 × (CCS − 4)/100 + 0.328. — [Australian Senate committee report, ch. 2](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Rural_and_Regional_Affairs_and_Transport/Sugar/Report/c02)
+  - Payment has historically been tied to CCS through a recognised formula. — [Australian Senate committee report, ch. 2](https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Rural_and_Regional_Affairs_and_Transport/Sugar/Report/c02)
   - Current terms are set in cane supply agreements, generally 3-year rolling contracts. — [Dept of Agriculture, PIR Sugar Code](https://www.agriculture.gov.au/sites/default/files/documents/pir-sugar-code-of-conduct.docx)
   - Online NIR on first-expressed juice has been used for payment since 1998. Individual parcels use a deemed fibre value. — [SASTA 2003 Schaffler](https://sasta.co.za/download/7/2000-2009/1621/2003_schaffler_on-line-analysis-of-quality-2.pdf); [US Patent 6630672](https://patents.google.com/patent/US6630672)
 - **Brazil (CONSECANA ATR):**
   - ATR = 9.5263 × PC + 9.05 × ARC, where PC is cane pol and ARC is cane reducing sugars. The 0.905 factor assumes 9.5% standard industrial losses (one blog says 8.5%).
-  - Cane price = ATR × average price per kg of ATR. "Relative ATR" adjusts each supplier against the mill's season average. — [Manual CONSECANA (USP)](https://edisciplinas.usp.br/pluginfile.php/3116035/mod_resource/content/1/Manual%20do%20Consecana.pdf); [FAEP Annex II](https://www.sistemafaep.org.br/wp-content/uploads/2022/01/MODULO-2-Anexo-II-Formacao-do-preco-tonelada-cana.pdf); [Aegro blog](https://aegro.com.br/blog/preco-da-tonelada-de-cana-2019/)
+  - Cane is assessed by ATR (kg total recoverable sugar per tonne); "Relative ATR" adjusts each supplier against the mill's season average. — [Manual CONSECANA (USP)](https://edisciplinas.usp.br/pluginfile.php/3116035/mod_resource/content/1/Manual%20do%20Consecana.pdf); [FAEP Annex II](https://www.sistemafaep.org.br/wp-content/uploads/2022/01/MODULO-2-Anexo-II-Formacao-do-preco-tonelada-cana.pdf); [Aegro blog](https://aegro.com.br/blog/preco-da-tonelada-de-cana-2019/)
   - High-fibre clones may lower TRS and so be penalized under ATR payment. — [SciELO](https://scielo.br/j/asagr/a/w8rnwyZwtdzwRLdRxnXKNSf/?lang=en)
 - **India (FRP):**
-  - 2024-25 FRP is Rs 340/quintal at a 10.25% basic recovery, paid within 14 days under the Sugarcane (Control) Order 1966. — [PM India release](https://www.narendramodi.in/cabinet-approves-frp-of-sugarcane-payable-by-sugar-factories-for-sugar-season-2024-25)
+  - The 2024-25 FRP is set at a 10.25% basic recovery and is payable within 14 days under the Sugarcane (Control) Order 1966. — [PM India release](https://www.narendramodi.in/cabinet-approves-frp-of-sugarcane-payable-by-sugar-factories-for-sugar-season-2024-25)
   - Several states pay a higher State Advised Price (SAP) that is not linked to recovery. NITI Aayog's task force reviewed the pricing regime. — [NITI Aayog Sugar Task Force report](https://www.niti.gov.in/sites/default/files/2021-08/10_Report_of_the_Task_Force_on_Sugarcan_%20and_Sugar_Industry_0.pdf)
 - **South Africa (RV):**
   - Payment is on Recoverable Value. Each consignment is analysed by direct analysis of shredded cane, which is accurate but labour-intensive. — [SASTA 2003 Schaffler](https://sasta.co.za/download/7/2000-2009/1621/2003_schaffler_on-line-analysis-of-quality-2.pdf)
   - Delay losses are quoted in RV terms (2% RV/day). — [SASRI IS 15.3](https://sasri.org.za/wp-content/uploads/Information_Sheets/IS_15.3-Harvest-to-crush-delays.pdf)
 
 ### Inferences
-- Thailand's per-CCS slope (about 69 THB per unit on about 1,150 THB at 10 CCS) gives about 6% price per CCS unit. Losing 0.5 CCS to delay or trash costs a grower about 35 THB/t, which is comparable to the old 30 THB/t burnt-cane penalty.
+- Losing 0.5 CCS to delay or trash is about 5% of the CCS of a 10 CCS delivery, and Thai cane payment is tied directly to CCS.
 - India's flat SAP regimes weaken quality incentives compared with ATR, CCS, or RV systems.
 
 ### Gaps
@@ -209,6 +208,5 @@ Green harvest leaves 10–20 t/ha of dry straw. Brazil recovers it by baling or 
 - Integral harvesting adds straw to the cane stream, which undoes the mill-quality gains from EM control (section 2) unless the mill has a dry cleaning station. Its 1.1–4.9% sugar loss has to be weighed against the energy value of the straw.
 
 ### Gaps
-- No Thai baht-per-tonne figures for trash purchase or delivered straw cost were retrieved.
 - No agronomic guidance on minimum straw retention for soil protection was retrieved.
 - No Australian GCTB quantification was retrieved.
