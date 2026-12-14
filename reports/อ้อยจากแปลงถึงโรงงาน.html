@@ -1522,20 +1522,35 @@ function init3d(){
  const mesh=(g,m,x=0,y=0,z=0)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;sc.add(o);return o};
  // ground, soil field, road
  mesh(new T.BoxGeometry(90,.4,60),M(0x7fb24a),0,-.2,0).castShadow=false;
- mesh(new T.BoxGeometry(14,.12,11),M(0x8a6a44),-7,.02,0);
- for(let i=0;i<14;i++)mesh(new T.BoxGeometry(13.6,.08,.12),M(0x6f5232),-7,.1,-5+i*.77);
+ const soil=mesh(new T.BoxGeometry(14,.12,11),M(0x8a6a44),-7,.02,0);
+ for(let i=0;i<15;i++)mesh(new T.BoxGeometry(13.8,.1,.3),M(0x7a5c3a),-7,.1,-4.6+i*.66);
  mesh(new T.BoxGeometry(22,.06,2.2),M(0x9a9a92),9.5,.04,6.6);
  for(let i=0;i<9;i++)mesh(new T.BoxGeometry(1,.07,.12),M(0xf2f2ea),0+i*2.4,.08,6.6);
  mesh(new T.BoxGeometry(2.2,.06,6),M(0x9a9a92),.4,.04,3.6);
- // cane field: instanced stalks + leaf crowns
- const nx=26,nz=20,N=nx*nz,cells=[];
- const stalkG=new T.CylinderGeometry(.035,.05,1,5);stalkG.translate(0,.5,0);
- const leafG=(()=>{const p=[];for(let k=0;k<7;k++){const a=k/7*6.283,c=Math.cos(a),s=Math.sin(a),r=.42+(k%2)*.12,w=.035;p.push(-s*w,0,c*w, s*w,0,-c*w, c*r,.55+(k%3)*.12,s*r);p.push(s*w,0,-c*w, -s*w,0,c*w, c*r*.6,.75,s*r*.6)}const q=new T.BufferGeometry();q.setAttribute('position',new T.Float32BufferAttribute(p,3));q.computeVertexNormals();return q})();
- const stalks=new T.InstancedMesh(stalkG,M(0xb7a83e),N),leaves=new T.InstancedMesh(leafG,M(0xffffff,{side:T.DoubleSide}),N);
- stalks.castShadow=leaves.castShadow=true;sc.add(stalks,leaves);
- for(let i=0;i<nx;i++)for(let k=0;k<nz;k++)cells.push({x:-13.4+i*.5+(Math.random()-.5)*.12,z:-4.8+k*.5+(Math.random()-.5)*.12,r:Math.random(),j:.85+Math.random()*.3,ry:Math.random()*6.28});
+ // cane field: stools of 3 segmented stalks, arching leaf crowns, hanging dry leaves
+ const SPS=3,cells=[];
+ for(let k=0;k<15;k++)for(let i=0;i<36;i++)cells.push({x:-13.5+i*.38+(Math.random()-.5)*.1,z:-4.6+k*.66+(Math.random()-.5)*.05,r:Math.random(),st:[0,1,2].map(()=>{const a=Math.random()*6.28,t=.05+Math.random()*.13;return{dx:Math.cos(a)*.06,dz:Math.sin(a)*.06,rx:Math.sin(a)*t,rz:-Math.cos(a)*t,ry:Math.random()*6.28,j:.82+Math.random()*.3,cs:.85+Math.random()*.3,v:.88+Math.random()*.24}})});
+ const N=cells.length,NS=N*SPS;
+ const stalkG=(()=>{const R=6,nI=9,rings=[];for(let n=0;n<=nI;n++){const y=n/nI;if(n>0)rings.push([y-.014,.036,.62]);rings.push([y,n===nI?.026:.043,.5]);if(n<nI){rings.push([y+.012,.041,1]);rings.push([y+.045,.04,.82])}}
+  const pos=[],cl=[],idx=[];rings.forEach(([y,r,b],ri)=>{const rr=r*(1-.3*y),g=Math.max(0,(y-.7)/.3);for(let k=0;k<R;k++){const a=k/R*6.283;pos.push(Math.cos(a)*rr,y,Math.sin(a)*rr);cl.push(Math.min(1,b*(1-.35*g)),Math.min(1,b*(1+.3*g)),Math.min(1,b*(1-.5*g)))}
+   if(ri>0)for(let k=0;k<R;k++){const a=(ri-1)*R+k,b2=(ri-1)*R+(k+1)%R,c=ri*R+k,d=ri*R+(k+1)%R;idx.push(a,c,b2,b2,c,d)}});
+  const q=new T.BufferGeometry();q.setAttribute('position',new T.Float32BufferAttribute(pos,3));q.setAttribute('color',new T.Float32BufferAttribute(cl,3));q.setIndex(idx);q.computeVertexNormals();return q})();
+ const blade=(p,cl,idx,a,L,rise,droop,w,y0,c0,c1)=>{const seg=7,ca=Math.cos(a),sa=Math.sin(a),px=-sa,pz=ca,base=p.length/3;
+  for(let s=0;s<=seg;s++){const t=s/seg,d=L*t,y=y0+L*(rise*t-droop*t*t),hw=w*Math.pow(Math.sin(Math.PI*Math.min(t,.97)),.55)+.003,x=ca*d,z=sa*d;
+   p.push(x-px*hw,y-hw*.4,z-pz*hw,x,y,z,x+px*hw,y-hw*.4,z+pz*hw);for(let k=0;k<3;k++)cl.push(c0[0]+(c1[0]-c0[0])*t,c0[1]+(c1[1]-c0[1])*t,c0[2]+(c1[2]-c0[2])*t)}
+  for(let s=0;s<seg;s++){const v=base+s*3;idx.push(v,v+3,v+1,v+1,v+3,v+4,v+1,v+4,v+2,v+2,v+4,v+5)}};
+ const geo=f=>{const p=[],cl=[],idx=[];f(p,cl,idx);const q=new T.BufferGeometry();q.setAttribute('position',new T.Float32BufferAttribute(p,3));q.setAttribute('color',new T.Float32BufferAttribute(cl,3));q.setIndex(idx);q.computeVertexNormals();return q};
+ const crownG=geo((p,cl,idx)=>{for(let k=0;k<8;k++){const age=1-k/8;blade(p,cl,idx,k*2.4,.75+.55*age,2.3-1.2*age,.7+.9*age,.045,-.42*age,[.6,.62,.55],age>.6?[1,.9,.55]:[1,1,.78])}
+  blade(p,cl,idx,0,.4,4,0,.012,0,[.7,.72,.6],[1,1,.8])});
+ const dryG=geo((p,cl,idx)=>{[[0,0],[2.2,-.3],[4.1,-.6],[1.1,-.9],[5.3,-.2]].forEach(([a,y])=>blade(p,cl,idx,a,.75,.35,1.7,.035,y,[.78,.66,.46],[.62,.52,.36]))});
+ const stalkM=new T.MeshStandardMaterial({vertexColors:true,roughness:.55,side:T.DoubleSide}),leafM=new T.MeshStandardMaterial({vertexColors:true,roughness:.7,side:T.DoubleSide}),dryM=new T.MeshStandardMaterial({vertexColors:true,roughness:.95,side:T.DoubleSide});
+ const wind={value:0};
+ leafM.onBeforeCompile=sh=>{sh.uniforms.uWind=wind;sh.vertexShader='uniform float uWind;\n'+sh.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n float sw=sin(uWind*1.6+instanceMatrix[3][0]*.7+instanceMatrix[3][2]*.45);float rr=length(transformed.xz);transformed.x+=sw*.07*rr;transformed.z+=cos(uWind*1.2+instanceMatrix[3][0]*.5)*.035*rr;transformed.y-=abs(sw)*.03*rr;')};
+ const stalks=new T.InstancedMesh(stalkG,stalkM,NS),leaves=new T.InstancedMesh(crownG,leafM,NS),dry=new T.InstancedMesh(dryG,dryM,NS);
+ leaves.castShadow=dry.castShadow=stalks.castShadow=true;stalks.receiveShadow=leaves.receiveShadow=dry.receiveShadow=true;sc.add(stalks,leaves,dry);
  const cut=new Float32Array(N);
- const dm=new T.Object3D(),col=new T.Color();
+ const col=new T.Color(),eu=new T.Euler(),qu=new T.Quaternion(),vp=new T.Vector3(),vt=new T.Vector3(),vs=new T.Vector3(),mx=new T.Matrix4();
+ const VAR={e:0xd6c862,m:0xbfa25e,l:0xa2707a};
  // harvester (built from boxes, low-poly)
  const hv=new T.Group();sc.add(hv);
  const hp=(g,c,x,y,z)=>{const o=new T.Mesh(g,M(c));o.position.set(x,y,z);o.castShadow=true;hv.add(o);return o};
@@ -1579,11 +1594,16 @@ function init3d(){
  function paint(s,p){ // s stage, p 0..1 progress
   const grow=s===0?.12+.18*p:s===1?.3+.7*p:1, h=2.6*grow*Math.min(1.25,Math.max(.55,R.Y/10)), lod=S.lodge/100, wl=S.wl/100;
   const burnNow=s>=2&&burnt();
-  for(let i=0;i<N;i++){const c=cells[i],gone=cut[i]>0;
-   dm.position.set(c.x,0,c.z);dm.rotation.set(c.r<lod&&s>=1?1.1:0,c.ry,0);const hh=gone?.001:h*c.j;dm.scale.set(1,hh,1);dm.updateMatrix();stalks.setMatrixAt(i,dm.matrix);
-   dm.position.y=hh*(c.r<lod&&s>=1?.45:1);dm.scale.set(1,gone||burnNow&&s===3?.001:Math.max(.35,grow),1);dm.updateMatrix();leaves.setMatrixAt(i,dm.matrix);
-   col.set(burnNow?0x3a3226:c.r>1-wl&&s>=1?0xe9f2d8:s===1&&S.temp==='warm'?0x6fae3a:0x3f9a3a);leaves.setColorAt(i,col)}
-  stalks.instanceMatrix.needsUpdate=leaves.instanceMatrix.needsUpdate=true;if(leaves.instanceColor)leaves.instanceColor.needsUpdate=true;
+  const sCol=burnNow?0x3e3128:VAR[S.var],lCol=burnNow?0x2b2520:S.n==='over'?0x3f8f33:s===1&&S.temp==='warm'?0x7bb447:0x58a23c;let si=0;
+  for(let i=0;i<N;i++){const c=cells[i],gone=cut[i]>0,lodged=c.r<lod&&s>=1,sick=c.r>1-wl&&s>=1;
+   for(const st of c.st){const H=gone?.07:h*st.j*(sick?.6:1);
+    eu.set(st.rx+(lodged?1.05:0),st.ry,st.rz);qu.setFromEuler(eu);vp.set(c.x+st.dx,.1,c.z+st.dz);vs.set(1,H,1);mx.compose(vp,qu,vs);stalks.setMatrixAt(si,mx);
+    col.setHex(sCol).multiplyScalar(st.v);stalks.setColorAt(si,col);
+    vt.set(0,H,0).applyQuaternion(qu).add(vp);const cs=gone||burnNow&&s===3?1e-4:burnNow?.28:(.45+.6*grow)*st.cs*(sick?.65:1);vs.set(cs,cs,cs);mx.compose(vt,qu,vs);leaves.setMatrixAt(si,mx);
+    col.setHex(sick?0xf2f4df:lCol).multiplyScalar(st.v);leaves.setColorAt(si,col);
+    const ds=!gone&&!burnNow&&grow>.55?.85*st.cs:1e-4;vt.set(0,H*.55,0).applyQuaternion(qu).add(vp);vs.set(ds,ds,ds);mx.compose(vt,qu,vs);dry.setMatrixAt(si,mx);si++}}
+  stalks.instanceMatrix.needsUpdate=leaves.instanceMatrix.needsUpdate=dry.instanceMatrix.needsUpdate=true;stalks.instanceColor.needsUpdate=leaves.instanceColor.needsUpdate=true;
+  soil.material.color.setHex(s>=2&&cut.some(x=>x)?(burnt()?0x4a4038:0xa08a58):0x8a6a44);
   const wetSky=(s===1&&S.rip>=250)||(s===2&&S.wet);
   rain.visible=wetSky;rain.material.opacity=s===1?Math.min(.8,(S.rip-150)/300):.6;
   sc.background=new T.Color(wetSky?0x9aa7b2:S.temp==='warm'&&s===1?0xe8dcc0:S.temp==='cold'&&s===1?0xbfe0ff:0xcfe6f5);sc.fog.color.copy(sc.background);
@@ -1598,7 +1618,7 @@ function init3d(){
  let last=performance.now();
  function tick(now){requestAnimationFrame(tick);if(!vis)return;const dt=Math.min(.05,(now-last)/1000);last=now;
   if(camT<1){camT=Math.min(1,camT+dt/(reduce?.01:1.6));const e=ease(camT);cam.position.lerpVectors(camFrom[0],new T.Vector3(...camGoal[0]),e);const tg=camFrom[1].clone().lerp(new T.Vector3(...camGoal[1]),e);if(ctl)ctl.target.copy(tg);else cam.lookAt(tg)}
-  const dur=[3,4,9,9][stage]*1000;let p=play?Math.min(1,(now-t0)/dur):1;if(reduce)p=1;
+  if(!reduce)wind.value=now/1000*(rain.visible?1.8:1);const dur=[3,4,9,9][stage]*1000;let p=play?Math.min(1,(now-t0)/dur):1;if(reduce)p=1;
   if(play&&p>=1){play=false;if(stage===3)result()}
   // harvest sweep
   hv.visible=false;farmer.forEach(f=>f.visible=false);fire.visible=false;
